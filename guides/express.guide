@@ -1,0 +1,2852 @@
+guide sidequest-express/alliance
+title Alliance Express: 1–60
+faction Alliance
+levels 1-60
+zone Elwynn Forest
+
+step Before the first pull
+  zone map 1429
+  tip XP work: your level or one either side. Drop a quest as soon as it falls two behind. Check each mob before pulling. Never chase a grey or green. Story gates and spell training are separate from leveling. Level goals pay nothing. Solo counts are estimates without buffs. Stop on ding. /sqxp shows the live deficit.
+  task "Enable Discovery > Dungeons: Run them. Equip bags and start XP food."
+
+step Abbey doors
+  zone map 1429
+  only Human
+  when level<3
+  accept 783
+  turnin 783
+  accept 7
+  accept 5261
+  turnin 5261
+  accept 33
+
+step Imp book
+  zone map 1429
+  only Human,Warlock
+  tip The book is in the vineyard.
+  accept 1598
+
+step Outer mine path
+  zone map 1429
+  only Human
+  when level<4
+  tip Sweep wolves along the west side. Finish on the vermin outside the mine.
+  collect 750 x8 quest 33.1
+  kill 6 x10 quest 7.1
+  turnin 33
+  turnin 7
+  accept 15
+
+step Reach 2
+  zone map 1429
+  only Human
+  tip If short, stay outside the mine. Solo estimate: 0 extra kills. If short, by player level: 1: Kobold Vermin 48.1,37.0.
+  level 2
+
+step Workers and bandanas
+  zone map 1429
+  only Human
+  when level<5
+  tip Kill workers before going east. Loot the first Defias as you cross the vineyard.
+  accept 18
+  kill 257 x10 quest 15.1
+  turnin 15
+  accept 21
+  collect 752 x12 quest 18.1
+  turnin 18
+  accept 3903
+  accept 6
+  turnin 3903
+  accept 3904
+
+step Vineyard fence
+  zone map 1429
+  only Human
+  when level<6
+  tip Open baskets on the way to Garrick. Pull him clear of the shack.
+  collect 11119 x8 quest 3904.1
+  collect 182 quest 6.1
+
+step Learn Imp
+  zone map 1429
+  only Human,Warlock
+  tip Look for Stolen Books. Return to Drusilla in Northshire.
+  collect 6785 quest 1598.1
+  turnin 1598
+
+step Clear the mine mouth
+  zone map 1429
+  only Human
+  when level<6
+  tip The manifest goes upstairs. Kill Laborers inside the mine, then take the road south.
+  turnin 3904
+  accept 3905
+  turnin 3905
+  turnin 6
+  kill 80 x12 quest 21.1
+  turnin 21
+  accept 54
+
+step Reach 4
+  zone map 1429
+  only Human
+  tip Stay on the mine’s outer ledge. Solo estimate: 0 extra kills. If short, by player level: 2: Kobold Vermin 48.1,37.0; 3: Kobold Laborer 48.2,28.6.
+  level 4
+
+step Report: Clear the mine mouth
+  zone map 1429
+  only Human
+  when level<7
+  accept 96627
+  accept 2158
+
+step Boosted Rest
+  zone map 1429
+  only Human
+  when level<8
+  tip Use /sit at the fire until Boosted Rest appears. Keep the camp kit for breaks and refresh your XP food.
+  turnin 96627
+  accept 95998
+  complete 95998 @44.9,63.2
+  turnin 95998
+
+step Goldshire
+  zone map 1429
+  only Human
+  when level<7
+  turnin 54
+  turnin 2158
+  accept 62
+  accept 47
+  accept 60
+
+step Travel: Goldshire
+  zone map 1429
+  only Human
+  sethome "Goldshire"
+
+step Fargodeep
+  zone map 1429
+  only Human
+  when level<9
+  tip Push to the survey trigger. Loot kobolds on a single pass. Leave when you reach the other opening, even short on dust or wax.
+  complete 62 @40.56,82.26
+  collect 773 x10 quest 47.1 optional
+  collect 772 x8 quest 60.1 optional
+
+step Cash in Gold Dust Exchange
+  zone map 1429
+  only Human
+  when complete 47
+  when level<9
+  turnin 47
+
+step Cash in Kobold Candles
+  zone map 1429
+  only Human
+  when complete 60
+  when level<9
+  turnin 60
+
+step Crystal Lake
+  zone map 1429
+  only Human
+  when level<9
+  tip Check fishing traps on the shore and loose junk in camp. Pull from the outside.
+  turnin 62
+  accept 76
+  accept 99127
+  accept 99143
+  collect 286205 quest 99127.1
+  collect 286209 x6 quest 99143.1
+  turnin 99127
+  turnin 99143
+  accept 99128
+
+step Reach 6
+  zone map 1429
+  only Human
+  tip Work the level 4-5 kobolds, then 5-6 wolves near Goldshire. Pull murlocs only after 6. Solo estimate: 11 extra kills. If short, by player level: 4-5: Kobold Tunneler 39.4,80.4.
+  level 6
+
+step Shore clear
+  zone map 1429
+  only Human
+  when level<9
+  tip Clear the camp edge one target at a time. Report to Remy before the east road.
+  kill 285 x7 quest 99128.1
+  kill 735 x4 quest 99128.2
+  turnin 99128
+  accept 99129
+  turnin 99129
+
+step Reach 7
+  zone map 1429
+  only Human
+  tip Check the riverbank and Fargodeep approach. Move east as soon as the next pull would be two levels below you. Restock at Goldshire. Solo estimate: 27 extra kills. If short, by player level: 6: Murloc 49.8,66.4.
+  level 7
+
+step East road
+  zone map 1429
+  only Human
+  when level<10
+  tip Follow the east road past Crystal Lake. Stop at the tower before Jasperlode.
+  accept 40
+  turnin 40
+  accept 35
+  accept 91723
+
+step One mine pass
+  zone map 1429
+  only Human
+  when level<10
+  tip Tag Geomancers on the way in and out. Stop at Thomas on the bridge.
+  complete 76 @61.93,53.16
+  kill 476 x8 quest 91723.1
+  turnin 91723
+  turnin 35
+  accept 37
+  accept 52
+
+step Guard trail
+  zone map 1429
+  only Human
+  when level<11
+  tip Follow the river north, then cross to the eastern camp. Rolf is surrounded. Pull the edge first.
+  turnin 37
+  accept 45
+  turnin 45
+  accept 71
+  accept 5545
+
+step Reach 9
+  zone map 1429
+  only Human
+  tip Use 7-8 bandits by the fields and 8-9 bears near Eastvale. Pull prowlers at 9. Solo estimate: 91 extra kills. If short, by player level: 7: Kobold Geomancer 61.0,56.5; 8: Defias Bandit 71.3,76.7.
+  level 9
+
+step Logging camp
+  zone map 1429
+  only Human
+  when level<11
+  tip Work south around Eastvale over loose logs. Kill bears and prowlers between piles.
+  collect 13872 x8 quest 5545.1
+  kill 118 x8 quest 52.1
+  kill 822 x5 quest 52.2
+  turnin 5545
+  turnin 52
+  turnin 71
+  accept 39
+
+step Reach 10
+  zone map 1429
+  only Human
+  tip Stay on prowlers and bears east of the river. Switch to Defias at the pumpkin farms if crowded. Solo estimate: 42 extra kills. If short, by player level: 9: Prowler 79.0,76.2.
+  level 10
+
+step Travel: Goldshire
+  zone map 1429
+  only Human
+  hearth "Goldshire"
+
+step Goldshire exit
+  zone map 1429
+  only Human
+  when level<12
+  tip Walk the road back if the stone is dark. Train and empty mail.
+  turnin 39
+  turnin 76
+
+step Taming rod: Rockhide Boar
+  zone map 1429
+  only Human,Hunter
+  tip Use the rod on a live boar. Release it before the next practice tame. Isaac is beside Josephine.
+  accept 94792
+  kill 524 quest 94792.1 "Tame Rockhide Boar"
+  turnin 94792
+
+step Taming rod: Gray Forest Wolf
+  zone map 1429
+  only Human,Hunter
+  tip Use the rod on a LIVE target. Stand still, then release the practice pet before the next tame.
+  accept 94863
+  kill 1922 quest 94863.1 "Tame Gray Forest Wolf"
+  turnin 94863
+
+step Taming rod: Young Forest Bear
+  zone map 1429
+  only Human,Hunter
+  tip Use the rod on a LIVE target. Stand still, then release the practice pet before the next tame.
+  accept 94864
+  kill 822 quest 94864.1 "Tame Young Forest Bear"
+  turnin 94864
+
+step Pet training
+  zone map 1429
+  only Human,Hunter
+  tip Tame a permanent pet near your level. Feed it. Turn Growl off in groups.
+  accept 94793
+  turnin 94793
+
+step Divine Grace
+  zone map 1429
+  only Human,Priest
+  enter "Stormwind City"
+  accept 94773
+  turnin 94773
+
+step Defensive Stance
+  zone map 1453
+  only Human,Warrior
+  tip Old Town tavern. Stop when Harry teaches the stance.
+  enter "Stormwind City"
+  accept 1638 npc 5480
+  turnin 1638
+  accept 1639
+  turnin 1639
+  accept 1640
+  kill 6090 quest 1640.1
+  turnin 1640
+  accept 1665
+  turnin 1665
+
+step Voidwalker
+  zone map 1429
+  only Human,Warlock
+  when !knows 697
+  tip Take 1685 at Goldshire if offered. Surena is at Brackwell Pumpkin Patch. Use the choker at the purple circle below Gakin. The slower alternative is to keep your Imp and skip this step.
+  task "Gakin in the Slaughtered Lamb: get Surena’s choker, summon below the tavern."
+
+step Take the Deeprun Tram
+  zone map 1453
+  only Human
+  tip Board in the Dwarven District. Leave through Tinker Town.
+  enter "Stormwind City"
+  getfp "Stormwind"
+  goto 69.58,30.27 "Deeprun Tram"
+  enter "Ironforge"
+  getfp "Ironforge"
+
+step Wolf circuit
+  zone map 1426
+  only Dwarf,Gnome
+  when level<3
+  accept 179
+  collect 750 x8 quest 179.1
+  turnin 179
+  accept 170
+  accept 233
+
+step Meet Teo
+  zone map 1426
+  only Dwarf,Shaman
+  accept 98581
+  turnin 98581
+
+step Reach 2
+  zone map 1426
+  only Dwarf,Gnome
+  tip Stay with the first wolves and level 1-2 Rockjaws before taking the hill. Solo estimate: 7 extra kills. If short, by player level: 1: Rockjaw Trogg 30.0,76.6.
+  level 2
+
+step Imp charms
+  zone map 1426
+  only Gnome,Warlock
+  tip Take the charms from Frostmane Novices.
+  accept 1599
+  collect 6753 x3 quest 1599.1
+  turnin 1599
+
+step Mail run
+  zone map 1426
+  only Dwarf,Gnome
+  when level<4
+  tip Clear troggs before moving west. Finish the boars by the first mailbox.
+  kill 707 x6 quest 170.1
+  kill 724 x6 quest 170.2
+  turnin 170
+  turnin 233
+  accept 234
+  accept 183
+  kill 708 x12 quest 183.1
+  turnin 183
+  turnin 234
+  accept 182
+
+step Troll cave
+  zone map 1426
+  only Dwarf,Gnome
+  when level<6
+  tip Kill whelps at the entrance before going deep for the journal.
+  kill 706 x14 quest 182.1
+  turnin 182
+  accept 218
+  collect 2004 quest 218.1
+  turnin 218
+  accept 282
+
+step Reach 4
+  zone map 1426
+  only Dwarf,Gnome
+  tip Finish on Frostmane trolls. Shamans, take the totem quest at Anvilmar before leaving the valley. Solo estimate: 0 extra kills. If short, by player level: 2: Rockjaw Trogg 30.0,76.6; 3: Frostmane Troll Whelp 27.0,81.1.
+  level 4
+
+step Earth Totem
+  zone map 1426
+  only Dwarf,Shaman
+  tip Loot the Frostmane casters before the cave exit. Keep the totem.
+  task "Teo in Anvilmar: bring two pendants, drink Earth Sapta at 24.8,61.8, then return with quartz."
+
+step Take the tunnel
+  zone map 1426
+  only Dwarf,Gnome
+  when level<7
+  turnin 282
+  accept 420
+  accept 2160
+  accept 96628
+  turnin 420
+  turnin 2160
+
+step Travel: Thunderbrew Distillery
+  zone map 1426
+  only Dwarf,Gnome
+  sethome "Thunderbrew Distillery"
+
+step Boosted Rest
+  zone map 1426
+  only Dwarf,Gnome
+  when level<8
+  tip Use /sit at the fire until Boosted Rest appears. Keep the camp kit for breaks and refresh your XP food.
+  turnin 96628
+  accept 96608
+  complete 96608 @46.6,53.5
+  turnin 96608
+
+step Steelgrill loop
+  zone map 1426
+  only Dwarf,Gnome
+  when level<7
+  tip Clear nearby boars for any missing XP. Take the ammunition job at the depot.
+  accept 400
+  accept 98321
+  turnin 400
+  accept 313
+
+step Reach 5
+  zone map 1426
+  only Dwarf,Gnome
+  tip Use the snow south of Kharanos. Solo estimate: 0 extra kills. If short, by player level: 4: Crag Boar 49.0,54.8.
+  level 5
+
+step Grizzled Den
+  zone map 1426
+  only Dwarf,Gnome
+  when level<8
+  tip Collect the ammunition first and deliver south. Sweep the den for the shipment and manes on the way back.
+  accept 5541
+  collect 13850 quest 5541.1 @44.1,57.0
+  turnin 5541
+  collect 280413 quest 98321.1
+  collect 2671 x8 quest 313.1
+  turnin 98321
+  turnin 313
+
+step Reach 7
+  zone map 1426
+  only Dwarf,Gnome
+  tip Use the den entrance or open snow around Kharanos. Leave the cave if other players have cleared it. Solo estimate: 43 extra kills. If short, by player level: 5: Crag Boar 49.0,54.8; 6: Wendigo 41.6,49.0.
+  level 7
+
+step Western circuit
+  zone map 1426
+  only Dwarf,Gnome
+  when level<11
+  tip Take the road toward Brewnall. Pick Shimmerweed from baskets. Skip the beer chain.
+  accept 287
+  accept 412
+  accept 315
+  collect 2676 x6 quest 315.1
+  turnin 315
+
+step Frostmane and Leper Gnomes
+  zone map 1426
+  only Dwarf,Gnome
+  when level<11
+  tip Get exploration credit in the hold. Work north to the gnomes, looting both kinds of parts together.
+  kill 1123 x5 quest 287.1
+  complete 287 @21.3,54.2
+  collect 3083 x8 quest 412.1
+  collect 3084 x8 quest 412.2
+
+step Reach 10
+  zone map 1426
+  only Dwarf,Gnome
+  tip Kill Leper Gnomes outside Gnomeregan. Avoid the elite tunnel. If busy use the Frostmane perimeter. Solo estimate: 177 extra kills. If short, by player level: 7: Winter Wolf 33.5,43.6; 8-9: Leper Gnome 25.3,39.8.
+  level 10
+
+step Travel: Thunderbrew Distillery
+  zone map 1426
+  only Dwarf,Gnome
+  hearth "Thunderbrew Distillery"
+
+step Kharanos exit
+  zone map 1426
+  only Dwarf,Gnome
+  when level<11
+  tip Sell, train, open staged mail. Keep the east road free for the next leg.
+  turnin 287
+  turnin 412
+
+step Taming rod: Large Crag Boar
+  zone map 1426
+  only Dwarf,Hunter
+  tip Grif is in Kharanos. Use the rod, do not kill the boar. Release it before the next tame.
+  accept 6064
+  kill 1126 quest 6064.1 "Tame Large Crag Boar"
+  turnin 6064
+
+step Taming rod: Snow Leopard
+  zone map 1426
+  only Dwarf,Hunter
+  tip Use the rod on a LIVE target. Stand still, then release the practice pet before the next tame.
+  accept 6084
+  kill 1201 quest 6084.1 "Tame Snow Leopard"
+  turnin 6084
+
+step Taming rod: Ice Claw Bear
+  zone map 1426
+  only Dwarf,Hunter
+  tip Use the rod on a live bear. Release it after the tame. Take Beast Training from Grif before going to Ironforge.
+  accept 6085
+  kill 1196 quest 6085.1 "Tame Ice Claw Bear"
+  turnin 6085
+
+step Pet training
+  zone map 1426
+  only Dwarf,Hunter
+  tip Tame a permanent pet near your level. Feed it. Turn Growl off in groups.
+  accept 6086
+  enter "Ironforge"
+  turnin 6086
+
+step Desperate Prayer
+  zone map 1426
+  only Dwarf,Priest
+  enter "Ironforge"
+  accept 5639
+  turnin 5639
+
+step Confounding Flash
+  zone map 1426
+  only Gnome,Priest
+  accept 94817
+  turnin 94817
+
+step Defensive Stance
+  zone map 1426
+  only Dwarf,Gnome,Warrior
+  when !knows 71
+  tip Vejrek lives above the southern ramp near Frostmane Hold. If camped, use the Old Town tavern chain on the next Stormwind stop.
+  task "Granis in Kharanos to Muren in Ironforge. Take Vejrek, kill him and return for the stance."
+
+step Fire Totem start
+  zone map 1426
+  only Dwarf,Shaman
+  tip Ingrid in Kharanos also offers the lead. Finish it along the Loch road.
+  accept 94449
+
+step Shadowglen clearing
+  zone map 1438
+  only NightElf
+  when level<3
+  accept 456
+  accept 458
+  turnin 458
+  accept 459
+  accept 97977
+  kill 2031 x7 quest 456.1
+  kill 1984 x4 quest 456.2
+  turnin 456
+  accept 457
+
+step Western grell packs
+  zone map 1438
+  only NightElf
+  when level<5
+  tip Break totems beside the grell. Finish on boars and cats toward the tree.
+  collect 3297 x8 quest 459.1
+  collect 279082 x4 quest 97977.1
+  turnin 459
+  turnin 97977
+  kill 2032 x7 quest 457.1
+  kill 1985 x7 quest 457.2
+  turnin 457
+
+step Reach 3
+  zone map 1438
+  only NightElf
+  tip Use cats and boars beside the road to the spider cave. Solo estimate: 0 extra kills. If short, by player level: 1: Young Thistle Boar 59.1,43.3; 2: Thistle Boar 59.6,36.9.
+  level 3
+
+step Webwood north
+  zone map 1438
+  only NightElf
+  when level<6
+  tip Farm the outside spiders before taking the egg job. Then go straight up the left branch. Climb the tree for Tenaron.
+  accept 916
+  collect 5166 x10 quest 916.1
+  turnin 916
+  accept 917
+  collect 5167 quest 917.1
+  turnin 917
+  accept 920
+  turnin 920
+  accept 921
+
+step First moonwell
+  zone map 1438
+  only NightElf
+  when level<7
+  tip Return up the tree. Take the journal from the top before descending.
+  use 5185 quest 921.1 @60.0,33.0
+  turnin 921
+  accept 928
+
+step Reach 4
+  zone map 1438
+  only NightElf
+  tip Finish at the cave mouth, not the back. Solo estimate: 0 extra kills. If short, by player level: 3: Webwood Spider 56.5,29.5.
+  level 4
+
+step Road to Dolanaar
+  zone map 1438
+  only NightElf
+  when level<7
+  accept 96630
+  accept 2159
+  turnin 2159
+  turnin 928
+  accept 929
+
+step Travel: Dolanaar
+  zone map 1438
+  only NightElf
+  sethome "Dolanaar"
+
+step Boosted Rest
+  zone map 1438
+  only NightElf
+  when level<8
+  tip Use /sit at the fire until Boosted Rest appears. Keep the camp kit for breaks and refresh your XP food.
+  turnin 96630
+  accept 96606
+  complete 96606 @57.7,56.7
+  turnin 96606
+
+step Starbreeze rooftops
+  zone map 1438
+  only NightElf
+  when level<7
+  tip Get the well on the way east. Use the ramps to reach the houses.
+  accept 475
+  accept 2438
+  accept 997
+  use 5619 quest 929.1 @63.4,58.1
+  turnin 475
+  accept 476
+
+step Dreamcatcher and lake
+  zone map 1438
+  only NightElf
+  when level<7
+  tip Take the chest, then arc south to Denalan. Pick sprouts. Skip Timberling Seeds: the common lake mob lists just 37%.
+  collect 8048 quest 2438.1
+  turnin 997
+  accept 919
+  collect 5169 x12 quest 919.1
+  turnin 919
+  turnin 476
+  turnin 2438
+  turnin 929
+  accept 933
+
+step Reach 5
+  zone map 1438
+  only NightElf
+  tip Stay on the road near Dolanaar. Solo estimate: 0 extra kills. If short, by player level: 4: Rascal Sprite 53.7,51.5.
+  level 5
+
+step Mystic camp
+  zone map 1438
+  only NightElf
+  when level<10
+  tip If short of 5, kill Timberlings beside the lake before leaving. Open Ferocitas’s necklace for the jewel. Kill mystics together. Skip if Ferocitas is camped.
+  accept 2459
+  kill 7235 x7 quest 2459.1
+  collect 8049
+  use 8049 quest 2459.2 @69.4,53.4
+  collect 8050 quest 2459.2 @69.4,53.4
+  turnin 2459
+
+step Southwest well
+  zone map 1438
+  only NightElf
+  when level<10
+  tip Use the southern road. Clear ambushers before turning off toward the well.
+  accept 487
+  kill 2152 x6 quest 487.1
+  use 5621 quest 933.1 @42.4,67.1
+  turnin 487
+  turnin 933
+  accept 7383
+
+step Northern well
+  zone map 1438
+  only NightElf
+  when level<13
+  tip Fill on the northwest ridge. If short of 10, kill harpies while returning. Hearth when ready.
+  use 18152 quest 7383.1 @38.4,34.1
+
+step Travel: Dolanaar
+  zone map 1438
+  only NightElf
+  hearth "Dolanaar"
+
+step Report: Northern well
+  zone map 1438
+  only NightElf
+  when level<13
+  turnin 7383
+  accept 935
+
+step Reach 10
+  zone map 1438
+  only NightElf
+  tip Use furbolgs on the western road or harpies by Oracle Glade. Train before sailing away. Solo estimate: 192 extra kills. If short, by player level: 5: Gnarlpine Ursa 66.7,60.4; 6-7: Gnarlpine Warrior 67.4,57; 8-9: Bloodfeather Harpy 37.5,41.2.
+  level 10
+
+step Taming rod: Webwood Lurker
+  zone map 1438
+  only NightElf,Hunter
+  tip Use the rod on a LIVE target. Stand still, then release the practice pet before the next tame.
+  accept 6063
+  kill 1998 quest 6063.1 "Tame Webwood Lurker"
+  turnin 6063
+
+step Taming rod: Nightsaber Stalker
+  zone map 1438
+  only NightElf,Hunter
+  tip Use the rod on a LIVE target. Stand still, then release the practice pet before the next tame.
+  accept 6101
+  kill 2043 quest 6101.1 "Tame Nightsaber Stalker"
+  turnin 6101
+
+step Taming rod: Strigid Screecher
+  zone map 1438
+  only NightElf,Hunter
+  tip Use the rod on a LIVE target. Stand still, then release the practice pet before the next tame.
+  accept 6102
+  kill 1996 quest 6102.1 "Tame Strigid Screecher"
+  turnin 6102
+
+step Pet training
+  zone map 1438
+  only NightElf,Hunter
+  tip Tame a permanent pet near your level. Feed it. Turn Growl off in groups.
+  accept 6103
+  enter "Darnassus"
+  turnin 6103
+
+step Travel: Darnassus
+  zone map 1457
+  only NightElf
+  enter "Darnassus"
+
+step Cenarion Enclave
+  zone map 1457
+  only NightElf
+  when level<13
+  turnin 935
+
+step Stars of Elune
+  zone map 1438
+  only NightElf,Priest
+  accept 5627
+  turnin 5627
+
+step Bear Form
+  zone map 1438
+  only NightElf,Druid
+  when !knows 5487
+  tip Dendrite is upstairs. Report back to Mathrengyl, then use the dust at the stone east of Auberdine (43.5,46), defeat Lunaclaw and speak to the spirit. Return to Darnassus for Bear before sailing south.
+  task "Talk to Mathrengyl. Teleport to Moonglade, visit the Great Bear Spirit and return via Silva."
+
+step Sail south
+  zone map 1438
+  only NightElf
+  tip Take the pink portal in Darnassus first. Change ships at Auberdine, not Menethil.
+  goto 36.5,50.4 "Portal to Rut'theran Village" map 1457
+  getfp "Rut'theran Village"
+  goto 54.8,97.2 "Boat to Auberdine"
+  enter "Darkshore"
+  getfp "Auberdine"
+
+step Stormwind boat
+  zone map 1439
+  only NightElf
+  tip Confirm the destination with the dock crew.
+  goto 30.5,40.9 "Ship to Stormwind Harbor"
+  enter "Stormwind City"
+  task "Disembark at Stormwind Harbor and head for the Dwarven District."
+
+step Take the Deeprun Tram
+  zone map 1453
+  only NightElf
+  tip Board in the Dwarven District. Leave through Tinker Town.
+  goto 21.8,56.9 "Boat landing from Auberdine" map 1453
+  getfp "Stormwind"
+  goto 69.58,30.27 "Deeprun Tram"
+  enter "Ironforge"
+  getfp "Ironforge"
+
+step Thendal Grove
+  zone map 2521
+  only Skyborne
+  tip Stay on the High Order path. Your exit is story-gated, not a level 10 boat. Solo estimate: 0 extra kills. If short, by player level: 1: Juvenile Vuldren 45.1,25.1.
+  accept 92460
+  turnin 92460
+  accept 92461
+  accept 92462
+  kill 250873 x8 quest 92461.1
+  kill 251169 x8 quest 92462.1
+  turnin 92461
+  turnin 92462
+  level 2
+
+step Leyline and queen
+  zone map 2521
+  only Skyborne
+  tip Cast Read Leyline at the line. Start mining raw windstones now.
+  accept 92463
+  accept 92464
+  accept 92597
+  accept 93552
+  turnin 92464
+  accept 92465
+  interact 460002 quest 92597.1 @46.29,17.87
+
+step Eastern arc
+  zone map 2521
+  only Skyborne
+  tip Take the wind and cult packs on one circuit. Keep the clusters for the grove. Solo estimate: 0 extra kills. If short, by player level: 2: Al'Aketh Convert 43.8,24.1.
+  kill 251160 x7 quest 92465.1
+  kill 251143 x6 quest 92465.2
+  collect 258772 x15 quest 93552.1
+  kill 251404 quest 92463.1
+  turnin 92465
+  level 3
+
+step Grove return
+  zone map 2521
+  only Skyborne
+  accept 92469
+  turnin 92469
+  turnin 92463
+  turnin 92597
+  turnin 93552
+
+step Reach 4
+  zone map 2521
+  only Skyborne
+  tip Use the cult camp bordering the grove until Aetheen’s introduction opens. Solo estimate: 0 extra kills. If short, by player level: 3: Scrawny Ursera 36.0,25.5.
+  level 4
+
+step Grove orders and Urs’anah
+  zone map 2521
+  only Skyborne
+  tip Loot Urs’anah for the head, then turn south through the highlands.
+  accept 92471
+  turnin 92471
+  accept 92470
+  kill 250937 x8 quest 92470.1
+  collect 252665 quest 92470.2
+  turnin 92470
+  accept 92472
+  accept 96638
+
+step Shen’dar
+  zone map 2521
+  only Skyborne
+  tip Speak to both villagers. Coriella is near 43,43. Choose the High Order at Rathiril.
+  turnin 92472
+  accept 93461
+  talk 251903 quest 93461.1
+  talk 254089 quest 93461.2 @43.05,43.3
+  turnin 93461
+
+step Boosted Rest
+  zone map 2521
+  only Skyborne
+  tip Use /sit at the fire until Boosted Rest appears. Keep the camp kit for breaks and refresh your XP food.
+  turnin 96638
+  accept 96101
+  complete 96101 @41.73,44.78
+  turnin 96101
+
+step Reach 6
+  zone map 2521
+  only Skyborne
+  tip Take level 4-5 roadside singles, then level 5-6 near the highlands. Do not start on the matriarch. Solo estimate: 35 extra kills. If short, by player level: 4: Scrawny Ursera 36.0,25.5; 5: Prideclaw 34.4,48.7.
+  level 6
+
+step High Order
+  zone map 2521
+  only Skyborne
+  tip Sit with Rathiril. Collect down only alongside the hippogryph kills.
+  accept 92596
+  talk 251903 quest 92596.1 @44.99,46.28
+  turnin 92596
+  accept 94413
+  accept 92516
+  accept 92517
+  accept 93951
+
+step Highlands circuit
+  zone map 2521
+  only Skyborne
+  tip Take down from the ground beside the hippogryphs. Start with young birds, then the matriarch. Kill Bennic with the last bandit pack.
+  kill 251291 x8 quest 92516.1
+  kill 251284 x6 quest 92516.2
+  kill 251261 quest 92516.3
+  collect 263493 x8 quest 93951.1 optional
+  kill 257532 x6 quest 94413.1
+  kill 251918 x10 quest 92517.1
+  kill 255534 quest 92517.2
+  turnin 92516
+  turnin 94413
+  turnin 92517
+
+step Down on the way
+  zone map 2521
+  only Skyborne
+  when complete 93951
+  turnin 93951
+
+step Infiltrate Falaath
+  zone map 2521
+  only Skyborne
+  tip Keep the Mark of Akir. Check the wardrobe. If the disguise breaks, Sania can restore it.
+  accept 93036
+  turnin 93036
+  accept 92529
+  turnin 92529
+  accept 92528
+  complete 92528 @48.84,53.93
+  turnin 92528
+
+step Tower first
+  zone map 2521
+  only Skyborne
+  tip Start at the western tower so the note, bodies and commander share one return sweep.
+  accept 92550
+  accept 92551
+  accept 93926
+  talk 252155 quest 93926.1
+  turnin 93926
+  accept 93927
+
+step Reach 7
+  zone map 2521
+  only Skyborne
+  tip Finish on level 6-7 highland targets before clearing the tower. Solo estimate: 0 extra kills. If short, by player level: 6: Hippogryph Protector 37.2,51.8.
+  level 7
+
+step Two keys to Valanaar
+  zone map 2521
+  only Skyborne
+  tip Open the bloody note. Check Raani and Arvensus for keepsakes and kill Aanders. Loot Cyclas. Both story hand-ins are required.
+  collect 254871 quest 93927.1
+  kill 256966 quest 93927.2
+  collect 263415 quest 93927.3
+  collect 263418 quest 93927.4
+  kill 252068 x6 quest 92550.1
+  kill 251662 x4 quest 92550.2
+  collect 252661 quest 92550.3
+  collect 252760 x10 quest 92551.1 optional
+  turnin 93927
+  turnin 92550
+
+step Stolen supplies
+  zone map 2521
+  only Skyborne
+  when complete 92551
+  turnin 92551
+
+step Reach 8
+  zone map 2521
+  only Skyborne
+  tip Stick to 7-8 on the road out of Falaath. Keep the disguise for the report. Solo estimate: 11 extra kills. If short, by player level: 7: Al'Aketh Stormcaller 48.5,57.4.
+  level 8
+
+step Carry the report
+  zone map 2521
+  only Skyborne
+  tip Go southeast to Valanaar. Take Elaadrin’s search on the way out to the den.
+  accept 92701
+  turnin 92701
+  accept 92699
+  turnin 92699
+  accept 92727
+  turnin 92727
+  accept 92849
+
+step Shriekling Den
+  zone map 2521
+  only Skyborne
+  tip Inspect the bedroll and talk to Fillion underground. Bring the head back to town.
+  talk 253002 quest 92849.1
+  interact 581820 quest 92849.2
+  turnin 92849
+  accept 92850
+  collect 257107 quest 92850.1
+  turnin 92850
+  accept 99260
+  turnin 99260
+
+step Standing stones
+  zone map 2521
+  only Skyborne
+  tip Use the Index on six formations. Take the east road to Yorana.
+  accept 92840
+  interact 697118 quest 92840.1
+  turnin 92840
+  accept 92860
+  turnin 92860
+  accept 93320
+
+step Reach 9
+  zone map 2521
+  only Skyborne
+  tip Pull level 8-9 singles at the approach before fighting the commander. Solo estimate: 25 extra kills. If short, by player level: 8: Al'Aketh Stormcaller 48.5,57.4.
+  level 9
+
+step Eastern tower
+  zone map 2521
+  only Skyborne
+  tip Kill healers first around Belguilos. Both counters must clear for the report.
+  turnin 93320
+  accept 92642
+  accept 92645
+  kill 254596 x4 quest 92642.1
+  kill 270201 x8 quest 92642.2
+  kill 252666 quest 92645.1
+  turnin 92642
+  turnin 92645
+  accept 92880
+
+step Turncoat
+  zone map 2521
+  only Skyborne
+  tip Step into the house at 56,58 and check the dead cultist before bringing the crystal back.
+  turnin 92880
+  accept 92881
+  turnin 92881
+  accept 92643
+  complete 92643 @56.5,58.5
+  turnin 92643
+  accept 92644
+  turnin 92644
+
+step War council
+  zone map 2521
+  only Skyborne
+  tip Speak with Talaanis and stay through the scene. Wait for dialogue credit before taking orders.
+  accept 94568
+  complete 94568 @66.17,76.51
+  turnin 94568
+  accept 92640
+
+step Rally the city
+  zone map 2521
+  only Skyborne
+  tip Valennia is upstairs. Ayessa stands at 59.2,79.7. Finish with Elaadrin, then Valennia.
+  talk 252383 quest 92640.1
+  talk 251968 quest 92640.2 @59.15,79.73
+  talk 252475 quest 92640.3
+  turnin 92640
+
+step Reach 10
+  zone map 2521
+  only Skyborne
+  tip Clear the eastern Brawlers and Healers to 10. Do pet, form and stance work before the skycutter. Do not grind to 13 just for departure. Solo estimate: 13 extra kills. If short, by player level: 9: Shriekling Fledgling 51.4,68.7.
+  level 10
+
+step Pet introduction
+  zone map 2521
+  only Skyborne,Hunter
+  accept 94007
+  turnin 94007
+
+step Taming rod: Windsong Crawler
+  zone map 2521
+  only Skyborne,Hunter
+  tip Use the rod on a LIVE target. Stand still, then release the practice pet before the next tame.
+  accept 94978
+  kill 254588 quest 94978.1 "Tame Windsong Crawler"
+  turnin 94978
+
+step Taming rod: Ornery Galestrider
+  zone map 2521
+  only Skyborne,Hunter
+  tip Use the rod on a LIVE target. Stand still, then release the practice pet before the next tame.
+  accept 94979
+  kill 251707 quest 94979.1 "Tame Ornery Galestrider"
+  turnin 94979
+
+step Taming rod: Vuldren Alpha
+  zone map 2521
+  only Skyborne,Hunter
+  tip Use the rod on a LIVE target. Stand still, then release the practice pet before the next tame.
+  accept 94013
+  kill 250874 quest 94013.1 "Tame Vuldren Alpha"
+  turnin 94013
+
+step Pet training
+  zone map 2521
+  only Skyborne,Hunter
+  tip Tame a permanent pet near your level. Feed it. Turn Growl off in groups.
+  accept 94050
+  turnin 94050
+
+step Shrine shield
+  zone map 2521
+  only Skyborne,Warrior
+  accept 94003
+
+step Bear Form
+  zone map 2521
+  only Skyborne,Druid
+  tip Meet Urs’endris near the falls northeast of town.
+  accept 94006
+  turnin 94006
+  accept 94638
+  kill 258443 quest 94638.1
+  turnin 94638
+
+step Shrine of Akir
+  zone map 2521
+  only Skyborne
+  tip Cross the gate at 61,71. Count all three cult types. Move upstairs to the inner sanctum.
+  accept 93065
+  talk 253844 quest 93065.1 @61.18,70.95
+  turnin 93065
+  accept 92947
+  kill 252762 x7 quest 92947.1 @64,52.1
+  kill 252763 x7 quest 92947.2 @63,50.3
+  kill 252765 x7 quest 92947.3 @62.9,50.3
+  talk 253576 quest 92947.4 @63.77,50.51
+  turnin 92947
+  accept 93958
+  turnin 93958
+  accept 93835
+
+step Zaal Stormshield
+  zone map 2521
+  only Skyborne,Warrior
+  tip West of the shrine approach. Loot the shield on this visit.
+  collect 263993 quest 94003.1
+
+step Rohashi Spires
+  zone map 2521
+  only Skyborne
+  tip Stay for the confrontation credit, then return to Elaadrin in Valanaar.
+  goto 65.6,50.3 "Portal to Rohashi Spires"
+  complete 93835 @74.32,53.68
+  turnin 93835
+
+step Defensive Stance
+  zone map 2521
+  only Skyborne,Warrior
+  turnin 94003
+
+step Skycutter
+  zone map 2521
+  only Skyborne
+  tip Leave only with your island skills learned. Stay on the skycutter until Dalaran, then find Stargale indoors.
+  accept 94369
+  talk 252476 quest 94369.1
+  turnin 94369
+  accept 93089
+  turnin 93089
+  accept 94946
+  goto 65.75,83.96 "Skycutter to Dalaran"
+  enter "Alterac Mountains"
+  goto 12.76,51.1 "Skycutter landing in Dalaran" map 1416 r 25
+  task "Disembark in Dalaran and enter the building by the docks."
+  turnin 94946
+
+step Moonglade lead
+  zone map 1416
+  only Skyborne,Druid
+  accept 94912 npc 270459
+
+step Stormwind portal
+  zone map 1416
+  only Skyborne
+  tip Use the Skyborne portal indoors. Report in Stormwind Keep.
+  accept 94947
+  interact 631299 quest 94947.1
+  enter "Stormwind City"
+  turnin 94947
+
+step Learn Teleport: Moonglade
+  zone map 1450
+  only Skyborne,Druid
+  turnin 94912
+  accept 94914
+  sethome "Stormwind City"
+  task "Cast Teleport: Moonglade. Speak to Dendrite upstairs, then hearth back after turning in."
+  goto 56.0,30.0 "Teleport: Moonglade to Nighthaven" map 1450
+  turnin 94914
+  hearth "Stormwind City"
+
+step Take the Deeprun Tram
+  zone map 1453
+  only Skyborne
+  tip Board in the Dwarven District. Leave through Tinker Town.
+  getfp "Stormwind"
+  goto 69.58,30.27 "Deeprun Tram"
+  enter "Ironforge"
+  getfp "Ironforge"
+
+step All races join at Ironforge
+  zone map 1455
+  tip Dwarves and gnomes: enter Ironforge north of Kharanos first. Already 13? Skip the quarry and southern troggs. Do not skip Thelsamar flight or class work. Plan for roughly 332 extra outdoor kills from 10 to 15 solo, before buffs.
+  enter "Ironforge"
+  getfp "Ironforge"
+  task "Collect 3 Boar Intestines, 3 Bear Meat and 3 Spider Ichor from mail if staged. Train."
+
+step Mage travel
+  zone map 1455
+  only Mage
+  tip Both train at 20. Carry runes. Skip until your next city stop if still below 20.
+  task "Learn Teleport: Ironforge and Stormwind as soon as their portal trainers offer them."
+
+step Travel: Dun Morogh
+  zone map 1426
+  enter "Dun Morogh"
+
+step Eastern road
+  zone map 1426
+  when level<15
+  tip Exit Ironforge, take the road east above Kharanos. Speak to Farsen again for credit.
+  accept 96392
+  talk 264936 quest 96392.1 @64.9,58.5
+  turnin 96392
+  accept 96390
+
+step Spies
+  zone map 1426
+  when level<15
+  tip Loot spies. If the Dark Iron Map drops, use it at Farsen, turn it in and take Old Ironforge Incursion for the Hall. No waiting.
+  kill 6123 x10 quest 96390.1
+  turnin 96390
+
+step Gol’Bolar Quarry
+  zone map 1426
+  when level<11
+  tip Sweep the surface lip, then the deep cut. Leave by the eastern pass.
+  accept 432
+  accept 433
+  kill 1115 x6 quest 432.1
+  kill 1117 x10 quest 433.1
+  turnin 432
+  turnin 433
+
+step Fire roadside
+  zone map 1426
+  only Shaman
+  tip Climb to Bruegs above the east tunnel before descending into Loch Modan. Braldir is on the valley ridge.
+  turnin 94449
+  accept 94465
+  turnin 94465
+  accept 94466
+
+step Travel: Loch Modan
+  zone map 1432
+  enter "Loch Modan"
+
+step South Gate
+  zone map 1432
+  when level<13
+  tip Take the SOUTH tunnel. Save teeth from the first pass, but never kill for the last tooth.
+  accept 224
+  accept 267
+
+step Valley mouth
+  zone map 1432
+  when level<13
+  tip Concentrate on scouts and troggs together. No cave needed.
+  kill 1161 x10 quest 224.1
+  kill 1162 x10 quest 224.2
+  collect 2536 x8 quest 267.1 optional
+  turnin 224
+
+step Return: The Trogg Threat
+  zone map 1432
+  when complete 267
+  when level<14
+  turnin 267
+
+step Reach 12
+  zone map 1432
+  tip At 10 take level 11 scouts. At 11 mix in level 12 troggs. Leave the valley as soon as 12. Solo estimate: 53-72 extra kills. If short, by player level: 10: Stonesplinter Trogg 32.4,72.4; 11: Stonesplinter Scout 33.5,74.2.
+  level 12
+
+step Seers and skullthumpers
+  zone map 1432
+  when turnedin 224
+  when level<14
+  tip Take level 13 Seers and Skullthumpers at the edge of the south camp. Start with one. Shaman: loot Fire Tar.
+  accept 237
+  kill 1163 x10 quest 237.1
+  kill 1166 x10 quest 237.2
+  turnin 237
+
+step Thelsamar
+  zone map 1432
+  tip Save this hearth for the return from the eastern dig. Buy training supplies and water now.
+  getfp "Thelsamar"
+  sethome "Stoutlager Inn"
+
+step Thelsamar Blood Sausages
+  zone map 1432
+  when level<13
+  tip This uses a ready parcel, not wild drops. Skip without it.
+  collect 3172 x3 anywhere optional
+  collect 3173 x3 anywhere optional
+  collect 3174 x3 anywhere optional
+  turnin 418 direct optional
+  task "Vidra: 3 each of Boar Intestines, Bear Meat and Spider Ichor. Skip if missing."
+
+step Silver Stream
+  zone map 1432
+  when level<14
+  tip Follow the west shore north to the bunker. Open four boxes inside the mine. Shaman: take the Geomancer pouch too.
+  accept 307
+  collect 2640 x4 quest 307.1
+  turnin 307
+
+step Fire Totem
+  zone map 1432
+  only Shaman
+  tip At the peak drink the Sapta, defeat the manifestation and use the brazier twice. Bring the result to Bruegs. Keep the totem.
+  task "Finish Fire Tar from Seers and the Reagent Pouch from Geomancers; return to Braldir."
+  collect 5026 quest 94466.1
+  collect 6652 quest 94466.2
+  turnin 94466
+  accept 94467
+  collect 6636 npc 257808
+  use 6636 @31.9,64.5
+  complete 94467 @31.9,64.5
+  turnin 94467
+  accept 94468
+  turnin 94468
+
+step Reach 13
+  zone map 1432
+  tip Kill Tunnel Rat Geomancers and Diggers near the mine entrance, then sweep back to Thelsamar. Skip anything two below. Solo estimate: 44 extra kills. If short, by player level: 12: Tunnel Rat Geomancer 36.2,24.3.
+  level 13
+
+step Ironband’s dig
+  zone map 1432
+  when level<17
+  tip Take Ironband’s report. Skip the 17-19 Diggers and Geomancers at the excavation.
+  enter "Loch Modan"
+  accept 298
+
+step Reach 15
+  zone map 1432
+  tip At 13 work 13-14 Grizzled Black Bears around 40,66, then 14-15 Mangy Mountain Boars around 34,62. On the east shore use 15 Mountain Buzzards only at 14. Solo estimate: 216 extra kills. If short, by player level: 13: Grizzled Black Bear 40.8,66.7; 14: Mangy Mountain Boar 49.1,68.6.
+  level 15
+
+step Travel: Stoutlager Inn
+  zone map 1432
+  hearth "Stoutlager Inn"
+
+step Bank both reports
+  zone map 1432
+  when level<17
+  tip If the stone is down, take the south shore. No reason to cross the lake again.
+  turnin 298
+  accept 301
+
+step Travel: Ironforge
+  zone map 1432
+  tip Plan for roughly 657 extra outdoor kills from 15 to 20 solo, before buffs.
+  fly "Ironforge"
+
+step Report: Bank both reports
+  zone map 1432
+  when level<17
+  turnin 301
+
+step Cloth: Tinker Town and Mystic Ward • wool
+  zone map 1455
+  tip One time per quartermaster. Do not chase missing stacks.
+  collect 2592 x60 anywhere optional
+  turnin 7807 direct optional
+  collect 2592 x60 anywhere optional
+  turnin 7802 direct optional
+  task "Hand over 60 of each listed cloth already in your bags or skip."
+
+step Redemption • dwarf
+  zone map 1455
+  only Dwarf,Paladin
+  when !knows 7328
+  tip Return via Muiredon. Use Symbol of Life on Narm at 78.3,58.1 in eastern Dun Morogh. Get a Dark Iron Script from spies, report to Muiredon then Tiza. Finish before tanking or healing.
+  task "Take 10 Linen to Tiza Battleforge. Read her tome and visit John Turner."
+
+step 15 • GO DO THE HALL OF THANES NOW
+  zone map 1455
+  when level<17
+  tip Plan one full clear. Repeat with this party toward 17 only if XP is good. No group: fly back to Thelsamar and clear the eastern dig and higher shoreline beasts to 17 before the tram.
+  task "Form five at the High Seat in Ironforge. Take both jobs outside."
+
+step Hall jobs
+  zone map 1455
+  when dungeon "The Hall of Thanes"
+  when level>=15
+  when level<17
+  tip The attendants stand near the throne. If you have Farsen’s order, count Durgen too.
+  accept 96394
+  accept 96403
+
+step Inside: The Hall of Thanes
+  zone map 1455
+  when dungeon "The Hall of Thanes"
+  when level>=15
+  when level<17
+  tip 15 Apparitions, 10 Souls, 8 heirlooms. Inside, take An Ancient Grudge for Faldrim and hand it back there. Loot Durgen if sent. Open the Treaty if found; take it to Magni.
+  enter "The Hall of Thanes" @28.2,47.7
+  complete 96394 @28.2,47.7 optional
+  complete 96403 @28.2,47.7 optional
+  task "Finish the clear. Take the Treaty and Grudge only if available."
+
+step Return: Important Heirlooms
+  zone map 1455
+  when dungeon "The Hall of Thanes"
+  when complete 96403
+  when level<17
+  turnin 96403
+
+step Return: The Restless Dead
+  zone map 1455
+  when dungeon "The Hall of Thanes"
+  when complete 96394
+  when level<17
+  turnin 96394
+
+step Throne bonuses
+  zone map 1455
+  when dungeon "The Hall of Thanes"
+  when level<18
+  tip Magni offers the hand-ins. If the map or Treaty never appeared, move on.
+  task "Give Magni the Treaty and Incursion if completed. Leave any missing bonus."
+
+step Reach 17
+  zone map 1455
+  tip One Hall run, then repeat only with in-range targets and a faster clock. Solo: 15-16 buzzards on the eastern shore, then 16-17 bears and boars near 60,37. Fly to Ironforge. Solo estimate: 230 extra kills. If short, by player level: 15: Mountain Buzzard 70.9,52.6; 16: Elder Mountain Boar 62.4,38.4.
+  level 17
+
+step Tram south
+  zone map 1455
+  tip Board in Tinker Town. Shoni stands near the Stormwind platform. Bind at the inn after seeing her.
+  goto 78.0,51.4 "Tram to Stormwind"
+  enter "Stormwind City"
+  getfp "Stormwind"
+
+step Sneed’s part
+  zone map 1453
+  when dungeon "The Deadmines"
+  when level>=17
+  when level<22
+  tip Pick up directly from Shoni at the tram exit. Return on the level 20 training stop.
+  accept 2040
+
+step Cloth: Trade District • wool
+  zone map 1453
+  tip One time per quartermaster. Do not chase missing stacks.
+  sethome "Stormwind City"
+  collect 2592 x60 anywhere optional
+  turnin 7791 direct optional
+  task "Hand over 60 of each listed cloth already in your bags or skip."
+
+step Redemption • human
+  zone map 1453
+  only Human,Paladin
+  when !knows 7328
+  tip After Stephanie return via Duthorian and Gazin. Use Symbol of Life on Henze at 72.6,51.4 in Elwynn. Get the script and report via Gazin to Duthorian. This spell is worth the trip.
+  task "Start at Duthorian Rall, read his tome and take 10 Linen to Stephanie Turner."
+
+step Voidwalker • Gnome
+  zone map 1453
+  only Gnome,Warlock
+  when !knows 697
+  tip Use the choker by Gakin’s summoning circle and defeat the Voidwalker. Pass if using Imp exclusively.
+  task "Train at Gakin below the Slaughtered Lamb. Recover Surena’s choker in southeast Elwynn."
+
+step Defensive Stance catch-up
+  zone map 1453
+  only Warrior
+  when !knows 71
+  tip Start at Ilsa Corbin. Decline the Marshal Haggard gear leg.
+  task "If still missing the stance, beat Bartleby in Old Town and give Harry the mug."
+
+step Straight to Sentinel Hill
+  zone map 1436
+  tip Leave Stormwind by Goldshire and the west road. Skip Saldean’s low-level fields. Start forming a Deadmines party now.
+  enter "Westfall"
+  getfp "Sentinel Hill"
+
+step Reach 19
+  zone map 1436
+  tip At 17 take level 16-18 Defias around Moonbrook. At 18 leave the 16s and work the Dagger Hills edge. Interrupt Fireball. Solo estimate: 275 extra kills. If short, by player level: 17-18: Defias Highwayman 38.1,80.6.
+  level 19
+
+step 19 • GO DO THE DEADMINES NOW
+  zone map 1436
+  when level<22
+  tip Take the shredder part. Start the letter off VanCleef if found. Cash both on the training stop at 20.
+  task "Enter through the Moonbrook barn. Take the mine track down to the portal."
+
+step Inside: The Deadmines
+  zone map 1436
+  when dungeon "The Deadmines"
+  when level>=19
+  when level<22
+  tip Go from the shredder to the ship. Skip the cross-zone Brotherhood chain and the miner-card hunt.
+  enter "The Deadmines" @42.5,71.7
+  complete 2040 @42.5,71.7 optional
+  task "Clear through VanCleef. Use his letter if looted."
+
+step Reach 20
+  zone map 1436
+  tip At 19 use the shore west of the Dagger Hills if the party breaks. Take lone targets, never a full pack. Train at Stormwind before leaving east. Solo estimate: 152 extra kills. If short, by player level: 19: Murloc Tidehunter 28.0,69.2.
+  level 20
+
+step Stormwind transfer
+  zone map 1436
+  tip If the stone is down, fly from Sentinel Hill. Visit Shoni and Baros on this training stop. Rogues take the tower lead before going east. Plan for roughly 803 extra outdoor kills from 20 to 25 solo, before buffs.
+  hearth "Stormwind City"
+  task "Train core ranks and collect supplies. Leave by the east road for Redridge."
+
+step Return: Underground Assault
+  zone map 1453
+  when dungeon "The Deadmines"
+  when complete 2040
+  when level<22
+  turnin 2040
+
+step Letter to the warden
+  zone map 1453
+  when dungeon "The Deadmines"
+  when onquest 373
+  when level<24
+  tip Bring the letter to Baros Alexston. The warden is next.
+  turnin 373
+
+step Thredd lead
+  zone map 1453
+  when dungeon "The Stockade"
+  when turnedin 373
+  when level<24
+  tip Get the warden report done while it is current. Save the Thredd job for the Stockade clear at 25.
+  accept 389
+  turnin 389
+  accept 391
+
+step Arcane Feedback
+  zone map 1436
+  only Human,Priest
+  accept 5676
+  turnin 5676
+
+step Poisons lead
+  zone map 1453
+  only Rogue
+  tip Pick this up on the eastbound transfer. Reach 80 Lockpicking at Alther’s Mill before attempting the chest.
+  accept 2360
+
+step Cat Form • 20
+  zone map 1436
+  only Druid
+  when !knows 768
+  tip Return to Dendrite. Follow your spirit to the barrow dens; collect relics around 72,66 / 75,67 / 74,65. Find the avatar uphill, report to Dendrite and Mathrengyl, then hearth back. This unlock merits the detour.
+  task "Use Moonglade and Silva’s flight to reach Mathrengyl in Darnassus. Start the Great Cat Spirit."
+
+step Lake Everstill
+  zone map 1433
+  tip Cross the bridge to Lakeshire. Take the flight point now for the Riverglades transfer. Skip the dive and its low-level chain.
+  enter "Redridge Mountains"
+  getfp "Lakeshire"
+
+step Mill and orc stores
+  zone map 1433
+  when level<23
+  tip Open the weapon and supply caches at the edge of the Blackrock camps. Skip camped crates. Rogues: use the mill lockboxes before leaving.
+  accept 98387
+  collect 280841 x8 quest 98387.1 @68.3,79.4
+  collect 280839 x10 quest 98387.2 @67.4,78.9
+  turnin 98387
+
+step Reach 22
+  zone map 1433
+  tip At 20 use 19-20 Greater Tarantulas, then 20-21 Outrunners. At 21 take 21-22 Rabid Shadowhides near 66,54. Skip Bellygrub and ride south. Solo estimate: 317 extra kills. If short, by player level: 20: Blackrock Outrunner 63.5,58.5; 21: Rabid Shadowhide Gnoll 66.3,54.2.
+  level 22
+
+step Travel: Duskwood
+  zone map 1431
+  enter "Duskwood"
+  getfp "Darkshire"
+  sethome "Darkshire"
+
+step Darkshire
+  zone map 1431
+  when level<25
+  tip Save this hearth for Raven Hill. Deliver the last two quests in the west, not now.
+  accept 56
+  accept 164
+  accept 165
+
+step Tranquil Gardens
+  zone map 1431
+  when level<26
+  tip Pull Warriors and Mages outside Tranquil Gardens at 22. Skip the level 26 Insane Ghoul.
+  kill 48 x8 quest 56.1
+  kill 203 x6 quest 56.2
+  turnin 56
+  accept 57
+
+step Reach 23
+  zone map 1431
+  tip At 22 kill 21-23 skeletons at the cemetery gate. Move west at 23. Solo estimate: 152 extra kills. If short, by player level: 22: Skeletal Warrior 78.6,70.8.
+  level 23
+
+step Western deliveries
+  zone map 1431
+  when level<25
+  tip Go north to the hermit and west to Sven. No return parcels.
+  turnin 165
+  turnin 164
+
+step Raven Hill
+  zone map 1431
+  when level<28
+  tip At 23 take 23-24 Horrors and level 24 Fiends on the perimeter. Add 25s at 24. Leave the north elites alone.
+  kill 531 x15 quest 57.1
+  kill 202 x15 quest 57.2
+
+step Reach 25
+  zone map 1431
+  tip Take level 23-24 Horrors and 24-25 Fiends on the perimeter. At 24 leave the 22s behind. Rogues: exit west for the tower. Solo estimate: 334 extra kills. If short, by player level: 23: Skeletal Horror 21.3,42.9; 24: Skeletal Fiend 23.8,44.
+  level 25
+
+step Tower on the way out
+  zone map 1436
+  only Rogue
+  tip Cross into Westfall from the western road. Sap Klaven or bring a friend. Take the journal. Do not farm or solo the elite.
+  turnin 2360
+  accept 2359
+  task "Pick Pocket the Malformed Defias Drone, then loot the upstairs chest."
+  complete 2359 @70.5,74.1
+
+step Travel: Darkshire
+  zone map 1431
+  hearth "Darkshire"
+
+step One city return
+  zone map 1431
+  when level<28
+  tip If the stone is down, use the road back through Duskwood. Leave on the gryphon, not on foot.
+  turnin 57
+
+step Travel: Stormwind
+  zone map 1431
+  tip Plan for roughly 598 extra outdoor kills from 25 to 28 solo, before buffs.
+  fly "Stormwind"
+
+step Learn Poisons
+  zone map 1453
+  only Rogue
+  tip Shaw teaches Poisons. For Touch of Zanzil, get a disease cleanse or see Doc Mixilpixil below SI:7 for the cure.
+  turnin 2359
+
+step Stockade jobs
+  zone map 1453
+  when dungeon "The Stockade"
+  when level>=25
+  when level<28
+  tip Route via Old Town before the prison gate. Red bandanas are incidental.
+  accept 388
+  accept 387
+
+step 25 • GO DO THE STOCKADE NOW
+  zone map 1453
+  when level<28
+  tip Sweep both wings, including Thredd if you have the letter chain. Keep a quick team to 26–27. No group: finish 26 on Raven Hill skeletons or head to the Wetlands now.
+  task "Go downstairs beside Warden Thelwater. Form a short prison clear."
+
+step Inside: The Stockade
+  zone map 1453
+  when dungeon "The Stockade"
+  when level>=25
+  when level<28
+  tip Count 10 prisoners, 8 convicts and 8 insurgents. Loot Thredd and any red wool bandanas. Do not reset for cloth.
+  enter "The Stockade" @50.8,67.0
+  complete 387 @50.8,67.0 optional
+  complete 388 @50.8,67.0 optional
+  complete 391 @50.8,67.0 optional
+  task "Finish both wings, then report outside."
+
+step Return: Quell The Uprising
+  zone map 1453
+  when dungeon "The Stockade"
+  when complete 387
+  when level<28
+  turnin 387
+
+step Return: The Stockade Riots
+  zone map 1453
+  when dungeon "The Stockade"
+  when complete 391
+  when level<31
+  tip If the chain was unavailable, walk past the warden. No follow-up investigation.
+  turnin 391
+
+step Return: The Color of Blood
+  zone map 1453
+  when dungeon "The Stockade"
+  when complete 388
+  when level<28
+  turnin 388
+
+step Dalaran pair for later
+  zone map 1453
+  when dungeon "City of Dalaran"
+  when level>=24
+  when level<35
+  tip Andromath in the Mage Quarter and Shylamiir in the Park. Keep both to the Dalaran sewer. No early return.
+  accept 92489
+  accept 92456
+
+step Supply the north
+  zone map 1453
+  tip Keep Stormwind bound for the transfer south at 33.
+  sethome "Stormwind City"
+  task "Train. Mail check: 10 Turtle Meat and 1 Soothing Spices. Clear at least ten log slots."
+
+step Silk in passing
+  zone map 1453
+  when level>=26
+  collect 4306 x60 anywhere optional
+  turnin 7793 direct optional
+  task "Trade 60 Silk if staged. Otherwise leave now."
+
+step Take the Deeprun Tram
+  zone map 1453
+  tip Board in the Dwarven District. Leave through Tinker Town.
+  getfp "Stormwind"
+  goto 69.58,30.27 "Deeprun Tram"
+  enter "Ironforge"
+  getfp "Ironforge"
+
+step A Lack of Fear
+  zone map 1455
+  only Dwarf,Priest
+  accept 5641
+  turnin 5641
+
+step Contingency Plan
+  zone map 1455
+  only Gnome,Priest
+  accept 94818
+  turnin 94818
+
+step Water Totem • travel exception
+  zone map 1455
+  only Shaman
+  tip Follow the class guide Call of Water (Alliance): Wetlands falls at 65.8,76.5, then Redridge and Ashenvale. This healing unlock costs several crossings. Resume at the Ironforge flight master after it, or defer it for pace.
+  task "Take Call of Water at Eldrun in the Mystic Ward and start at Norric in Loch Modan if healing."
+
+step North through Dun Algaz
+  zone map 1455
+  tip Do not take the dam drop. Turn uphill at Whelgar’s site before continuing to the harbor.
+  goto 55.89,47.87 "Ironforge flight master" map 1455
+  fly "Thelsamar"
+  enter "Wetlands"
+  task "From Thelsamar follow the west shore north. Take the Dun Algaz tunnels and stay west on the road."
+
+step Whelgar dig
+  zone map 1437
+  when level<29
+  tip Open the named relics on the terraces. Take level 24-25 Screechers or 25-26 Scytheclaws. Do not take the lower raptor quota.
+  accept 299
+  collect 2658 quest 299.1
+  collect 2659 quest 299.2
+  collect 2660 quest 299.3
+  collect 2661 quest 299.4
+  turnin 299
+
+step Reach 27
+  zone map 1437
+  tip At 25 clear 24-26 around the dig. At 26 move up to 26-27 Mottled Razormaws and Dragonmaw Raiders. Solo estimate: 382 extra kills. If short, by player level: 25: Mottled Scytheclaw 32.8,51.0; 26: Mottled Razormaw 32.2,48.7.
+  level 27
+
+step Travel: Menethil Harbor
+  zone map 1437
+  getfp "Menethil Harbor"
+
+step Menethil stop
+  zone map 1437
+  when level<30
+  tip Pick up Captain Stoutfist’s plans in the keep. Keep your Stormwind bind.
+  accept 98221
+
+step Pick up Ardin’s lead
+  zone map 1437
+  when dungeon "Excavation Site: Wetlands"
+  when level>=27
+  when level<33
+  tip Caitlin near the inn. Cross the road for Angerfang before the dungeon.
+  accept 95647
+
+step Angerfang
+  zone map 1437
+  when level<30
+  tip Burn all four sets of plans in the encampment. Pull casters behind tents. Do not chase War Banners.
+  interact 671481 quest 98221.1 @45.6,42.7
+  interact 671486 quest 98221.2 @49.4,46.8
+  interact 671483 quest 98221.3 @45.4,45.7
+  interact 671487 quest 98221.4 @38.5,46.1
+
+step Reach 28
+  zone map 1437
+  tip Alternate 26-27 Raiders with 28 Shadowwarders along the camp edge. Protect the solo pull by breaking line of sight around the tents. Solo estimate: 216 extra kills. If short, by player level: 27: Dragonmaw Swamprunner 47.9,48.6.
+  level 28
+
+step 28 • GO DO EXCAVATION SITE: WETLANDS NOW
+  zone map 1437
+  when level<32
+  tip Use the live entrance near 48,56.5. The older guide marks the dig at 52,65. Find Ardin inside. Do not run extra waves for hides.
+  task "Go to the excavation east of Whelgar. Approach from the road south."
+
+step Inside: Excavation Site: Wetlands
+  zone map 1437
+  when dungeon "Excavation Site: Wetlands"
+  when level>=28
+  when level<33
+  tip Find Ardin Grassman inside. Hand in Lost in the Thicket Things and take Heartwoven. Only use a Titan Relic if it drops. Skip the follow-up to Ironforge.
+  enter "Excavation Site: Wetlands" @48.0,56.5
+  complete 95647 @48.0,56.5 optional
+  turnin 95647 @48.0,56.5 optional
+  task "Take Heartwoven inside and finish the clear. Leave west."
+
+step Relic on the west road
+  zone map 1437
+  when dungeon "Excavation Site: Wetlands"
+  when level<33
+  tip No reset or city leg for the relic.
+  task "If the Titan Relic dropped, give it to Whelgar on the way to Menethil. Decline the prism."
+
+step Take the harbor payout
+  zone map 1437
+  when level<30
+  tip Trade, sell, and buy food before leaving the harbor.
+  turnin 98221
+
+step Return: Heartwoven
+  zone map 1437
+  when dungeon "Excavation Site: Wetlands"
+  when onquest 95809
+  when level<33
+  turnin 95809
+
+step Boat to Southshore
+  zone map 1437
+  tip Confirm Southshore, not Auberdine. Keep the Stormwind hearth. No run through Arathi. Plan for roughly 1,090 extra outdoor kills from 28 to 33 solo, before buffs.
+  goto 4.49,56.66 "Southshore boat"
+  enter "Hillsbrad Foothills"
+  getfp "Southshore"
+
+step Soothing Turtle Bisque
+  zone map 1424
+  when level<33
+  tip Do not farm or wait for mail.
+  collect 3712 x10 anywhere optional
+  collect 3713 x1 anywhere optional
+  turnin 555 direct optional
+  task "Chef Jessen: 10 Turtle Meat and 1 Soothing Spices if staged."
+
+step Southshore jobs
+  zone map 1424
+  when level<32
+  tip Collect the two jobs in town. Start on the east beach, not the higher Torn Fin camp.
+  accept 536
+  accept 505
+
+step Reach 30
+  zone map 1424
+  tip Work the southeast beach at 60,75. Pull 28-29 Shorestalkers first and 29-30 Screamers as you go. At 29 add level 30 Shorehunters. Solo estimate: 431 extra kills. If short, by player level: 28: Daggerspine Shorestalker 66.4,83.3; 29: Daggerspine Screamer 66.5,82.9.
+  level 30
+
+step Torn Fin strip
+  zone map 1424
+  when level<32
+  tip At 30 take 30-31 Oracles and level 31 Tidehunters. Leave 32s for 31. Do not chase swimmers.
+  kill 2377 x10 quest 536.1
+  kill 2376 x10 quest 536.2
+  turnin 536
+  accept 564
+
+step Reach 32
+  zone map 1424
+  tip At 30 take level 30-31 Cave Yetis near 42,33. At 31 add 31-32 Ferocious Yetis on the north side. Form for Dalaran. Solo estimate: 467 extra kills. If short, by player level: 30: Cave Yeti 42.1,33.2; 31: Ferocious Yeti 43.4,27.8.
+  level 32
+
+step Travel: Alterac Mountains
+  zone map 1424
+  enter "Alterac Mountains"
+
+step Hills above town
+  zone map 1424
+  when level<35
+  tip At 32 take 32-33 Footpads and 33 Thieves on the Alterac road. Check both documents and skirt the wizards. Take 32-33 lions on the return. Cash in at Southshore.
+  kill 2240 x12 quest 505.1
+  kill 2241 x8 quest 505.2
+  accept 510 object 1738 @58.5,68.0 map 1416
+  accept 511 object 1738 @58.5,68.0 map 1416
+  enter "Hillsbrad Foothills"
+  kill 2406 x8 quest 564.1
+  kill 2407 x10 quest 564.2
+  turnin 505
+  turnin 564
+  turnin 510
+  turnin 511
+  accept 514
+
+step Sewer introduction
+  zone map 1424
+  when dungeon "City of Dalaran"
+  when level>=30
+  when level<35
+  tip Go northwest to the west side of the Dalaran dome. The Image of Archmage Modera is outside, on the Silverpine side. Do not enter the city gates.
+  accept 92432
+  enter "Silverpine Forest"
+  turnin 92432
+  accept 92457
+  accept 92458
+
+step 32 • GO DO CITY OF DALARAN NOW
+  zone map 1424
+  when level<35
+  tip Take only available jobs. Hand Modera both finished jobs outside. The Stormwind pair is good through 34.
+  task "Use the western sewer at Alterac 9,60. Check for four jobs before entering."
+
+step Inside: City of Dalaran
+  zone map 1416
+  when dungeon "City of Dalaran"
+  when level>=32
+  when level<35
+  tip Kill Arcanic Enigma. Use the plant after Fel Ancient. Loot the mote off the Shade. Take eight Seeking, eight Saturated and Mana Echo. No reset for missing counters.
+  enter "City of Dalaran" @8.8,59.5
+  complete 92489 @8.8,59.5 optional
+  complete 92456 @8.8,59.5 optional
+  complete 92457 @8.8,59.5 optional
+  complete 92458 @8.8,59.5 optional
+  task "Finish one full clear. Keep the group if the next run beats outdoor XP."
+
+step Return: Heart of Disruption
+  zone map 1421
+  when dungeon "City of Dalaran"
+  when complete 92458
+  when level<35
+  turnin 92458
+
+step Return: Starving Arcane
+  zone map 1421
+  when dungeon "City of Dalaran"
+  when complete 92457
+  when level<35
+  turnin 92457
+
+step Reach 33
+  zone map 1424
+  tip If short at 32, take Mountain Lions near Alterac 29.4,70.4. Solo estimate: 192 extra kills here, then about 1,148 from 33 to 37. Time ten outdoor minutes with /sqxp solo and /sqxp stop before the summon.
+  level 33
+
+step Scarlet check at the sewer
+  zone map 1416
+  when level<35
+  tip Only with a summon. At 33 choose Graveyard; at 34 choose Library instead. Skip packs two below. Leave after one wing or sooner for stale trash, zero XP or a broken group. No Armory or Cathedral. Use /sqxp left 37 before the jungle. /sqxp run before the summon, /sqxp stop on exit.
+  task "Skip Scarlet unless five players and a summon to the door are ready now."
+
+step Stormwind return
+  zone map 1453
+  tip Bank the finished city pair before 35. Skip any missing item. Withdraw seven Jungle Remedies and twenty Mageweave if staged, then use the tram.
+  hearth "Stormwind City"
+  task "Open staged mail, train core skills, and reserve mount money."
+
+step Return: A Green Sample
+  zone map 1453
+  when dungeon "City of Dalaran"
+  when complete 92456
+  when level<35
+  turnin 92456
+
+step Return: Power Overwhelming
+  zone map 1453
+  when dungeon "City of Dalaran"
+  when complete 92489
+  when level<35
+  turnin 92489
+
+step The Islander
+  zone map 1453
+  only Warrior
+  when !knows 2458
+  tip Stance unlock only. If already learned, skip the island trip.
+  accept 1718 npc 5479
+
+step Take the Deeprun Tram
+  zone map 1453
+  tip Board in the Dwarven District. Leave through Tinker Town.
+  getfp "Stormwind"
+  goto 69.58,30.27 "Deeprun Tram"
+  enter "Ironforge"
+  getfp "Ironforge"
+
+step Hall of Explorers
+  zone map 1455
+  when level<36
+  tip Report while passing through the Hall. Leave for the inn.
+  turnin 514
+
+step Cloth: Tinker Town and Mystic Ward • silk
+  zone map 1455
+  tip One time per quartermaster. Do not chase missing stacks.
+  collect 4306 x60 anywhere optional
+  turnin 7808 direct optional
+  collect 4306 x60 anywhere optional
+  turnin 7803 direct optional
+  task "Hand over 60 of each listed cloth already in your bags or skip."
+
+step Air Totem
+  zone map 1455
+  only Shaman
+  tip Unlock only. Return to Ironforge after the totem. Do not take the gear chain.
+  task "Take Call of Air from Eldrun. Visit Veyric in Arathi at 59,27 for the Air Totem."
+
+step Ironforge anchor
+  zone map 1455
+  tip Keep this bind through Un’Goro. Use the flight point for the next transfer.
+  sethome "Ironforge"
+
+step Warrior crossing
+  zone map 1455
+  only Warrior
+  when onquest 1718
+  tip Only for Berserker Stance. If skipped, stay in Ironforge.
+  goto 55.89,47.87 "Ironforge flight master" map 1455
+  fly "Menethil Harbor"
+
+step South pier
+  zone map 1437
+  only Warrior
+  when onquest 1718
+  tip Take the Theramore sailing, not the northern dock. Keep Ironforge bound.
+  goto 4.74,63.76 "Boat to Theramore"
+  enter "Dustwallow Marsh"
+
+step Theramore arrival
+  zone map 1445
+  only Warrior
+  when onquest 1718
+  tip Collect the flight point at the harbor before swimming north.
+  goto 71.73,56.66 "Boat landing at Theramore" map 1445
+  getfp "Theramore"
+
+step Berserker Stance
+  zone map 1413
+  only Warrior
+  when onquest 1718,1719
+  tip Swim north from Theramore. Stand on the grate, beat the challengers and Big Will, then hearth. No axe chain.
+  enter "The Barrens"
+  turnin 1718
+  accept 1719
+  complete 1719 @68.6,48.7
+  turnin 1719
+  hearth "Ironforge"
+
+step Rebel Camp road
+  zone map 1455
+  tip Take the west road to the fork, then turn south through the pass. Skip Booty Bay entirely.
+  goto 55.89,47.87 "Ironforge flight master" map 1455
+  fly "Darkshire"
+  enter "Stranglethorn Vale"
+  goto 38.0,3.3 "Rebel Camp" map 1434
+
+step Kurzen outer yard
+  zone map 1434
+  when level<35
+  tip Use mailed Jungle Remedies or loot them on these pulls. Never stay for the last bottle.
+  accept 203
+  accept 204
+
+step Supply crates
+  zone map 1434
+  when level<35
+  tip At 33 clear fighters on the fence. At 34 take only 33s. Check a supply crate for the extract, then turn back.
+  kill 937 x15 quest 203.1
+  collect 2634 quest 204.2 @44.4,9.7 optional
+  collect 2633 x7 anywhere optional
+
+step Return: The Second Rebellion
+  zone map 1434
+  when complete 203
+  when level<35
+  turnin 203
+
+step Return: Bad Medicine
+  zone map 1434
+  when complete 204
+  when level<36
+  turnin 204
+
+step Reach 34
+  zone map 1434
+  tip Stay by the compound for 32-34 fighters and wranglers if doing Special Forces. Otherwise move west to 33-34 Scavengers at 31,13. Do not come back for the cave. Solo estimate: 232 extra kills. If short, by player level: 33: Kurzen Jungle Fighter 43.6,9.7.
+  level 34
+
+step Special Forces
+  zone map 1434
+  when turnedin 203
+  when turnedin 204
+  when level<35
+  tip Only if both yard jobs finished while still at camp. Stay at the first bend of the cave. Pull level 33-35 singles, avoid the colonel and skip if contested.
+  accept 574
+  kill 938 x10 quest 574.1
+  kill 941 x6 quest 574.2
+  turnin 574
+
+step Zul’Kunda perimeter
+  zone map 1434
+  when level<37
+  tip At 34 take the outer 34-35 scouts and hunters. If the cage is safe, start the key job. One pass, no escort.
+  accept 97329
+  collect 277957 quest 97329.1 optional
+
+step Return: Where's the Key?
+  zone map 1434
+  when complete 97329
+  when level<37
+  turnin 97329
+
+step Reach 35
+  zone map 1434
+  tip Take Scouts and Hunters around 23,13. Use the ridge to break line of sight. If busy, take Crystal Spine Basilisks around 24,18. Solo estimate: 292 extra kills. If short, by player level: 34: Bloodscalp Scout 24.4,11.2.
+  level 35
+
+step Reach 36
+  zone map 1434
+  tip At 35 alternate 34-35 trolls and 35-36 Lashtail Raptors around 32,25. Stop at 36. Solo estimate: 305 extra kills. If short, by player level: 35: Lashtail Raptor 32.4,24.6.
+  level 36
+
+step Reach 37
+  zone map 1434
+  tip At 36 work 35-36 Lashtails. If you stayed by the ruins, take 36-37 Headhunters on the western edge at 20,12. Leave for the pass at 37. Solo estimate: 319 extra kills. If short, by player level: 36: Lashtail Raptor 32.4,24.6.
+  level 37
+
+step North out of the jungle
+  zone map 1434
+  tip Take the north road back to Darkshire and fly. From Lakeshire follow the road north through the pass. No Stormwind stop. Plan for roughly 2,347 extra outdoor kills from 37 to 44 solo, before buffs.
+  enter "Duskwood"
+  goto 77.59,44.38 "Darkshire flight master" map 1431
+  fly "Lakeshire"
+  goto 44.8,8.9 "Blackrock Pass" map 1433
+  enter "Riverglades"
+  goto 16.0,68.5 "Bristle Hills entrance" map 2548
+
+step Road to Southern Watch
+  zone map 2548
+  when level<39
+  tip At 37-38 take the report east. Skip Snargl, even if the poster is up.
+  accept 95147
+  turnin 95147
+  accept 95148
+  accept 94678
+
+step Saw blades
+  zone map 2548
+  when level<40
+  tip Cut north to Turner before clearing the hills. If the western camps are crowded, skip the blades.
+  accept 94931
+
+step Bristle Hills sweep
+  zone map 2548
+  when level<39
+  tip Open eight wooden crates for saw blades while clearing the west tents. At 38 take only level 37-38 gnolls. Skip any missing blades.
+  kill 255770 x8 quest 94678.1
+  kill 255772 x8 quest 94678.2
+  kill 255769 x6 quest 94678.3
+  complete 94931 @19.89,68.07 optional
+
+step Return: Gnoll Infestation
+  zone map 2548
+  when complete 94678
+  when level<40
+  turnin 94678
+
+step Return: Stolen Saws
+  zone map 2548
+  when complete 94931
+  when level<40
+  turnin 94931
+
+step Benjy by the river
+  zone map 2548
+  when level<39
+  tip Take only 36-38 at 37, then 37-39 at 38. Work both banks by the grange. No shells, heads, manure or escort. Leave missing oracles if they fall out of range.
+  accept 94614
+  kill 258574 x8 quest 94614.1 optional
+  kill 258573 x8 quest 94614.2 optional
+
+step Return: Freshwater Fiends
+  zone map 2548
+  when complete 94614
+  when level<40
+  turnin 94614
+
+step West gate of Farholde
+  zone map 2548
+  tip Keep Ironforge bound. Get the flight point even if you skipped the western jobs.
+  getfp "Farholde Keep"
+
+step Return: Southern Watch Gnoll Report
+  zone map 2548
+  when onquest 95148
+  when level<39
+  turnin 95148
+
+step Chapel loft
+  zone map 2548
+  when level<40
+  tip Use the stairs inside. Skip if all bats are two levels below you.
+  accept 95603
+  kill 262037 x5 quest 95603.1
+  turnin 95603
+
+step Chapel candles
+  zone map 2548
+  when turnedin 95603
+  when level<40
+  tip After returning the five candles, use Rowland’s bundle at three graves beside the chapel.
+  accept 95613
+  buy 17028 x5 npc 272437 @62.2,86.0
+  turnin 95613
+  accept 95615
+  use 269997 quest 95615.1 @61.9,83.8
+  turnin 95615
+
+step Foreman’s request
+  zone map 2548
+  when level<40
+  tip Check the wheelbarrow on the way to Sunnyglade. No lumber camp follow-up.
+  accept 95943
+
+step Keep to the plains
+  zone map 2548
+  when level<42
+  tip Take both jobs on the way through the keep. Leave by the north road.
+  accept 94877
+  accept 94879
+
+step Terral’s Watch
+  zone map 2548
+  when level<41
+  tip Use the meadows north of Cornelius. Watch for the elite Ghostmaw by the river.
+  accept 94924
+
+step Reach 38
+  zone map 2548
+  tip At 37 take 37-38 Tallstriders and level 38 lions west of the tower. Leave the river if Ghostmaw is close. At 38 move to the Poachers. Solo estimate: 260-261 extra kills. If short, by player level: 37: Roving Tallstrider 56.1,61.
+  level 38
+
+step Poachers
+  zone map 2548
+  when level<41
+  tip Work between 53,58 and 60,59. Ignore hides and beaks.
+  kill 259052 x12 quest 94924.1
+  turnin 94924
+
+step Field orders
+  zone map 2548
+  when turnedin 94924
+  when level<41
+  tip Take these on the way out, not as a separate trip. Do the fields after Sunnyglade.
+  accept 95064
+  accept 95426
+
+step Roadside crate
+  zone map 2548
+  when level<40
+  tip Check the broken wheelbarrow on the way from the poachers to Sunnyglade. Leave without the crate if the path is guarded.
+  complete 95943 @51.13,57.21 optional
+
+step Sunnyglade surface
+  zone map 2548
+  when level<42
+  tip Take Claire’s catalyst. Use it on ritual circles and fill it during the surface kills. No cave, elite ogre or bone farm. Do the kills below while here.
+  accept 95642
+  task "Use the catalyst on circles while doing the house sweep. Hand it in only if full."
+
+step Houses and pages
+  zone map 2548
+  when level<40
+  tip At 38 take 37-38 Neophytes first, then level 39 singles. Skip 37s at 39. Grab five white pages in the houses and use the catalyst at the circles. No second lap.
+  kill 256798 x8 quest 94877.3
+  kill 256952 x8 quest 94877.1
+  kill 254560 x8 quest 94877.2
+  complete 94879 @47.05,48.66 optional
+  complete 95642 @47.8,50.0 optional
+
+step Return: Abominable Magics
+  zone map 2548
+  when complete 95642
+  when level<42
+  turnin 95642
+
+step Reach 39
+  zone map 2548
+  tip Use 38-39 lions or poachers below Sunnyglade. At 38 pull only 39s from the Raider line. At 39 open up the level 40 casters. Solo estimate: 294-295 extra kills. If short, by player level: 38: Rog'mar Poacher 58.2,58.9.
+  level 39
+
+step Northern training ground
+  zone map 2548
+  when turnedin 94924
+  when level<41
+  tip Stay north of the fort around 57-61,34-37. Avoid the 55 guards along the wall. Take up to eight crates while killing trainees. Stop on quest credit.
+  kill 256749 x12 quest 95064.1 @58.1,35.6
+  complete 95426 @60.14,35.86 optional
+
+step Return: Preventative Measures
+  zone map 2548
+  when complete 95064
+  when level<41
+  turnin 95064
+
+step Return: Rog'mar Supplies
+  zone map 2548
+  when complete 95426
+  when level<41
+  turnin 95426
+
+step Field report
+  zone map 2548
+  when turnedin 95064
+  when turnedin 95426
+  when level<41
+  tip Take the report on the way back across the plains.
+  accept 95066
+
+step Return: Foreman's Plight
+  zone map 2548
+  when complete 95943
+  when level<40
+  turnin 95943
+
+step Return: The Rog'mar Situation
+  zone map 2548
+  when onquest 95066
+  when level<41
+  turnin 95066
+
+step Return: Scraps of Knowledge
+  zone map 2548
+  when complete 94879
+  when level<42
+  turnin 94879
+
+step Return: Saving Sunnyglade
+  zone map 2548
+  when complete 94877
+  when level<42
+  turnin 94877
+
+step Orchard
+  zone map 2548
+  when turnedin 94877
+  when level<40
+  tip Pick six apples from trees near the inn. No coyote follow-up.
+  accept 95561
+  complete 95561 @63.14,83.31
+  turnin 95561
+
+step Barracks and chapel
+  zone map 2548
+  when turnedin 94877
+  when has 4338 x20
+  when level<42
+  tip Take twenty Mageweave from mail or kills only. Bandage three soldiers near Lowley and report at the chapel.
+  accept 96081
+  collect 4338 x20 anywhere
+  turnin 96081
+  accept 96082
+  use 272126 quest 96082.1 @65.5,79.3
+  turnin 96082
+  accept 96083
+  turnin 96083
+
+step Reach 40
+  zone map 2548
+  tip At 39 chain 38-39 lions and poachers north of the keep or 39-40 Raiders on the south side of Sunnyglade. Leave at 40. Solo estimate: 299 extra kills. If short, by player level: 39: Wildplains Huntress 55.9,57.4.
+  level 40
+
+step Mount stop from Farholde
+  zone map 2548
+  tip Keep the Ironforge bind. Use a class mount if available. Human: Eastvale. Dwarf: Amberstill. Gnome: Steelgrill. Night Elf: Darnassus. Skyborne: Valanaar. No travel for cloth.
+  task "At 40 if unmounted, fly out for riding and rank upgrades. Fly back to Farholde Keep."
+
+step Warlock summons
+  zone map 2548
+  only Warlock
+  tip Felhunter at 30 and the level 20 summon chains send you between continents. Skip for pace unless your party needs their abilities. The class index lists their actual stops.
+  task "Check mount training. Keep the Voidwalker for solo work or Imp for parties."
+
+step Eastwind Shore
+  zone map 2548
+  when level<41
+  tip From Farholde take the east road to the wharf. No delivery to another continent. Skip this whole job above 40.
+  accept 95118
+
+step South beach
+  zone map 2548
+  when level<41
+  tip At 40 take only level 39 Oracles and 40-41 Warriors, one at a time. Skip 38s and Old Rot-Chum. Abandon if short at 41.
+  kill 255898 x8 quest 95118.2 @73,65 optional
+  kill 256801 x8 quest 95118.1 @73,65 optional
+
+step Return: Saltwater Savages
+  zone map 2548
+  when complete 95118
+  when level<43
+  turnin 95118
+
+step Reach 41
+  zone map 2548
+  tip Pull 40-41 Murloc Warriors along the beach. If crowded, take 41 Buccaneers north of the port at 79,49. Leave the 39s at 41. Solo estimate: 370 extra kills. If short, by player level: 40: Murloc Warrior 73.3,62.8.
+  level 41
+
+step North beach
+  zone map 2548
+  when level<44
+  tip Take level 41-42 singles at the bottom of the slope, then level 42 Musketeers. Pull behind a rock. Skip 43s until 42 and avoid Gul’gash, a roaming 49 elite.
+  accept 95119
+  kill 257901 x10 quest 95119.1
+  kill 257910 x10 quest 95119.2
+  turnin 95119
+
+step Keg orders
+  zone map 2548
+  when turnedin 95119
+  when level<46
+  tip Take both on one pass. Do not run up to the raiders yet.
+  accept 95122
+  accept 95123
+
+step Reach 42
+  zone map 2548
+  tip At 41 take 40-41 beach Warriors and 41-42 Buccaneers north of the docks. Pull around cover. Solo estimate: 348 extra kills. If short, by player level: 41: Eastsea Buccaneer 80.5,43.8.
+  level 42
+
+step Reach 43
+  zone map 2548
+  tip At 42 take 41-42 Buccaneers and 42-43 Musketeers around 80,43. Leave the 41s on ding. Solo estimate: 397 extra kills. If short, by player level: 42: Eastsea Musketeer 83.8,44.2.
+  level 43
+
+step 43 • GO DO KROL’DOK ONLY WITH A SUMMON
+  zone map 2548
+  when level<44
+  tip Do not cross the zone for the key or the elite chain. Keep Ironforge bound. A return summon beats riding back. Compare door-to-door XP against the bluff.
+  task "One clear only if the group has a summon in and a quick return to the port. Otherwise skip."
+
+step Powder ridge
+  zone map 2548
+  when turnedin 95119
+  when level<46
+  tip Take 43-44 Bombardiers and 44 Raiders. At 44 add 45s. Open five powder kegs during these pulls. Skip the ships and Admiral.
+  kill 257916 x8 quest 95122.2 @79.1,33.8
+  kill 257915 x8 quest 95122.1 @76,35
+  complete 95123 @79.05,33.89 optional
+
+step Return: Unchecked Expansion
+  zone map 2548
+  when complete 95122
+  when level<46
+  turnin 95122
+
+step Return: A Blast Ye Scurvy Dogs!
+  zone map 2548
+  when complete 95123
+  when level<46
+  turnin 95123
+
+step Reach 44
+  zone map 2548
+  tip At 43 use 42-43 Musketeers on the first bluff and 43-44 Bombardiers above the camp. If crowded, pull 44 Raiders. Board at 44. Solo estimate: 378 extra kills. If short, by player level: 43: Eastsea Bombardier 78.4,34.5.
+  level 44
+
+step Powderfuse sailing
+  zone map 2548
+  tip Take the ship across to the Tanaris coast. Stay on until the pier. No flight point at either end. Plan for roughly 2,138 extra outdoor kills from 44 to 49 solo, before buffs.
+  goto 79.45,52.71 "Boat to Steamwheedle Port"
+  enter "Tanaris"
+  goto 67.6,23.15 "Boat landing at Steamwheedle Port" map 1446
+
+step Steamwheedle pier
+  zone map 1446
+  when level<47
+  tip Take both at the pier on landing. Ignore pirate hats, Caliph and the low bandit camp.
+  accept 2875
+  accept 8366
+
+step Lost Rigger Cove
+  zone map 1446
+  when level<47
+  tip Follow the shore south through the tunnel. Pull from the outside toward Andre, then finish the dock counters on the way back to the port. Leave missing bosses and camped packs.
+  kill 7855 x10 quest 8366.1
+  kill 7856 x10 quest 8366.2
+  kill 7857 x10 quest 8366.3
+  kill 7858 x10 quest 8366.4
+  collect 9246 quest 2875.1
+  turnin 8366
+  turnin 2875
+
+step Ride west
+  zone map 1446
+  tip Follow the road inland. Equip upgrades, repair and pull the next party together.
+  getfp "Gadgetzan"
+
+step Reach 45
+  zone map 1446
+  tip Use 43-45 Wastewander Rogues and Assassins at 59,37. Skip the lower camp. Form for ZF. Solo estimate: 352 extra kills. If short, by player level: 44: Southsea Pirate 70.9,45.9.
+  level 45
+
+step ZF stack
+  zone map 1446
+  when dungeon "Zul'Farrak"
+  when level>=45
+  when level<47
+  tip Pick up the rod, temper and scarab shells in Gadgetzan. Do not travel to Booty Bay for a breadcrumb or to the Hinterlands for a mallet.
+  accept 2768
+  accept 3042
+  accept 2865
+
+step 45 • GO DO ZUL’FARRAK NOW
+  zone map 1446
+  when level<48
+  tip Clear the pyramid waves. Talk to Sergeant Bly after the event and defeat him for the rod. Loot normal trolls and scarabs in passing. No Gahz’rilla detour.
+  task "Ride northwest to the sand gate. Tell the group you want the pyramid event."
+
+step Inside: Zul'Farrak
+  zone map 1446
+  when dungeon "Zul'Farrak"
+  when level>=45
+  when level<47
+  tip Guard the prisoners and loot Bly. Bank completed jobs before repeats; ignore unfinished bonus drops.
+  enter "Zul'Farrak" @38.7,20.1
+  complete 2768 @38.7,20.1 optional
+  complete 3042 @38.7,20.1 optional
+  complete 2865 @38.7,20.1 optional
+  task "Finish the pyramid. Return to Gadgetzan with completed jobs before level 47."
+
+step Return: Divino-matic Rod
+  zone map 1446
+  when dungeon "Zul'Farrak"
+  when complete 2768
+  when level<49
+  turnin 2768
+
+step Return: Troll Temper
+  zone map 1446
+  when dungeon "Zul'Farrak"
+  when complete 3042
+  when level<47
+  turnin 3042
+
+step Return: Scarab Shells
+  zone map 1446
+  when dungeon "Zul'Farrak"
+  when complete 2865
+  when level<47
+  turnin 2865
+
+step Reach 48
+  zone map 1446
+  tip Repeat ZF only while faster. Solo at 45 leave Gadgetzan for the assassins. Cross west for ogres at 46, south for rocs at 48. Solo estimate: 1344 extra kills. If short, by player level: 45: Wastewander Assassin 58.8,36.4; 46: Dunemaul Enforcer 40.0,54.5; 47: Dunemaul Brute 40.5,54.3.
+  level 48
+
+step Last Gadgetzan stop
+  zone map 1446
+  when level<52
+  tip Finish local hand-ins before leaving. Keep Ironforge bound. Missing purchases? Skip their jobs rather than farm four colors.
+  accept 3362
+  task "Withdraw 7 each red, yellow, green and blue Power Crystals and 1 Mithril Casing."
+
+step Southwest pass
+  zone map 1446
+  when level<52
+  tip Use the west slope to Thistleshrub Valley. Start on 48-49 Gnarled Thistleshrubs and 49 Rootshapers. Pass the 50s until 49.
+  kill 5490 x8 quest 3362.1
+  kill 5485 x8 quest 3362.2
+
+step Close Tanaris
+  zone map 1446
+  when level<52
+  tip Ride back together for both turn-ins. Repair, stock food and leave south via the western pass. No second Gadgetzan visit.
+  turnin 3362
+
+step Reach 49
+  zone map 1446
+  tip Take 47-49 Searing Rocs at 29,55. Ride down the slope near 27,57 into the crater. Solo estimate: 441-442 extra kills. If short, by player level: 48: Searing Roc 29.2,55.4.
+  level 49
+
+step Travel: Un'Goro Crater
+  zone map 1449
+  tip Plan for roughly 871 extra outdoor kills from 49 to 51 solo, before buffs.
+  enter "Un'Goro Crater"
+
+step Raft to refuge
+  zone map 1449
+  when level<54
+  tip Inspect the boat and submerged pack, then OPEN the pack. Ride the eastern edge north. Give all three contents to Linken. Leave his long follow-up.
+  accept 3844
+  turnin 3844
+  accept 3845
+  use 11107 quest 3845.1 @63.1,69.1
+  collect 11105 quest 3845.2 @63.1,69.1
+  collect 11106 quest 3845.3 @63.1,69.1
+  turnin 3845
+
+step Travel: Marshal's Refuge
+  zone map 1449
+  getfp "Marshal's Refuge"
+
+step Refuge board
+  zone map 1449
+  when level<54
+  tip Get both Marshal jobs and the Bloodpetal counter. Start A-Me only with a casing or if passing the cave. Skip the escort.
+  accept 3881
+  accept 3883
+  accept 4141
+  accept 4243
+
+step Pre-bought crystals
+  zone map 1449
+  when level<55
+  tip Missing a color? Skip this step and the three pylon interactions, not the supplies. No crystal hunting.
+  accept 4284
+  collect 11186 x7 anywhere
+  collect 11188 x7 anywhere
+  collect 11185 x7 anywhere
+  collect 11184 x7 anywhere
+  task "Give J.D. Collie 7 of each color in the back of the cave."
+  turnin 4284
+  accept 4285
+  accept 4287
+  accept 4288
+
+step North ridge
+  zone map 1449
+  when level<55
+  tip Touch the north pylon at 56,12. Find A-Me in the ape cave to the east. Do not wait through a respawn.
+  interact 164955 quest 4285.1 optional
+  turnin 4243
+
+step Repair only
+  zone map 1449
+  when turnedin 4243
+  when level<55
+  tip Use the pre-bought casing and decline the escort. Skip if missing.
+  accept 4244
+  complete 4244 @67.66,16.76
+  turnin 4244
+
+step East cache
+  zone map 1449
+  when level<54
+  tip Collect Bloodpetals on the eastern leg. Take the crate at 68,36 before turning south for the eastern pylon.
+  collect 11316 x15 quest 4141.1 @56.6,35.0
+  collect 11113 quest 3881.1 @68.5,36.5
+  interact 164957 quest 4287.1 optional
+
+step South hive and west cache
+  zone map 1449
+  when level<54
+  tip Use the vial on the hive wall and leave. Grab equipment, touch the west pylon at 23,59, then ride north. Give roaming devilsaurs a wide berth.
+  use 11132 quest 3883.1 @48.7,85.3
+  collect 11112 quest 3881.2 @38.5,66.1
+  interact 164956 quest 4288.1 optional
+
+step Finish the circuit
+  zone map 1449
+  when level<54
+  tip Hand in Making Sense of It to Collie immediately after all three pylons. Skip pylon rows if not carrying the jobs.
+  turnin 3881
+  turnin 3883
+  turnin 4141
+  turnin 4285 optional
+  turnin 4287 optional
+  turnin 4288 optional
+  accept 4321 optional
+  turnin 4321 optional
+  task "Cash out the pylon set in the back cave if complete."
+
+step Reach 51
+  zone map 1449
+  tip Use 49-51 Bloodpetals in the northeast. Work the higher ones as you level. Finish at the refuge. No soil or bone farm. Solo estimate: 870-871 extra kills. If short, by player level: 49-50: Bloodpetal Thresher 64.7,29.3.
+  level 51
+
+step Capital reset
+  zone map 1455
+  tip Do the donations in order. Pass any missing stack. No separate riding or cloth trip. Plan for roughly 2,010 extra outdoor kills from 51 to 55 solo, before buffs.
+  hearth "Ironforge"
+  task "Train and withdraw 120 each of Mageweave and Runecloth for the quartermasters."
+
+step Cloth: Mystic Ward and Tinker Town • mageweave then runecloth
+  zone map 1455
+  tip One time per quartermaster. Do not chase missing stacks.
+  collect 4338 x60 anywhere optional
+  turnin 7804 direct optional
+  collect 14047 x60 anywhere optional
+  turnin 7805 direct optional
+  collect 4338 x60 anywhere optional
+  turnin 7809 direct optional
+  collect 14047 x60 anywhere optional
+  turnin 7811 direct optional
+  task "Hand over 60 of each listed cloth already in your bags or skip."
+
+step No locked pass
+  zone map 1455
+  tip Follow the Badlands cliffs west past Kargath and enter Searing Gorge. Learn the flight point in transit. Skip the level 48-49 Thorium Point board.
+  fly "Thelsamar"
+  enter "Badlands"
+  enter "Searing Gorge"
+  getfp "Thorium Point"
+
+step Cross the mountain
+  zone map 1428
+  tip Go south through the mountain ring, exit southeast and ride to the vigil. Skip the level 50 tablet.
+  enter "Burning Steppes"
+  getfp "Morgan's Vigil"
+
+step Firegut ridge
+  zone map 1428
+  when level<53
+  tip Start at 51 on level 50-52 Ogres and Mages. Take 52 Brutes, adding 53s at 52. Drop the job if no in-band targets remain. Use the live counters.
+  accept 3823
+  kill 7034 x15 quest 3823.1
+  kill 7033 x15 quest 3823.2
+  kill 7035 x7 quest 3823.3
+  turnin 3823
+
+step Reach 53
+  zone map 1428
+  tip Use 51-52 Ogre Mages and 52-53 Firegut Brutes around 78,40. Leave 50s at 52. Avoid dragon patrols. Solo estimate: 919 extra kills. If short, by player level: 51: Firegut Ogre Mage 81.4,44.2; 52: Firegut Brute 80.4,45.1.
+  level 53
+
+step Reach 55
+  zone map 1428
+  tip At 53 take 52-53 Brutes, then 53-54 Slavering Ember Worgs near 58,64. At 54 take Blackrock Worgs and 55 Soldiers near 42,56. Form BRD. Solo estimate: 1091 extra kills. If short, by player level: 53: Slavering Ember Worg 58.4,63.9; 54: Blackrock Worg 48.7,57.6. Plan for roughly 3,006 extra outdoor kills from 55 to 60 solo, before buffs.
+  level 55
+
+step Depths job
+  zone map 1428
+  when dungeon "Blackrock Depths"
+  when level>=55
+  when level<58
+  tip Loot dwarves for packs during the run, never after it. Ignore the long prison and escort chains.
+  accept 4286
+
+step 55 • GO DO BLACKROCK DEPTHS NOW
+  zone map 1428
+  when level<58
+  tip Start with prison and arena. Agree on the reset point. At 56–57 extend toward the bar if the group has access. No ghost key run, escort or full Emperor requirement. Compare /sqxp run with a ten-minute outdoor sample. Stop the timer before cashing packs.
+  task "Ride to the mountain. Take the chain down to the center, descend through the tomb and follow the quarry tunnel."
+
+step BRD • prison to arena
+  zone map 1427
+  when dungeon "Blackrock Depths"
+  when level>=55
+  when level<58
+  tip Keep the party on in-range packs. Loot the packs in passing. Take Attunement to the Core from Lothos only if your party passes the core portal. Bank the fragment on exit.
+  enter "Blackrock Depths" @34.8,85.3
+  complete 4286 @34.8,85.3 optional
+  task "Loot 20 Dark Iron Fanny Packs from dwarves if possible. Repeat only if faster than the outdoor sample and still in range."
+
+step One resupply before Spire
+  zone map 1428
+  tip Resupply only if needed. Skip a special trip for packs. The worg quest waits for the next band.
+  task "Leave together for Morgan’s Vigil if banking packs or taking the worg job. Otherwise stay in the mountain."
+
+step Return: The Good Stuff
+  zone map 1428
+  when dungeon "Blackrock Depths"
+  when complete 4286
+  when level<58
+  tip Hand in only on a resupply stop before level 58.
+  enter "Burning Steppes"
+  turnin 4286
+
+step Reach 58
+  zone map 1428
+  tip Move deeper when dwarves fall two behind. Solo: Soldiers and Sorcerers 55-56 near 41,40, Slayers and Warlocks 56-57 near 38,54, then 57-58 Battlemasters and Bootleggers at 40,30. Solo estimate: 1734 extra kills. If short, by player level: 55: Blackrock Soldier 45.0,56.8; 56: Blackrock Slayer 41.0,33.2; 57: Blackrock Bootlegger 45.8,27.2.
+  level 58
+
+step Worg job
+  zone map 1428
+  when dungeon "Blackrock Spire"
+  when level>=58
+  tip Take this only during the supply stop. Do not leave the instance to pick it up.
+  enter "Burning Steppes"
+  accept 4701
+
+step 58 • GO DO LOWER BLACKROCK SPIRE NOW
+  zone map 1428
+  when level<60
+  tip Kill Omokk, Voone and Halycon on the lower circuit. At Bijou take Belongings only on a normal clear; turn it in on the way back and carry her report if leaving.
+  task "Take the upper chain and ledge to the Spire portal. Inside, take the lower path, not the upper raid door."
+
+step Lower Spire clear
+  zone map 1427
+  when dungeon "Blackrock Spire"
+  when level>=58
+  tip The pin marks the mountain approach, not the Spire door. Stay high, take the chain to the ledge, follow the wall to the balcony. No egg or pet circuit.
+  enter "Blackrock Spire" @34.8,85.3
+  complete 4701 @34.8,85.3 map 1427 optional
+  task "Follow the lower route through the worg pens. Kill Halycon. Reset only while faster than outdoors and still in range."
+
+step If the group breaks
+  zone map 1428
+  when dungeon "Blackrock Spire"
+  when level<60
+  when complete 4701
+  tip Only cash out when leaving the mountain. If you have Bijou’s report bring it to Maxwell next door.
+  enter "Burning Steppes"
+  turnin 4701
+
+step Reach 60
+  zone map 1428
+  tip In Lower Spire, recheck trash each ding. Solo at 59 take only level 58 Bootleggers. Skip every 57. Stop at 60. Solo estimate: 1272 extra kills. If short, by player level: 58: Blackrock Battlemaster 39.2,35.0; 59: Blackrock Bootlegger 45.8,27.2.
+  level 60

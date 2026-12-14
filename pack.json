@@ -1,0 +1,9 @@
+{
+  "id": "sidequest-express",
+  "title": "SideQuest Express",
+  "author": "SideQuest",
+  "version": "1.1.1",
+  "license": "LicenseRef-Personal-Use",
+  "website": "https://sidequest-guild.com/addons/#sidequest-express",
+  "notes": "Community guide for Polestar by SideQuest. Alliance 1-60 on Forever. For dungeon steps, set Discovery > Dungeons to Run them."
+}

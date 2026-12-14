@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>SideQuest Express</title>
+  <defs>
+    <radialGradient id="sky" cx="59%" cy="42%" r="71%">
+      <stop stop-color="#55408c"/><stop offset=".58" stop-color="#221943"/><stop offset="1" stop-color="#09091a"/>
+    </radialGradient>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#fff6bd"/><stop offset=".38" stop-color="#eab857"/><stop offset=".78" stop-color="#986026"/><stop offset="1" stop-color="#f1c467"/>
+    </linearGradient>
+    <linearGradient id="trail" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#8a66ee" stop-opacity=".08"/><stop offset=".6" stop-color="#baa1ff"/><stop offset="1" stop-color="#fff6d9"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#sky)"/>
+  <rect x="12" y="12" width="488" height="488" rx="34" fill="none" stroke="url(#rim)" stroke-width="16"/>
+  <rect x="24" y="24" width="464" height="464" rx="25" fill="none" stroke="#100a23" stroke-width="4"/>
+  <g transform="translate(282 227)" fill="none">
+    <circle r="157" stroke="#110c26" stroke-width="30"/>
+    <circle r="157" stroke="url(#rim)" stroke-width="16"/>
+    <circle r="131" stroke="#dbb777" stroke-width="10" stroke-dasharray="3 22.72"/>
+  </g>
+  <g fill="url(#trail)">
+    <path d="M45 455Q128 272 260 204L309 249Q157 304 45 455Z"/>
+    <path d="M97 474Q170 350 275 296Q166 384 97 474ZM43 376Q106 236 208 203Q100 270 43 376Z"/>
+  </g>
+  <g transform="translate(282 227) rotate(45)">
+    <path d="M0-226 45-46 145 0 42 40 0 203-42 40-145 0-45-46Z" stroke="#180e29" stroke-width="19" stroke-linejoin="round" fill="#fbd367"/>
+    <path d="M0-226V0L-45-46Z M0 0H145L42 40Z M0 0V203L-42 40Z M0 0H-145L-45-46Z" fill="#fff6bf"/>
+    <path d="M0 0H-145L-42 40Z M0 0V203L42 40Z M0-226 45-46 0 0Z" fill="#cb7924"/>
+    <circle r="35" fill="#170d2e" stroke="#ffe59e" stroke-width="9"/>
+    <path d="M0-24 21 0 0 24-21 0Z" fill="#c5aeff"/>
+  </g>
+  <path d="M87 68 94 94 121 102 94 109 87 136 79 109 54 102 79 94Z M404 366 412 397 444 406 412 414 404 444 395 414 366 406 395 397Z" fill="#fff0bd"/>
+</svg>
