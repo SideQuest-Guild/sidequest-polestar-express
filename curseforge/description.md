@@ -16,7 +16,7 @@ This route suits a funded alt with bags, food and supplies. Expect stretches of 
 
 1. Install **Polestar** for **WoW Forever**, then install **SideQuest: Polestar Express**. For manual installation, put both folders from the ZIP directly in `World of Warcraft/_forever_/Interface/AddOns/`, next to Polestar.
 2. Restart WoW. Enable **Polestar Community: SideQuest Express**. Leave **SideQuest Pace** enabled if you want the timer.
-3. Type `/polestar guides`. Under **Community guides**, open **SideQuest Express** and select **Alliance Express: 1–60**. For dungeon steps, set **Options → Discovery → Dungeons → Run them**.
+3. Type `/polestar guides`. Under **Community guides**, open **SideQuest Express** and select **Alliance Express: 1–60**. From level 15, a fresh guide skips earlier stops. Dungeon runs and donations are optional.
 
 If the guide is missing, check `/polestar packs`. Updating mid-run? Resume by the step title rather than an old step number.
 
