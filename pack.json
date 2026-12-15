@@ -2,8 +2,8 @@
   "id": "sidequest-express",
   "title": "SideQuest Express",
   "author": "SideQuest",
-  "version": "1.1.2",
-  "license": "LicenseRef-Personal-Use",
+  "version": "1.2.0",
+  "license": "GPL-3.0-only",
   "website": "https://sidequest-guild.com/addons/#sidequest-express",
   "notes": "Community guide for Polestar by SideQuest. Alliance 1-60 on Forever. Join at your level. Dungeon runs and cloth donations are optional."
 }
