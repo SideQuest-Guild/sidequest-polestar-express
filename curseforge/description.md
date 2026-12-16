@@ -1,19 +1,27 @@
 # SideQuest Express
 
-An Alliance 1–60 guide for World of Warcraft: Forever. Requires [Polestar](https://www.curseforge.com/wow/addons/polestar) and its Forever data. No guild membership required.
+Level an Alliance character from 1 to 60 in **WoW Forever**. Choose Human, Dwarf, Gnome, Night Elf or Skyborne. You’ll need [Polestar](https://www.curseforge.com/wow/addons/polestar) and its Forever data. You don’t need to join the guild.
 
-Start as a Human, Dwarf, Gnome, Night Elf or Skyborne. The guide groups pickups before you leave town, marks class objectives and takes you through Riverglades in one visit. Pick up the saws quest before clearing the gnoll camps. Finish both Eastsea waves before leaving Powderfuse Port.
+## Quest stops
 
-## Install or update
+On Zephras Isle, the arrow takes you south from the Ursera den to Hanaa Nightwind so you can pick up Al’Aketh Thugs before entering the camp. Dwarf Shamans collect both pendants on the troll cave trip, follow the arrows to the Spirit Stone and bring the quartz back to Teo in Anvilmar.
 
-Extract `PolestarPack_SideQuestExpress` and `SideQuestPace` into `_forever_/Interface/AddOns/`. Enable both, then open `/polestar guides` and choose **Community guides → SideQuest Express → Alliance Express: 1–60**.
+In Riverglades, you pick up the saw blade quest before clearing the gnoll camps. In the Blasted Lands, the guide adds up the parts for all five bloodmage quests so you don’t run out halfway through the hand-ins. Mount Hyjal and Silithus round out the route.
 
-Version 1.2 has a new guide ID. Select it after updating. From level 15 a fresh selection skips earlier legs. Levels 41–44 join at Scout Bolain in Riverglades. Skyborne still on Zephras Isle finish the island first. To resume a particular chain, use **Go to…** and search by title.
+You can level solo. Save dungeon quests for a ready group and skip cloth donations if your bags are empty. If you fall behind, **Sweep** steps name nearby mobs and give a kill count. Stop when the step clears, you hit the count or ten minutes pass. Check off any remaining row and move on.
 
-## While you level
+## Get started
 
-- Leave dungeon jobs for a ready group. Cloth donations and slow drops are optional.
-- Behind pace? Sweep rows name nearby targets and a kill count. Check off the row after the listed kills or ten minutes. Leave sooner if it clears. No need to wait for respawns.
-- `/sqxp left` shows XP to the next level. Compare outdoor XP per minute with a dungeon using `/sqxp solo` or `/sqxp run`, then `/sqxp stop` and `/sqxp history`.
+1. Install Polestar and SideQuest Express. For a manual install, extract `PolestarPack_SideQuestExpress` and `SideQuestPace` into `_forever_/Interface/AddOns/` while logged out.
+2. Enable both addons. Type `/polestar guides` and choose **Community guides → SideQuest Express → Alliance Express: 1–60**.
+3. Already leveling? A fresh selection at 13–14 starts in Westfall. At 41–44 it heads to Riverglades. If you’re already there at 38–44, it starts with Scout Bolain. Use **Go to…** to find a specific quest hub.
 
-Adapted from [Polestar Guides](https://github.com/fitzforge/polestar) under GPL-3.0-only. [Source and issue tracker](https://github.com/SideQuest-Guild/sidequest-polestar-express).
+Upgrading from 1.1? Select the guide again. The old step numbers no longer match.
+
+## Compare outdoor and dungeon XP
+
+SideQuest Pace measures XP per minute. Start with `/sqxp solo` outdoors or `/sqxp run` before traveling to a dungeon. Include the wait for your group. Use `/sqxp stop` **before** turning in quests, then `/sqxp history` to compare runs.
+
+[Report a route problem](https://github.com/SideQuest-Guild/sidequest-polestar-express/issues) with your race, level, zone and step title.
+
+Adapted from [Polestar Guides](https://github.com/Polestar-Guides/polestar) under GPL-3.0-only.

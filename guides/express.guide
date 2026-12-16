@@ -38,6 +38,7 @@ step Before the first pull
   skipto entry19 when level>=19
   skipto entry17 when level>=17
   skipto entry15 when level>=15
+  skipto entry13 when level>=13
   tip Take the nearby quests together. Skip optional drops if they don’t come naturally. Sweep rows show extra pulls only when behind pace. Check them off after the listed kills or ten minutes, whichever comes first. /sqxp left shows XP remaining.
   task "Equip bags and stock food and water."
 
@@ -55,30 +56,26 @@ step Northshire Abbey
   accept 33
   accept 1598 only Warlock
 
-step Wolves
+step Wolves and kobolds
   only Human
-  tip Young Wolves and Timber Wolves roam the fields right around the Abbey.
+  tip Circle north from Eagan through the wolves to the Kobold Vermin. Finish both before returning to the Abbey. If a Nibbled-On Book drops, right-click it.
   collect 750 quest 33
-
-step Deputy Willem
-  only Human
-  tip Mages: Khelden Bremen, the mage trainer, stands upstairs in the Abbey: take the stairs inside, the arrow cannot tell the floors apart.
-  accept 18
-  train class
-
-step The kobold camp
-  only Human
-  tip Kobold Vermin dig in the vineyards north-east of the Abbey. Now and then one drops a Nibbled-On Book: right-click it.
   kill 6 quest 7
   collect 247834 x1 optional
   accept 91741 optional
 
+step Brother Paxton
+  only Human
+  when onquest 91741
+  tip Paxton is in the Abbey library. Count the books here before going to Echo Ridge.
+  turnin 91741
+  accept 92124
+  turnin 92124
+  accept 91743
+
 step Northshire Abbey
   only Human
-  turnin 91741 optional
-  accept 92124 optional
-  turnin 92124
-  accept 91743 optional
+  tip Take Brotherhood of Thieves from Deputy Willem at the door. Save the bandanas for the vineyard trip.
   turnin 7
   accept 15
   accept 3100 only Warrior
@@ -89,14 +86,14 @@ step Northshire Abbey
   accept 3104 only Mage
   accept 3105 only Warlock
   turnin 33
+  accept 18
 
 step Echo Ridge Mine: kill these as you meet them
   only Human
   zone Elwynn Forest
-  tip Follow the path north to the mine. Kobold Workers swarm outside it; every kobold in the valley can drop the Stolen Books.
-  tip Now and then a kobold here drops a Nibbled-On Book: right-click it and hand it to Brother Paxton on your next Abbey stop.
-  collect 247839 quest 91743
+  tip Kill Workers outside the mine. Loot Stolen Books as you go. Leave any missing copies for the Laborers inside on the next trip.
   kill 257 quest 15
+  collect 247839 quest 91743 optional
   collect 247834 x1 optional
   accept 91741 optional
 
@@ -105,7 +102,6 @@ step Northshire Abbey
   tip Tordrin Sternblade stands behind the Abbey, by the stables. Khelden Bremen, the mage trainer, stands upstairs in the Abbey: take the stairs inside, the arrow cannot tell the floors apart.
   turnin 15
   accept 21
-  turnin 91741 optional
   turnin 91743 optional
   accept 91745 optional
   turnin 3100 only Warrior
@@ -116,6 +112,15 @@ step Northshire Abbey
   turnin 3104 only Mage
   turnin 3105 only Warlock
   train class
+
+step Late book drop
+  only Human
+  when onquest 91741
+  tip Hand the book in now. Loot the rest on the last mine trip. Don't go back for a missing drop.
+  turnin 91741
+  accept 92124
+  turnin 92124
+  accept 91743
 
 step The Defias camp
   only Human
@@ -129,7 +134,7 @@ step Deputy Willem
   accept 6
   accept 3903
   turnin 1598 only Warlock
-  tip She stands by her cart at the vineyard east of the Abbey.
+  tip Milly Osworth stands by her cart at the vineyard east of the Abbey.
   turnin 3903
   accept 3904
 
@@ -146,13 +151,15 @@ step Milly Osworth
 
 step Kelsey Fargo
   only Human
-  tip She stands outside the mine entrance. Her next errand, The Big Picture, sends you after Shinyfinder Narf inside, a level 3 elite: the guide gives it from level 5, when he is two levels under you.
-  turnin 91745 optional
+  when onquest 91745
+  tip Kelsey stands outside the mine entrance.
+  turnin 91745
 
 step The Big Picture
   only Human
   when level>=5
-  tip From level 5: Kelsey's The Big Picture. Shinyfinder Narf (3, elite) is two levels under you then.
+  when turnedin 91745
+  tip Take Kelsey's job before going inside. Clear the Laborers around Narf first.
   accept 91752
 
 step Inside Echo Ridge Mine
@@ -161,14 +168,14 @@ step Inside Echo Ridge Mine
   tip Now and then a Laborer drops a Nibbled-On Book: right-click it and hand it to Brother Paxton at the Abbey after the mine.
   tip Careful: Shinyfinder Narf (3) is elite: below level 5, leave him be.
   kill 80 quest 21
+  collect 247839 quest 91743 optional
   collect 247834 x1 optional
   accept 91741 optional
 
 step Shinyfinder Narf
   only Human
-  when level>=5
-  tip From level 5 Shinyfinder Narf, a level 3 elite, is two levels under you: he waits down the second turn on the right inside the mine.
-  tip Careful: clear the Laborers around him first and fight him at full health.
+  when onquest 91752
+  tip Take the second right inside the mine. Fight Narf at full health.
   collect 247886 quest 91752
 
 step Northshire Abbey
@@ -177,6 +184,7 @@ step Northshire Abbey
   turnin 6
   turnin 21
   turnin 91741 optional
+  turnin 91743 optional
   accept 54
   accept 96627
   train class
@@ -190,7 +198,6 @@ step Northshire Abbey
   accept 91758
   turnin 91758
   accept 91772
-  accept 2158
   interact 563442 quest 91772.1
 
 step Northshire Abbey
@@ -321,10 +328,15 @@ step Adele Fielder
   complete 97922 @46.38,62.05
   turnin 97922
 
+step Rough Wolf Pelts
+  only Human
+  when skill Skinning 1
+  tip Take Helene's job for the Prowlers by the Eastvale bridge. Skip it if you don't plan to skin them.
+  accept 91751 optional
+
 step The lake shore
   only Human
-  tip Helene Peltskinner, Jason Mathers and Lee Brown stand on the shore of Crystal Lake east of town.
-  accept 91751 optional
+  tip Jason Mathers and Lee Brown stand on the shore of Crystal Lake east of town.
   accept 99127
   accept 99143
 
@@ -432,11 +444,9 @@ step Billy Maclure
 step Elwynn Forest: kill these as you meet them
   only Human
   zone Elwynn Forest
-  tip Overgrown Duskweed grows in the fields around the vineyards and the Stonefield farm; Stonetusk Boars around them give the blood.
-  tip Stonetusk Boars graze between the vineyards and the farm.
-  collect 286215 quest 99130
-  collect 286214 quest 99130
+  tip Kill Stonetusk Boars for both meat and blood as you pick Duskweed between the farms. Take the meat to Bernice as soon as you have four. Finish the petals on the return leg.
   collect 769 quest 86
+  collect 286215 quest 99130
 
 step "Auntie" Bernice Stonefield
   only Human
@@ -451,7 +461,7 @@ step Billy Maclure
 step The Maclure Vineyards: kill these as you meet them
   only Human
   zone Elwynn Forest
-  tip The mine is west of the vineyards. Kobold Miners and Tunnelers fill both levels; Nimsy, a named kobold, holds the picture book in the lower tunnels. Nimsy is elite: grouping up is advised.
+  tip Finish the Duskweed as you head west to Fargodeep. Loot both candles and gold dust from the kobolds on the way down to Goldtooth.
   collect 286214 quest 99130
   complete 62 @40.6,82.3
   collect 772 quest 60
@@ -466,12 +476,8 @@ step The Maclure Vineyards: kill these as you meet them
 
 step Goldtooth
   only Human
-  tip Goldtooth is inside the Fargodeep Mine, not on the hill above it: go in at the mouth and keep left to the back of the mine floor; don't take the stairs up. Defias Bandits around the vineyards drop a Westfall Deed now and then: right-click it.
-  tip Careful: Nimsy (6), a kobold deep in the mine, is elite, and Narg the Taskmaster (10, rare) walks the tunnels: pull the kobolds one at a time.
-  goto 39.5,82.4 "Fargodeep Mine"
+  tip Stay on the lower floor and keep left. Goldtooth is underground. Avoid Nimsy and Narg. Save the necklace for the trip west with Princess's collar.
   collect 981 quest 87
-  collect 1972 x1 optional
-  accept 184 optional
 
 step Goldshire
   only Human
@@ -515,10 +521,8 @@ step Jason Mathers
 step Crystal Lake: kill these as you meet them
   only Human
   zone Elwynn Forest
-  tip The murlocs on the east shore drop the kelp. Skinners: Gray Forest Wolves roam the woods between the lake and the Tower of Azora; Prowlers further east give pelts too.
-  tip Careful: Elder Finseer, a level 11 rare murloc, walks the river by Guard Thomas' bridge, east of the Prowlers' woods: leave him be.
+  tip Loot the kelp from murlocs on the east shore. Skin any Gray Forest Wolves you pass on the way to the tower.
   collect 1256 quest 112
-  collect 247877 quest 91751 optional
 
 step The Tower of Azora
   only Human
@@ -536,12 +540,12 @@ step The bridge
 
 step Downstream and Princess
   only Human
-  tip The Waterlogged Saw, Axe and Toolbox lie in the river south of the bridge. Princess, a big boar, roots in the Brackwell Pumpkin Patch west of the river with her Porcine Entourage: pull the piglets away first. Kill Young Forest Bears on the way; the Prowlers (level 9-10) wait for the walk back to Guard Thomas, after the logging camp and the mine. Careful: Croaky is a level 11 elite on the murloc shore. Only go for his head with a group; otherwise leave him: it's optional.
-  collect 247813 quest 91733
-  kill 822 quest 52
+  tip Follow the west bank south. Detour to Brackwell for Princess, then return up the river. Take bears and Prowlers on both legs. Avoid Croaky without a group.
+  collect 247813 quest 91733 @74.2,76.3 map 1429 era
   collect 1006 quest 88
-  collect 247818 quest 91733
-  collect 247817 quest 91733
+  collect 247818 quest 91733 @77.3,86.7 map 1429 era
+  collect 247817 quest 91733 @76.7,82.4 map 1429 era
+  kill 822 quest 52
 
 step Croaky
   only Human
@@ -577,9 +581,7 @@ step A half-eaten body
 
 step Stone Cairn Lake
   only Human
-  tip Defias Rogue Wizards camp on the shores of Stone Cairn Lake; they drop the Red Linen Bandanas too. Rolf's corpse lies in the murloc village on the north-east shore.
-  tip Careful: the Rogue Wizards cast from range and a Defias Bodyguard (10) walks the shore with them: pull them one at a time.
-  collect 1019 quest 83
+  tip Go straight to Rolf's corpse in the murloc village on the northeast shore. Loot any bandanas you pass. Save the wizard kills for Hamish's next job.
   turnin 45
   accept 71
 
@@ -609,13 +611,19 @@ step The Tower of Azora
   accept 91724
   turnin 91725
 
-step Guard Thomas
+step Stone Cairn Lake: wizards and bandanas
   only Human
-  tip Follow the road east past the Tower of Azora to the bridge. Finish the Prowlers and Young Forest Bears around the river south of it.
-  turnin 71
-  accept 39
-  kill 118 quest 52 @75.5,76.5 map 1429
-  turnin 52
+  zone Elwynn Forest
+  tip Head northeast to the lake. Loot the Rogue Wizards for Sara's bandanas while clearing Hamish's eight kills. Right-click a Westfall Deed if one drops.
+  kill 474 quest 91724 @73.37,49.76 map 1429 era
+  collect 1019 quest 83 @73.37,49.76 map 1429 era
+  accept 184 optional
+
+step Elmpaw's Head
+  only Human
+  when has 247862
+  tip Right-click the head. Helene takes it on your way back to Goldshire.
+  accept 91746
 
 step The Eastvale Logging Camp
   only Human
@@ -629,20 +637,37 @@ step Eldrin
   complete 97925 @79.22,69.1
   turnin 97925
 
-step Stone Cairn Lake
+step Guard Thomas
   only Human
-  tip North-east of the logging camp. Defias Rogue Wizards camp on the shores of the lake.
-  tip Careful: the Rogue Wizards cast from range and a Defias Bodyguard (10) walks the shore with them: pull them one at a time.
-  kill 474 quest 91724
+  tip Head southwest to the bridge. Finish the Prowlers just south of it. Skinners can finish Helene's pelts on these same kills.
+  kill 118 quest 52 @75.5,76.5 map 1429
+  collect 247877 quest 91751 optional
+  turnin 52
+  turnin 71
+  accept 39
 
 step The Tower of Azora
   only Human
   tip Follow the hills south to the tower, on the road west.
   turnin 91724
 
+step Helene Peltskinner
+  only Human
+  when onquest 91746
+  turnin 91746
+
+step Hearth to Goldshire
+  only Human
+  when bound "Goldshire"
+  when has 6948
+  when !cooldown item 6948
+  when !complete 91751
+  when !subzone "Goldshire"
+  hearth "Goldshire"
+
 step Goldshire
   only Human
-  tip Follow the road west back to Goldshire; Helene stands on the lake shore before town. Priestess Josetta (priests), Zaldimar Wefhellt (mages) and Keryn Sylvius (rogues) stand upstairs in the inn: take the stairs inside, the arrow cannot tell the floors apart.
+  tip If you walked back, hand any finished pelts to Helene by Crystal Lake. The priest, mage and rogue trainers are upstairs at the inn.
   turnin 91751 optional
   train class
   turnin 112
@@ -699,7 +724,6 @@ step Surena Caledon
   only Human,Warlock
   zone Elwynn Forest
   tip Head back out through Goldshire and east along the road to the Brackwell Pumpkin Patch. Surena Caledon (level 9) stands by its farmhouse.
-  goto 71.0,80.8 "Brackwell Pumpkin Patch"
   collect 6810 quest 1688.1
 
 step The Binding
@@ -876,13 +900,13 @@ step Anvilmar
 
 step Grik'nir the Cold
   only Dwarf
-  tip Grik'nir the Cold is inside the troll cave east of Grelin's camp, not on the hill above it: go in at the mouth and follow the tunnel to the back.
+  tip Follow the tunnel to Grik'nir at the back. Shamans: loot two pendants from the Frostmane trolls on the way in and out.
   collect 2004 quest 218
+  collect 264356 x2 quest 94373.1 @26.42,79.37 map 1426 era only Shaman
 
 step Grelin Whitebeard
   only Dwarf
   turnin 3365
-  collect 264356 quest 94373.1 only Shaman
   turnin 218
   accept 282
 
@@ -901,11 +925,21 @@ step Branstock Khalder
 
 step Earth Totem • Spirit Stone
   only Dwarf,Shaman
-  tip Back to Teo Hammerstorm in Anvilmar. He gives you the Earth Sapta: take the rubble-marked path that climbs west from the south of the valley to the Spirit Stone on the ridge, drink the Sapta beside it and speak to the Minor Manifestation of Earth, then bring its Rough Quartz back to Teo.
+  tip Give Teo both pendants and take the Earth Sapta.
   turnin 94373
   accept 94374
-  use 6635 @25.0,62.4
+
+step Earth Totem • Earth Sapta
+  only Dwarf,Shaman
+  when onquest 94374
+  tip Follow the rubble path up the ridge. Drink the Sapta at the Spirit Stone and speak to the spirit that appears.
+  use 6635 @24.84,61.86 map 1426 era
   turnin 94374
+
+step Earth Totem • Rough Quartz
+  only Dwarf,Shaman
+  when turnedin 94374
+  tip Take the quartz from the spirit and return to Teo in Anvilmar.
   accept 94375
   turnin 94375
 
@@ -2722,6 +2756,14 @@ step Woo Ping
   tip While you're here: learn Two-Handed Swords from Woo Ping (Trade District, 10 silver); two-handers level a Warrior fastest.
   train 11867
 
+step Woo Ping
+  only Gnome,Priest
+  zone Stormwind City
+  when money>=10s
+  when !skill "Staves" 1
+  tip While you're here: learn Staves from Woo Ping (Trade District, 10 silver); a staff carries more spell stats than a one-hander while you level.
+  train 11867
+
 step Gakin the Darkbinder
   only Gnome,Warlock
   zone Stormwind City
@@ -3546,6 +3588,7 @@ step Gubber Blump
   when skill Fishing 1
   tip Fishers only: Gubber Blump stands on the pier. His Darkshore Grouper is fished from the pier itself.
   accept 1141 optional
+  collect 12238 x6 quest 1141 @36.1,44.9 map 1439 optional
 
 step Moonglade
   only NightElf,Druid
@@ -3929,6 +3972,7 @@ step Remy "Two Times"
   zone Elwynn Forest
   accept 40
   turnin 40
+  accept 109 npc 240
 
 # start Skyborne
 
@@ -3985,7 +4029,6 @@ step Raw Windstones and the Cirrusfly Queen
   only Skyborne
   tip The Raw Windstones glitter on the ground just south of the grove. The Cirrusfly Queen hovers over the meadow further east, on the way to Yala.
   collect 258772 quest 93552.1
-
   kill 251404 quest 92463.1
 
 step Yala Windwatcher
@@ -4014,29 +4057,29 @@ step Thendal Grove turn-ins
 step Thendal Grove: kill these as you meet them
   only Skyborne
   zone Zephras Isle
-  tip The Ursera Scavengers den west of the grove, with Urs'anah, the matriarch, at the back of the den; Scrawny Ursera prowl the woods between the den and the grove.
-  kill 250937 quest 92470.1
+  tip Loot Scrawny Ursera on the way west. Kill the Scavengers outside the den, then go in for Urs'anah. Leave by the south side for Hanaa.
+  collect 251918 quest 92473.1 @39.76,27.63 map 2521 live
+  kill 250937 quest 92470.1 @38.01,26.33 map 2521 live
   collect 252665 quest 92470.2
-  collect 251918 quest 92473.1 @41.4,26.4
-
-step Aetheen of the Gales
-  only Skyborne
-  tip Back east out of the den to the grove.
-  turnin 92473
-  turnin 92470
-  accept 92472
-  accept 96638
-  train class
 
 step Al'Aketh Thugs • Hanaa Nightwind
   only Skyborne
-  tip Hanaa Nightwind camps south-west of the grove, south of the Ursera den, on the way south to Shen'dar. The Al'Aketh thugs hold the camp south-west of her; Malduko Cloudcrush stands in its middle.
+  tip Go south from the den to Hanaa Nightwind. Take Al'Aketh Thugs before entering the camp southwest of her. Malduko is in the middle.
   tip Careful: Malduko Cloudcrush casts shocks; drag him clear of the other cultists before fighting so they don't join in.
   accept 92544
   kill 251145 quest 92544.1
   kill 251448 quest 92544.2
   kill 256935 quest 92544.3
   turnin 92544
+
+step Aetheen of the Gales
+  only Skyborne
+  tip Back north-east to the grove, out of the Al'Aketh camp.
+  turnin 92473
+  turnin 92470
+  accept 92472
+  accept 96638
+  train class
 
 step Shen'dar Village
   only Skyborne
@@ -4852,6 +4895,7 @@ step The Binding
   turnin 1689
 
 step The Jansen Stead
+  label entry13
   zone Westfall
   tip Follow the road from Elwynn into Westfall: the Furlbrows sit by their burned farm, the first one on the road. Pick up oats from any Sack of Oats you pass on the loop: the rest are gathered in the fields here on the way back.
   accept 109 npc 237
@@ -4950,11 +4994,11 @@ step Sentinel Hill
   zone Westfall
   tip Gryan Stoutmantle and Captain Danuvin stand at the top of the stone tower. Quartermaster Lewis is in the tower, Scout Galiaan on the south side of the hill, next to the inn and Thor the gryphon master.
   turnin 109 only Dwarf,Gnome,NightElf,Skyborne
-  accept 12
-  accept 102
+  accept 12 only Dwarf,Gnome,NightElf,Skyborne
+  accept 102 only Dwarf,Gnome,NightElf,Skyborne
   turnin 6285 only Human
   getfp "Sentinel Hill"
-  accept 153
+  accept 153 only Dwarf,Gnome,NightElf,Skyborne
   accept 92742
   accept 92744
 
@@ -5800,18 +5844,12 @@ step Gubber Blump
   when skill Fishing 1
   tip Fishers only: Gubber Blump stands on the pier. His Darkshore Grouper is fished from the pier itself.
   accept 1141 optional
+  collect 12238 x6 quest 1141 @36.1,44.9 map 1439 optional
 
 step The beach
   tip Search the shallows south of the pier for the sea creature and take its bones to Gwennyth.
   collect 12242 quest 3524
   collect 12238 quest 1141 optional @36.1,44.9
-
-step Sweep • Moonstalker Runt
-  zone Darkshore
-  when onquest 3524
-  when level<19.03
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 2070 x20
 
 step Auberdine
   turnin 3524
@@ -5848,6 +5886,13 @@ step Ameth'Aran
 
 step Rabid Thistle Bear
   kill 2164 quest 2138
+
+step Sweep • Moonstalker Runt
+  zone Darkshore
+  when onquest 2138
+  when level<19.03
+  tip Take cats beside the road back to Auberdine. Skip them if the road is clear.
+  kill 2070 x20 @38.77,50.73 map 1439 era
 
 step Auberdine
   turnin 984 only Dwarf,Gnome,Human,Skyborne
@@ -6131,12 +6176,12 @@ step Mist's Edge: kill these as you meet them
   kill 2183 quest 98013
   collect 280686 quest 87760
 
-step Sweep • Stormscale Warrior
+step Sweep • Stormscale Beastmistress
   zone Darkshore
-  when onquest 98013
+  when onquest 87760
   when level<21.47
-  tip Clear the remaining pack on your way out. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 2183 x20
+  tip Clear the beach on your way south. Don't double back to the cave.
+  kill 271903 x20 @50.89,14.67 map 1439 era
 
 step Back south
   tip If your party got the Clouded Water Globe from Baron Marinous, open it for Onu. Solo players can pass him by.
@@ -6160,7 +6205,8 @@ step Escort Volcor
 
 step Auberdine
   only Druid
-  tip No Trek to Ashenvale yet? Give it a minute after the hand-in: Sentinel Selarin comes to Terenthis's side shortly after Volcor's escort is handed in. Changing layer can also find her.
+  when complete 994
+  tip Turn in the escort on your way to the flight master. Take Trek to Ashenvale if Sentinel Selarin is here.
   turnin 994
   accept 990 optional
 
@@ -6583,12 +6629,12 @@ step Bluegill Marsh
   kill 1024 quest 279
   collect 3618 quest 279
 
-step Sweep • Giant Wetlands Crocolisk
+step Sweep • Bluegill Muckdweller
   zone Wetlands
   when onquest 279
   when level<24.14
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 2089 x20
+  tip Take the Muckdwellers on the marsh edge as you head east. Skip the camp if it's crowded.
+  kill 1028 x20 @16,36.34 map 1437 era
 
 step Young crocolisks
   tip From the marsh head east across the Wetlands. Young Wetlands Crocolisks lurk in the pools north of the excavation site.
@@ -6921,8 +6967,8 @@ step Raven Hill Cemetery: kill these as you meet them
   zone Duskwood
   tip The cemetery lies north of the village. Skeletal Horrors and Skeletal Fiends (23-25) walk its southern half and carry the fingers; for the fangs, Flesh Eaters (24-25) drop the most, so leave the Bone Chewers, Plague Spreaders and Fetid Corpses (26-30) further in alone. Mor'Ladim, an elite, wanders the graves: keep away from him.
   tip Careful: Eliza, a level 31 elite, rises from her grave at the cemetery's north end: keep away from it.
-  collect 1129 quest 101
-  collect 2378 quest 101
+  collect 1129 quest 101 @21.7,38.3 map 1431 era
+  collect 2378 quest 101 @21.26,42.93 map 1431 era
 
 step Sweep • Flesh Eater
   zone Duskwood
@@ -7022,12 +7068,12 @@ step Blackrock camps
   collect 280841 quest 98387 @68.3,79.4 map 1433 live
   collect 280839 quest 98387 @67.4,78.9 map 1433 live
 
-step Sweep • Blackrock Champion
+step Sweep • Blackrock Renegade
   zone Redridge Mountains
   when onquest 20
   when level<26.83
   tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 435 x20
+  kill 437 x20 @70.26,72.57 map 1433 live
 
 step Incinerator Gar'im
   when group 95999
@@ -7060,16 +7106,16 @@ step Yowler
   tip From the keep head back west along the lake's north shore and north up the Redridge Canyons. Just south of Render's Valley, Yowler, a level 25 gnoll, walks among the Redridge Alphas and Mystics.
   collect 3614 quest 126 @22.7,21.6 map 1433 live
 
+step Render's Valley
+  tip From the keep head back west along the lake's north shore and north up the Redridge Canyons to Render's Valley; Lakeshire's hand-ins wait for Keeshan's escort, which ends there. Blackrock Champions camp in the valley.
+  kill 435 quest 128
+
 step Sweep • Blackrock Champion
   zone Redridge Mountains
   when onquest 126
   when level<27.02
   tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
   kill 435 x20
-
-step Render's Valley
-  tip From the keep head back west along the lake's north shore and north up the Redridge Canyons to Render's Valley; Lakeshire's hand-ins wait for Keeshan's escort, which ends there. Blackrock Champions camp in the valley.
-  kill 435 quest 128
 
 step Corporal Keeshan
   tip Keeshan hides at the very north end of the valley, by the Burning Steppes border. Escort him down to Lakeshire; Blackrock orcs ambush you on the way.
@@ -8331,12 +8377,12 @@ step Nightbane Shadow Weavers
   tip The worgen hold the woods of Brightwood, west of Darkshire and north of the road. Pull them one at a time.
   kill 533 quest 173
 
-step Sweep • Nightbane Tainted One
+step Sweep • Nightbane Shadow Weaver
   zone Duskwood
   when onquest 173
   when level<31.58
   tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 920 x20
+  kill 533 x20
 
 step Calor
   turnin 173
@@ -8679,7 +8725,6 @@ step Southshore
   accept 564
   getfp "Southshore" npc 2432
   buy 3713 x1 npc 2381
-  accept 505
   accept 92432 "An Alarming Request" npc 247264 lvl 30
 
 step Bartolo Ginsetti
@@ -9053,11 +9098,6 @@ step Ratchet
 step Boat to Booty Bay
   when !zone "Stranglethorn Vale"
   zone The Barrens
-  goto 63.4,38.5 "Boat to Booty Bay"
-
-step Boat to Booty Bay
-  when !zone "Stranglethorn Vale"
-  zone The Barrens
   tip The boat from Ratchet's dock crosses to Booty Bay, on Stranglethorn's southern cape.
   goto 63.4,38.5 "Boat to Booty Bay"
 
@@ -9082,7 +9122,7 @@ step Booty Bay
   turnin 616
   accept 578
   turnin 1181
-  note The Baron's next errand sends you into the Venture Co. house at Lake Nazferiti, among Venture Co. Agents (39): leave it.
+  note Save the Baron's blueprints for the later trip past Lake Nazferiti.
 
 step North to Nesingwary's Expedition
   zone Stranglethorn Vale
@@ -9102,35 +9142,22 @@ step Nesingwary's Expedition
   accept 338 optional
 
 step Young tigers and panthers
-  tip Both roam the grass around the camp and along the road north.
-  kill 681 quest 185
-
-step Sweep • Stranglethorn Tiger
   zone Stranglethorn Vale
-  when onquest 185
-  when level<33.95
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 682 x20
-
-step River crocolisks
-  tip River Crocolisks (30-31) swim the river right beside Nesingwary's camp and up toward the Rebel Camp.
+  tip Take young tigers on the riverbank. Cross for the young panthers and loot the crocolisks for Drizzlik on the way back. Save adult tigers until Ajeck gives you the next hunt.
+  kill 681 quest 185
+  kill 683 quest 190 @39.81,11 map 1434 era
   collect 4053 quest 575
+
+step Sweep • Young Panther
+  zone Stranglethorn Vale
+  when onquest 190
+  when level<34.07
+  tip Pick off cats on the return to the tents. Leave the Kurzen camp for the Rebel Camp quests.
+  kill 683 x20 @37.75,12.77 map 1434 era
 
 step Nesingwary's Expedition
   turnin 185
   accept 186
-
-step Young Panther
-  kill 683 quest 190 @39.81,11 map 1434 era
-
-step Sweep • Kurzen Medicine Man
-  zone Stranglethorn Vale
-  when onquest 190
-  when level<34.07
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 940 x20
-
-step Nesingwary's Expedition
   turnin 190
   accept 191
 
@@ -9138,12 +9165,12 @@ step Stranglethorn Tigers
   tip The adult tigers prowl the hills on both sides of the camp: west of it, and east of it toward the lake. The arrow takes the eastern group.
   kill 682 quest 186
 
-step Sweep • Venture Co. Miner
+step Sweep • Stranglethorn Tiger
   zone Stranglethorn Vale
   when onquest 186
   when level<34.19
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 1094 x20
+  tip Clear adult tigers on your way back to Ajeck. Skip the sweep if they're scarce.
+  kill 682 x20 @36.4,13.8 map 1434 era
 
 step Ajeck Rouack
   turnin 186
@@ -9162,21 +9189,33 @@ step Sir S. J. Erlgadin
 
 step Rebel Camp
   tip Take the road north; the camp sits in the hills to the west.
-  tip Private Thorsen offers Jungle Secrets only while he is out of the camp: about every half hour he walks down the path to the road, where two Kurzen's Agents ambush him. Help him kill them and take the quest at once, before he walks back up. He isn't there? Leave it: the guide passes Bookie Herod, which follows from it, as well.
-  tip Private Thorsen spends most of his time at the top of the Rebel Camp's path, by the huts, and now and then walks down it to the road and back (about eight minutes). If he isn't at the arrow, look along that path.
+  tip If Thorsen is fighting two agents on the road, help him and take Jungle Secrets before he walks back. Otherwise skip it and Bookie Herod. Don't wait for the patrol.
   accept 215 @40.3,8.4 optional
   turnin 198 @38.0,3.4
-  turnin 215
-  accept 200
   accept 210
   accept 203
   accept 204
 
+step Jungle Secrets
+  when onquest 215
+  turnin 215
+
+step Bookie Herod
+  when turnedin 215
+  accept 200
+
+step Herod's records
+  when onquest 200
+  tip Look inside the hut on the west edge of Kurzen's Compound.
+  turnin 200
+
+step The Hidden Key
+  when turnedin 200
+  accept 328
+
 step Kurzen's Compound: kill these as you meet them
   zone Stranglethorn Vale
   tip The Kurzen rebels hold the camp east of the Rebel Camp; work its outer edge, where Jungle Fighters and Medicine Men stand, and loot the supply crates by the tents. Bookie Herod's records lie in a hut on the compound's west side. Careful: Kurzen Elites and Witch Doctors (36) hold the compound's eastern half, by the cave: stay on its west side.
-  turnin 200
-  accept 328
   collect 2633 quest 204.1
   kill 937 quest 203
   collect 2634 quest 204.2
@@ -9231,8 +9270,15 @@ step Sweep • Crystal Spine Basilisk
   tip Clear the remaining pack on your way out. Stop when the row clears or after ten minutes. Don’t wait for respawns.
   kill 689 x20
 
+step Hearth to Booty Bay
+  when bound "Booty Bay"
+  when has 6948
+  when !cooldown item 6948
+  when !subzone "Booty Bay"
+  hearth "Booty Bay"
+
 step Booty Bay
-  tip Hearth back to Booty Bay.
+  tip If your hearthstone is unavailable, follow the road south. Start at Drizzlik's shop.
   turnin 575
   accept 577
   turnin 605
@@ -9320,7 +9366,13 @@ step Kurzen's Compound
   accept 97047 @44.3,7.9 map 1434
   kill 938 quest 574.1 @46.3,7.8 map 1434
   kill 941 quest 574.2 @46.4,7.9 map 1434
+
+step Herod's strongbox
+  when onquest 328
   turnin 328
+
+step The Spy Revealed!
+  when turnedin 328
   accept 329
 
 step The jungle ruins
@@ -9328,13 +9380,6 @@ step The jungle ruins
   tip Careful: the Saltscale murlocs on the shore near the second tablet are elite (35-37): swim to the tablet from the water and keep clear of them.
   collect 2005 quest 207.1
   collect 2006 quest 207.2
-
-step Sweep • Lashtail Raptor
-  zone Stranglethorn Vale
-  when onquest 207
-  when level<35.13
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 686 x20
 
 step Water Elementals
   tip The haunted island lies just off the shore west of the second tablet: the Lesser Water Elementals rise from the water around it.
@@ -9381,12 +9426,12 @@ step Kurzen's Mystery
   complete 341 optional
   complete 342 optional
 
-step Sweep • Venture Co. Miner
+step Sweep • Bloodscalp Scout
   zone Stranglethorn Vale
   when onquest 207
   when level<35.49
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 1094 x20
+  tip Clear the path out before starting Zimmix's escort. Don't wait for respawns.
+  kill 588 x20 @23.43,12.37 map 1434 era
 
 step Escort Zimmix
   zone Stranglethorn Vale
@@ -9431,14 +9476,20 @@ step Nesingwary's Expedition
 step Rebel Camp
   label rebel
   tip North-east up the road to the Rebel Camp, then back south through the jungle.
+  turnin 574
+  turnin 207
+  accept 205
+
+step The Spy Revealed!
+  when onquest 329
   turnin 329
+
+step Patrol Schedules
+  when turnedin 329
   accept 330
   turnin 330
   accept 331
   turnin 331
-  turnin 574
-  turnin 207
-  accept 205
 
 step Snapjaw Crocolisks
   tip Snapjaw Crocolisks bask along the river in the middle of the jungle, on the way south to Booty Bay. Then hearth back to Booty Bay: the hearthstone is still bound there from the first loop.
@@ -9450,6 +9501,13 @@ step Sweep • Snapjaw Crocolisk
   when level<35.9
   tip Clear the remaining pack on your way out. Stop when the row clears or after ten minutes. Don’t wait for respawns.
   kill 1152 x20
+
+step Hearth to Booty Bay
+  when bound "Booty Bay"
+  when has 6948
+  when !cooldown item 6948
+  when !subzone "Booty Bay"
+  hearth "Booty Bay"
 
 step Booty Bay
   zone Stranglethorn Vale
@@ -10003,6 +10061,7 @@ step Badlands
 
 step Hammertoe's Digsite
   label entry38
+  skipto entry41 when zone "Riverglades"
   zone Badlands
   tip Head back west to the road and follow it south out of Loch Modan through the pass into the Badlands. Prospector Ryedol and Sigrun Ironhew camp side by side at the dig.
   accept 719
@@ -10084,12 +10143,12 @@ step Sweep • Lesser Rock Elemental
 step Badlands Reagent Run
   collect 7848 quest 2500
 
-step Sweep • Rock Elemental
+step Sweep • Elder Crag Coyote
   zone Badlands
   when onquest 2500
   when level<38.64
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 92 x20
+  tip Take coyotes heading south toward the ogres. Save the rock elementals for Lotwil's next job.
+  kill 2729 x20 @25.49,56.03 map 1418 era
 
 step Scrounging
   collect 4630 quest 733 @29.5,59.3 map 1418
@@ -10172,13 +10231,13 @@ step Stonetalon Peak
 
 step Nijel's Point
   label entry39
+  skipto entry41 when zone "Riverglades"
   zone Desolace
   tip From Stonetalon Peak ride south through the Charred Vale into Desolace. Follow the ridge east to the Alliance camp. Learn the flight path for the return from Theramore.
   getfp "Nijel's Point" npc 6706
   sethome "Nijel's Point"
   turnin 6141
   accept 261
-  accept 1466
   turnin 1453
   accept 1458
   accept 1454
@@ -10289,6 +10348,7 @@ step Nijel's Point
   turnin 1387 optional
   turnin 93224
   turnin 1459
+  accept 1466
   turnin 1455
   accept 1456 optional
 
@@ -10396,6 +10456,7 @@ step Fly to Theramore
 
 step Theramore
   label entry40
+  skipto entry41 when zone "Riverglades"
   zone Dustwallow Marsh
   tip Morgan Stern stands near the inn; Helenia Olden, a trade supplier a few steps south, sells the spices Jarl wants.
   sethome "Theramore Isle"
@@ -10702,12 +10763,12 @@ step Bloodsail pirates: kill these as you meet them
   collect 3910 quest 587 @28.0,70.5 map 1434 optional
   collect 3897 quest 576 @28.0,70.5 map 1434
 
-step Sweep • Bloodsail Warlock
+step Sweep • Bloodsail Raider
   zone Stranglethorn Vale
   when onquest 576
   when level<40.77
-  tip Clear the remaining pack on your way out. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 1564 x20
+  tip Stay at the beach camp. Take loose Raiders as you head east toward the gorillas.
+  kill 1561 x20 @28.06,70.35 map 1434 era
 
 step Gorilla hills
   tip From the Bloodsail camp, climb into the Mistvale hills just east of it: the Elder Mistvale Gorillas (40) there drop the giblets.
@@ -10734,6 +10795,12 @@ step Stoley's Debt
   when level>=40
   tip "Sea Wolf" MacKinley, on the top floor, offers Stoley's Debt from level 40 (under 40, this guide's last Booty Bay stop offers it again).
   accept 2872
+
+step Goblin Sponsorship
+  when turnedin 1181
+  when available 1182
+  tip Take Revilgaz's job upstairs now. The key and blueprints are beside the geologists on the return leg.
+  accept 1182
 
 step Jungle Stalkers
   tip The Jungle Stalkers roam the slopes west of the mine.
@@ -10812,6 +10879,13 @@ step Wendel Mathers
   turnin 97047 @44.3,7.9 map 1434
   accept 97048
 
+step Cozzle's footlocker
+  zone Stranglethorn Vale
+  when onquest 1182
+  tip Take the key from Foreman Cozzle on the platform. Open the footlocker in the building just south of him. Loot crystals from Geologists on the way.
+  collect 5851 x1 @42.64,18.35 map 1434 era
+  collect 5852 quest 1182 @43.33,20.33 map 1434 era
+
 step Lake Nazferiti
   zone Stranglethorn Vale
   tip Head south from the compound to Lake Nazferiti. The Venture Co. Geologists in the shore camps carry the Tumbled Crystals; Venture Co. Agents (39) walk among them. Stay on the shore: stealthed Shadowmaw Panthers prowl the jungle south and east of the lake.
@@ -10874,8 +10948,13 @@ step Booty Bay
 
 step Stoley's Debt
   when level>=40
+  when available 2872
   tip If you didn't take Stoley's Debt on the earlier stop: "Sea Wolf" MacKinley, on the top floor.
   accept 2872
+
+step Baron Revilgaz
+  when complete 1182
+  turnin 1182
 
 step Fly to Stormwind
   zone Stranglethorn Vale
@@ -11106,13 +11185,18 @@ step Ironforge flight master
   tip From the riding trainer, return to the Ironforge gryphons for Lakeshire.
   goto 55.9,47.9 "Ironforge flight master"
 
-step Into the Riverglades
+step Fly to Lakeshire
   label entry41
   when !zone "Riverglades"
-  zone Redridge Mountains
-  tip From Stormwind or Ironforge, fly to Lakeshire. If you have no flight path, take the road east from Goldshire. Follow the road north out of town and up through Blackrock Pass: it comes down into the western Riverglades by the Bristle Hills.
+  when !zone "Redridge Mountains"
+  when taxi "Lakeshire"
+  tip From Stormwind or Ironforge, fly to Lakeshire.
   fly "Lakeshire"
+
+step Into the Riverglades
+  when !zone "Riverglades"
   zone Redridge Mountains
+  tip If you can't fly, follow the road east from Goldshire. From Lakeshire take the north road through Blackrock Pass. Stay on the road past the gnolls until you've picked up both jobs.
   goto 44.8,8.9 "Blackrock Pass"
   zone Riverglades
   goto 16.0,68.5 "The western Riverglades" live
@@ -11141,28 +11225,17 @@ step Turner's Logging Camp
 step The Bristle Hills
   tip West into the Bristle Hills: the Redridge gnolls camp on the slopes all the way from the hills west of the lumber camp to the pass you came in by. The stolen saw blades lie only in the western camps, near the pass.
   tip Careful: Snargl, an elite gnoll (level 40), roams the south-western camps: pull the gnolls away from him.
-  kill 255770 x8 quest 94678.1
+  kill 255770 x8 quest 94678.1 @21.34,69.09 map 2548 live
+  kill 255772 x8 quest 94678.2 @19.96,67.04 map 2548 live
+  kill 255769 x6 quest 94678.3 @22.24,67.99 map 2548 live
+  collect 266897 x8 quest 94931.1 @19.9,68.1 live
 
-step Sweep • Cinderscale Warrior
+step Sweep • Bristle Hills
   zone Riverglades
   when onquest 94678
-  when level<41.92
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 262477 x20
-
-step Gnoll Infestation
-  kill 255772 x8 quest 94678.2
-
-step Sweep • Cinderscale Whelp
-  zone Riverglades
-  when onquest 94678
-  when level<41.96
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 262473 x20
-
-step Gnoll Infestation
-  kill 255769 x6 quest 94678.3
-  collect 266897 x8 quest 94931.1
+  when level<39
+  tip Take any stragglers between the saws and the road. Leave once the path is clear.
+  kill 255769 x8 @22.24,67.99 map 2548 live
 
 step Snargl
   when group 94679
@@ -11185,17 +11258,15 @@ step Gelinda Coppergleam
 step The Cinderscale hollow
   tip The whelps nest all over the hollow; the warriors (level 41-42) guard its back, by the Cubic Draconia. Scaldaron, a rare elite drake, can be up here too: leave him be unless you have a group.
   kill 262473 x8 quest 95792.1 @30.0,72.2 live
+  kill 262477 x4 quest 95792.2 @29.6,73.1 live
+  collect 271611 quest 95934.1 @30.2,73.5 live
 
 step Sweep • Cinderscale Warrior
   zone Riverglades
   when onquest 95792
   when level<42.06
   tip Clear the remaining pack on your way out. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 262477 x20
-
-step Clear 'em Out
-  kill 262477 x4 quest 95792.2 @29.6,73.1 live
-  collect 271611 quest 95934.1
+  kill 262477 x20 @29.6,73.1 map 2548 live
 
 step Gelinda Coppergleam
   turnin 95792
@@ -11217,8 +11288,8 @@ step Meadowsbrook and the river
   kill 258573 x8 quest 94614.2
   collect 267266 x8 quest 94842.3
   collect 266157 x4 quest 94842.1
-  collect 266884 quest 94923.1
-  collect 266156 x4 quest 94842.2
+  collect 266884 quest 94923.1 @49.3,78.7 live
+  collect 266156 x4 quest 94842.2 @45.6,80.4 live
 
 step Robbie Holmsby
   turnin 94923
@@ -11286,8 +11357,8 @@ step Wheeler's Grange
 
 step The stables
   tip Search around the stables south of the farmhouse for the horses' tracks; the bundles of hay lie around the farm.
-  collect 267223 quest 94615.1
-  collect 268536 x3 quest 95156.1
+  collect 267223 quest 94615.1 @54.8,78.1 live
+  collect 268536 x3 quest 95156.1 @54.9,75.9 live
 
 step Benjy Wheeler
   turnin 94615
@@ -11310,7 +11381,7 @@ step Benjy Wheeler
 
 step Foreman's Crate
   tip North up the track towards Terral's Watch: the foreman's crate lies by the road.
-  collect 271620 quest 95943.1
+  collect 271620 quest 95943.1 @51.1,57.2 live
 
 step Terral's Watch
   tip Watcher Cornelius holds Terral's Watch, the tower on the plains north-east of the crate.
@@ -11372,7 +11443,7 @@ step The Twilight cult
   complete 95642 @47.8,50.0 live
   kill 261711 x5 quest 95643.1 @47.7,50.6 live
   kill 262169 x5 quest 95643.2 @47.3,50.0 live
-  collect 266424 x5 quest 94879.1
+  collect 266424 x5 quest 94879.1 @47.1,48.7 live
   kill 256952 x8 quest 94877.1
   kill 254560 x8 quest 94877.2
   kill 256798 x8 quest 94877.3
@@ -11413,15 +11484,15 @@ step Farmer Elbrim
   tip Back east through the town to Elbrim's farm: the doll and the locket are in the burnt farmhouse beside it.
   turnin 94829
   accept 94858
-  collect 266251 quest 94858.1
-  collect 266252 quest 94858.2
+  collect 266251 quest 94858.1 @53.7,44.8 live
+  collect 266252 quest 94858.2 @53.6,44.9 live
   turnin 94858
 
 step The Rog'mar training grounds
   tip North-east of Elbrim's farm, the Horde drills its trainees in the fields north of Rog'mar. Stay north of the fort: its guards are far above your level. The supply crates lie around the drill grounds. Three elites work this ground: Blademaster Kaijo (42) walks among the trainees, Krek the Noxious (42) lurks at the north end, and Komuk (45), a Horde elite, patrols the hills to the east; give each of them room.
   tip Careful: Rog'mar Grunts (55) guard the fort's north wall, around 59,39 to 61,41. Leave the crates and trainees by the wall and take the ones further north, around 57-61,34-37.
   kill 256749 x12 quest 95064.1 @60.8,37.0 live
-  collect 274975 x8 quest 95426.1
+  collect 274975 x8 quest 95426.1 @60.1,35.9 live
 
 step Blademaster Kaijo
   when group 95912
@@ -11435,7 +11506,7 @@ step Sleebo's workshop
 step The tallstriders and the marsh
   tip The Roving Tallstriders graze the meadows south-west of the workshop; further south-west the marsh bubbles with gas: fill the vials at the vents.
   collect 271778 quest 95984.1
-  collect 272004 x5 quest 96063.1
+  collect 272004 x5 quest 96063.1 @62.0,58.2 live
 
 step Terral's Watch
   tip Watcher Cornelius's tower stands just south-west of the marsh.
@@ -11458,7 +11529,7 @@ step Farholde Keep
 step Tessa Dawnbright
   tip Tessa Dawnbright stands west of the inn, by the orchard: the apples hang on the trees around it.
   accept 95561
-  collect 271431 x6 quest 95561.1
+  collect 271431 x6 quest 95561.1 @63.1,83.3 live
   turnin 95561
   accept 95913
 
@@ -11526,41 +11597,21 @@ step Back through the port
 step The crawlers and Trapclaw
   tip North along the beach from the docks: the crawlers drop the meat for Fimbo and the spittle for Zizplink, and their entrails count for Argo. Trapclaw, a big crab, scuttles along the rocks east of the docks. Gul'gash, a rare elite of level 49, roams this coast from the docks up to the pirates' camp: if you see him, keep well away.
   collect 268345 x6 quest 95121.2
-
-step Sweep • Eastsea Buccaneer
-  zone Riverglades
-  when onquest 95121
-  when level<43.4
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 257901 x20
-
-step Goes Down Smooth
   collect 271650 x3 quest 95988.1
   collect 268586 quest 95254.1
 
 step The Eastsea pirates
   tip North-east along the coast to the pirates' camp on the cliffs. The buccaneers and musketeers carry the smuggled goods. Gul'gash walks the camp too: keep an eye out for him.
   kill 257901 x10 quest 95119.1
+  kill 257910 x10 quest 95119.2
+  collect 268796 x8 quest 95288.1
 
 step Sweep • Eastsea Musketeer
   zone Riverglades
   when onquest 95119
-  when level<43.5
-  tip Clear the remaining pack on your way out. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 257910 x20
-
-step Unfriendly Competition
-  kill 257910 x10 quest 95119.2
-
-step Sweep • Eastsea Raider
-  zone Riverglades
-  when onquest 95119
   when level<43.55
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 257915 x20
-
-step Smuggler's Paradise
-  collect 268796 x8 quest 95288.1
+  tip Pick off Musketeers on the way back to the docks. Save Raiders and Bombardiers for the next job.
+  kill 257910 x20 @81.51,41.21 map 2548 live
 
 step Powderfuse Port
   tip Back to the port, from the north pier west through the docks.
@@ -11591,26 +11642,15 @@ step Beast Entrails as you go
 step The pirates' second wave
   tip North along the coast from the port: the Eastsea raiders and bombardiers have dug in on the slopes west of the buccaneers' camp, among their powder kegs. They stand close together: pull them one at a time. Gul'gash, a rare elite of level 49, roams these cliffs and the beach below: if you see him, keep well away.
   kill 257915 x8 quest 95122.1
-
-step Sweep • Eastsea Bombardier
-  zone Riverglades
-  when onquest 95122
-  when level<43.81
-  tip Clear the remaining pack on your way out. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 257916 x20
-
-step Unchecked Expansion
   kill 257916 x8 quest 95122.2 @79.1,33.8 live
+  collect 268346 x5 quest 95123.1 @79.0,30.9 live
 
 step Sweep • Eastsea Raider
   zone Riverglades
   when onquest 95122
   when level<43.86
-  tip Clear the remaining pack on your way out. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 257915 x20
-
-step A Blast Ye Scurvy Dogs!
-  collect 268346 x5 quest 95123.1
+  tip Clear the path toward Bentcoin. Leave the ships for Whizzbuzz's charges.
+  kill 257915 x20 @80.7,33.54 map 2548 live
 
 step Captain Bentcoin
   tip East along the cliffs to the far end of the pirates' camp: Captain Bentcoin waits by the water, Captain Haynes beside him.
@@ -11629,7 +11669,7 @@ step The pirates' ships
   tip Out to the pirates' cliffs once more. Plant Whizzbuzz's charges on the three ships moored below the camp, south to north. Admiral Lamora (level 45) walks the middle ship's top deck; her loot chest is below deck. Keep an eye out for Gul'gash on the way.
   use 268505 quest 95165.3 @90.9,39.5 "Plant a Remote Explosive Charge on the southern ship" live
   kill 257861 quest 95124.1
-  collect 268506 quest 95124.2
+  collect 268506 quest 95124.2 @90.5,29.3 live
   use 268505 quest 95165.2 @90.6,29.6 "Plant a Remote Explosive Charge on the middle ship" live
   use 268505 quest 95165.1 @88.3,25.8 "Plant a Remote Explosive Charge on the northern ship" live
 
@@ -11638,11 +11678,11 @@ step Sweep • Eastsea Buccaneer
   when onquest 95165
   when level<43.99
   tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 257901 x20
+  kill 257901 x20 @85.98,27.33 map 2548 live
 
 step Rotflesh Mushrooms
   tip West from the northern ship, up the ridge: the Rotflesh Mushrooms grow among the rocks, close to the Twilight ogres' camp. The Mature Paletusks on the ridge give entrails too.
-  collect 268664 x8 quest 95261.2
+  collect 268664 x8 quest 95261.2 @76.4,26.6 live
 
 step Bolder'ok
   tip North-west to Bolder'ok, the ogres' town. Its ogres side with the Horde and attack you on sight, and Clugfist on his hill in the middle is an elite (level 50): keep to the town's north-eastern edge, where Dunston Willis hides.
@@ -11684,7 +11724,7 @@ step Argo Brinewhistle
 
 step The meadows
   tip West of the port, the wildflowers grow in the meadows below Sleebo's workshop.
-  collect 271823 x20 quest 95975.1
+  collect 271823 x20 quest 95975.1 @54.8,57.6 live
 
 step Farholde Keep
   tip South-west across the plains to Farholde Keep: Demar Brant in the keep at the east end.
@@ -11747,7 +11787,7 @@ step Turner's Logging Camp
   tip West across the river to Turner's Logging Camp: the Peasant Woodpiles around the camp give the wood bundles.
   tip Careful: Ghostmaw, an elite (level 42), prowls the river by the camp: if he comes your way, back off and let him pass.
   turnin 95330
-  collect 271877 x10 quest 96009.1
+  collect 271877 x10 quest 96009.1 @39.2,61.7 live
 
 step The Western Front
   when level<44
@@ -11764,35 +11804,17 @@ step Sergeant Riftan
 step The Twilight camps
   tip The cult's camps fill the valley north and west of Riftan. Free the captive Farholde Scouts as you find them, and kill a Twilight Thrall for Ashe: her soulstone takes it. Twilight Enforcers (elites, level 45) patrol through the camps: watch where they walk before each pull. Overlord Kilgar and Executioner Morg (elites, 46) hold the fortress at the valley's head: pull the cultists away from them.
   kill 256795 x8 quest 94889.1
-
-step Sweep • Twilight Corrupter
-  zone Riverglades
-  when onquest 94889
-  when level<44.31
-  tip Clear the remaining pack on your way out. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 256797 x20
-
-step Carving a Path
   kill 256797 x8 quest 94889.2
-
-step Sweep • Twilight Champion
-  zone Riverglades
-  when onquest 94889
-  when level<44.35
-  tip Clear the remaining pack on your way out. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 256799 x20
-
-step Carving a Path
   kill 256799 x8 quest 94889.3
   complete 94888 @27.7,41.5 live
   complete 94907 @26.6,47.8 live
 
-step Sweep • Twilight Fanatic
+step Sweep • Twilight Champion
   zone Riverglades
   when onquest 94889
   when level<44.39
-  tip Clear the remaining pack on your way out. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 256795 x20
+  tip Take Champions blocking the way to Marshal Ryan. Stay outside the fortress.
+  kill 256799 x20 @26.73,42.45 map 2548 live
 
 step Marshal Ryan
   when onquest 94887
@@ -11806,6 +11828,7 @@ step The ogre mine
   tip North of the camps the cult works ogre miners in a mine, driven by the Twilight Subjugators.
   tip Careful: Twilight Enforcers (elites, level 45) walk past the mine's mouth on their way through the camps. Wait for one to pass before you go in, and pull the miners and Subjugators back out to you.
   kill 260995 x5 quest 96015.1
+  kill 260996 x5 quest 96015.2
 
 step Sweep • Ogre Miner
   zone Riverglades
@@ -11813,9 +11836,6 @@ step Sweep • Ogre Miner
   when level<44.45
   tip Clear the remaining pack on your way out. Stop when the row clears or after ten minutes. Don’t wait for respawns.
   kill 260995 x20
-
-step A Miner Problem
-  kill 260996 x5 quest 96015.2
 
 step Sergeant Riftan
   turnin 94888
@@ -11934,8 +11954,9 @@ step Hammertoe's Digsite
   accept 706 optional
 
 step Garek
-  tip Garek camps by himself in Dustwind Gulch, south-east of the digsite.
-  accept 732
+  when turnedin 718
+  tip Take Tremors of the Earth only if you pass Garek. Watch for Tho'grun on the southern road, but don't ride his patrol route.
+  accept 732 optional
 
 step Agmond's End
   zone Badlands
@@ -11943,41 +11964,29 @@ step Agmond's End
   kill 2945 quest 739
   kill 2893 quest 739
   collect 278404 quest 97617 @49.3,68.3 map 1418
+  collect 4640 quest 732 optional @51.2,73.4 map 1418 era
+
+step Sweep • Stonevault Bonesnapper
+  zone Badlands
+  when onquest 739
+  when level<44.67
+  tip Stay at Agmond's End. Clear stragglers between the mattock and the road.
+  kill 2893 x20 @50.17,67.12 map 1418 era
 
 step Valley of Fangs
   when complete 705
   turnin 705
   note Rigglefuzz's next quest pays no experience: skip it.
 
-step Boss Tho'grun
-  tip Boss Tho'grun does not stay at Camp Boff: he walks a long loop around the Badlands with his guards, from the camp in the west along the south of the zone to about 61,69, north to about 49,49 and back west to the camp. The arrow follows his loop west from here until you meet him.
-  loop
-  goto 38.8,56.1
-  goto 31.5,58.7
-  goto 24.7,56.7
-  goto 18.2,60.8
-  goto 12.5,67.5
-  goto 12.7,75.5
-  goto 20.1,78.5
-  goto 30.2,73.5
-  goto 41.6,72.2
-  goto 51.2,73.4
-  goto 61.4,69.3
-  goto 54.0,58.6
-  goto 48.8,48.7
-  collect 4640 quest 732
-
-step Sweep • Greater Rock Elemental
-  zone Badlands
-  when onquest 732
-  when level<44.67
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 2736 x20
-
 step Garek
-  tip Ride back east to Dustwind Gulch.
+  when complete 732
+  tip Hand the sign to Garek in Dustwind Gulch. Skip his elite follow-up.
   turnin 732
-  note Garek's next task is an elite hunt: skip it.
+
+step Skip the patrol
+  when onquest 732
+  when !complete 732
+  abandon 732
 
 step Lethlor Ravine
   collect 4612 quest 706 optional
@@ -12577,7 +12586,13 @@ step Steamwheedle Port
   accept 2781 object 142122
   accept 8366
   accept 97530
+
+step Stoley's Debt
+  when onquest 2872
   turnin 2872
+
+step Stoley's Shipment
+  when turnedin 2872
   accept 2873
 
 step Noonshade Ruins: kill these as you meet them
@@ -12615,55 +12630,35 @@ step Lost Rigger Cove: kill these as you meet them
   tip Follow the coast south to the pirate cove. Southsea pirates crowd the beach and the boats: work along the edge and pull one at a time. Andre Firebeard stands on the far side; Stoley's stolen cargo lies in the camp.
   tip Careful: Two or three pirates stand with Andre, and many more pirates from the town join the fight once it starts.
   kill 7855 quest 8366
-  collect 20519 quest 8365 optional
-
-step Sweep • Southsea Dock Worker
-  zone Tanaris
-  when onquest 8366
-  when level<46.88
-  tip Clear the remaining pack on your way out. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 7857 x20
-
-step Southsea Shakedown
   kill 7856 quest 8366
-
-step Sweep • Southsea Freebooter
-  zone Tanaris
-  when onquest 8366
-  when level<46.92
-  tip Clear the remaining pack on your way out. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 7856 x20
-
-step Southsea Shakedown
-  kill 7858 quest 8366
-
-step Sweep • Southsea Pirate
-  zone Tanaris
-  when onquest 8366
-  when level<46.96
-  tip Clear the remaining pack on your way out. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 7855 x20
-
-step Stoley's Shipment
-  collect 9244 x1 quest 2873
-
-step Sweep • Southsea Swashbuckler
-  zone Tanaris
-  when onquest 2873
-  when level<47
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 7858 x20
-
-step Southsea Shakedown
   kill 7857 quest 8366
+  kill 7858 quest 8366
+  collect 20519 quest 8365 optional
+  collect 9244 x1 quest 2873
   collect 9246 x1 quest 2875
 
+step Sweep • Lost Rigger Cove
+  zone Tanaris
+  when onquest 8366
+  when level<47
+  tip Take loose packs on the way back through the cove. Stop at five of each or ten minutes total. Skip missing types rather than waiting.
+  kill 7857 x5
+  kill 7856 x5
+  kill 7855 x5
+  kill 7858 x5
+
 step Steamwheedle Port
-  turnin 2873
-  accept 2874
   turnin 2875
   turnin 8366
   turnin 8365 optional
+
+step Stoley's Shipment
+  when onquest 2873
+  turnin 2873
+
+step Deliver to MacKinley
+  when turnedin 2873
+  accept 2874
 
 step Ship Schedules
   when has 9250
@@ -12729,8 +12724,16 @@ step Trenton Lighthammer
 step The Broken Pillar
   tip The dig camp is at the Broken Pillar, to the south. Marvon's detector helm shows the Gahz'ridian mounds, which lie thick in the sand around the camp and south-west toward the ogres.
   accept 3161
+
+step The Sunken Temple
+  when onquest 3445
   turnin 3445
+
+step The Stone Circle
+  when available 3444
   accept 3444
+
+step Gahz'ridian
   equip 9978
   collect 8443 quest 3161
   turnin 3161
@@ -13169,13 +13172,6 @@ step The Flawless Flame
   collect 10511 quest 3442
   collect 10509 quest 3442
 
-step Sweep • Dark Iron Lookout
-  zone Searing Gorge
-  when onquest 3442
-  when level<48.37
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 8566 x20
-
 step Velarok Windblade
   turnin 3442
   accept 3443
@@ -13207,6 +13203,13 @@ step The furnaces and southern ridges
   collect 18960 quest 7728
   collect 11818 x1 optional
   accept 4451 optional
+
+step Sweep • Dark Iron Lookout
+  zone Searing Gorge
+  when onquest 7728
+  when level<48.37
+  tip Clear the remaining pack on your way out. Stop when the row clears or after ten minutes. Don’t wait for respawns.
+  kill 8566 x20
 
 step Searing Lava Spiders
   tip The spiders roam the plateaus and lava pools in the south-west of the gorge.
@@ -13517,7 +13520,7 @@ step Marshal's Refuge
   tip Ride north-west to the refuge.
   tip Give the elite devilsaurs and stegodons a wide berth. Pick up every Power Crystal and Un'Goro Dirt Pile you pass from here on.
   accept 4141
-  accept 4503 optional
+  accept 4503
   getfp "Marshal's Refuge"
   turnin 3884 optional
   turnin 3845
@@ -13552,7 +13555,7 @@ step Marshal's Refuge
   turnin 4284
   turnin 4141
   accept 4142
-  turnin 4503 optional
+  note Keep Shizzle's scales. Finish the set when you return for the pterrordax and dinosaur bones.
   accept 4285
   accept 4243
 
@@ -13560,25 +13563,39 @@ step Northern Pylon
   tip Head east along the north rim. Touch the pylon on the slope, then follow the ridge to the robot. Stay outside the gorilla cave.
   interact 164955 quest 4285.1
 
+step A-Me 01
+  tip Follow the rim east to the robot on Ironstone Plateau. Stay outside the cave.
+  turnin 4243
+
+step Ironstone Plateau
+  zone Un'Goro Crater
+  when onquest 4289
+  tip Loot Torwa's pelts around the robot. Pull one ape away from the others before it calls for help. Save U'cha for your return.
+  collect 11478 quest 4289 @62.63,19.67 map 1449 era
+  collect 11479 quest 4289 @61.59,18.14 map 1449 era
+  collect 11480 quest 4289 @63.29,18.06 map 1449 era
+
 step Sweep • Un'Goro Gorilla
   zone Un'Goro Crater
   when onquest 4285
   when level<49.82
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 6514 x20
-
-step A-Me 01
-  tip Ride east to Ironstone Plateau, where the robot stands among the gorillas. Stay out of the deep cave there.
-  turnin 4243
+  tip Take singles on the way back to the refuge. Skip the cave.
+  kill 6514 x20 @61.59,18.14 map 1449 era
 
 step Return to Marshal's Refuge
   tip Follow the north rim back to the cave. Save the other pylons for the southern circuit.
   turnin 4285
 
+step Hearth to Thelsamar
+  when bound "Stoutlager Inn"
+  when has 6948
+  when !cooldown item 6948
+  hearth "Stoutlager Inn"
+
 step To Ironforge
   zone Ironforge
-  tip Hearth back to Ironforge. If you changed your home, fly to Theramore, then take the boat to Menethil Harbor and fly to Ironforge.
-  goto 18.15,51.45 "Ironforge inn"
+  tip Fly from Thelsamar. If you're still in the crater, fly to Theramore, take the boat to Menethil Harbor and fly to Ironforge.
+  sethome "Ironforge" npc 5111
 
 step Mystic Ward
   only Priest,Mage
@@ -13648,30 +13665,155 @@ step Orphan Matron Aria
   tip Ride north from Southshore into Alterac and west to the walls of Dalaran: Orphan Matron Aria stands outside them. Her quest goes to Lieutenant Connar in Nethergarde Keep, where this guide flies later.
   accept 96797
 
+step Fly to Nethergarde Keep
+  when taxi "Nethergarde Keep"
+  zone Hillsbrad Foothills
+  tip Return to Southshore and fly to Nethergarde. The Blasted Lands hunt comes before the higher-level jobs at Flame Crest.
+  goto 49.3,52.3 "Southshore flight master"
+  fly "Nethergarde Keep"
+
+step Through Deadwind Pass
+  when !taxi "Nethergarde Keep"
+  when !zone "Blasted Lands"
+  tip Fly to Darkshire if you can. Ride east through Deadwind Pass, then turn south before Stonard.
+  zone Swamp of Sorrows
+  goto 33.5,67.5 "Pass into the Blasted Lands"
+  zone Blasted Lands
+  goto 51.5,13.0 "Road to Nethergarde Keep"
+
+step Nethergarde Keep
+  label entry50
+  zone Blasted Lands
+  tip Ride east from the pass to Nethergarde Keep. Speak with Thadius inside and take Bernie's job before you leave.
+  getfp "Nethergarde Keep" npc 8609
+  turnin 2990
+  note Thadius' next task, Nekrum's Medallion, is a Zul'Farrak quest: skip it.
+  accept 87295
+
+step Lieutenant Connar
+  when onquest 96797
+  turnin 96797
+
+step Sergeant Danneth's orders
+  when turnedin 96797
+  accept 96798
+
+step The bloodmages
+  zone Blasted Lands
+  tip Ride west to the two bloodmages at the entrance to the zone. Pick up all five jobs before hunting.
+  accept 2581
+  accept 2583
+  accept 2585
+  accept 2601
+  accept 2603
+
+step Blasted Lands: kill these as you meet them
+  zone Blasted Lands
+  tip Ride back south into the Blasted Lands for the bloodmages' beasts: Starving Snickerfangs roam the dry hills south of the bloodmages' camp, Scorpok Stingers scuttle across the middle of the north and Black Slayer vultures circle over all of it. Ashmane Boars and Redstone Basilisks share the slopes south-west of the keep.
+  tip Careful: two elites roam here: Calefactus the Unleashed (50) in the middle of the zone around 44,34, and Vek'zol (55) on the ridge around 39,32. When you see one, hunt somewhere else.
+  tip Careful: Clack the Reaver (53, a rare scorpid) walks the north around 47,36, Akubar the Seer (54, rare) the middle around 45,48, and Snickerfang Matriarchs (60) roam the ground east of here, between Kum'isha's hill and the Serpent's Coil (about 54-62, 31-47): give them room.
+  tip Across all five jobs you need 5 jowls, 6 lungs, 6 pincers, 11 brains and 14 gizzards. Loot the basilisk scales for Bernie at the same time.
+  collect 8244 optional
+  collect 8391 x5 @48.3,17.84 map 1419 era
+  collect 8396 x14 @46.4,20 map 1419 era
+  collect 8393 x6 @46.2,22.6 map 1419 era
+  collect 8392 x6 @58.25,27.28 map 1419 era
+  collect 8394 x11 @60.94,27.83 map 1419 era
+  collect 280181 quest 87295.1
+
+step Sweep • Scorpok Stinger
+  zone Blasted Lands
+  when onquest 2585
+  when level<50
+  tip Take stingers on the west side of the road. Avoid Clack the Reaver.
+  kill 5988 x15 @44.2,19.8 map 1419 era
+
+step Sweep • Ashmane Boar
+  zone Blasted Lands
+  when onquest 2583
+  when level<50.1
+  tip Pull boars east toward the caves. Leave the elite patrols alone.
+  kill 5992 x15 @58.25,27.28 map 1419 era
+
+step Kum'isha the Collector
+  when has 10593
+  tip Kum'isha waits at the Rise of the Defiler, the hill south-west of the keep. The Blasted Lands mobs on the way drop the Imperfect Draenethyst Fragments; bring her what you have. Come at her hill straight from the keep, along the road, and leave by the same way.
+  tip Careful: Felcular, Razelikh the Defiler and Ilifar are all level 60 elites. Razelikh casts Mana Burn, Strong Cleave and Decimate, and as its health drops it adds Razelikh's Tear, Flames of Chaos and then Enrage at 15%.
+  tip Careful: Vek'zol, a level 55 elite, stands by Kum'isha's hill (about 50,35) and to the west (about 39,32), and the Dreadmaul and Shadowsworn camps around it are 53-55: take the fragments from the mobs on the way from the keep, not beside him.
+  accept 3501
+  collect 10593 quest 3501.1
+  turnin 3501
+
+step Sweep • Shadowsworn Cultist
+  zone Blasted Lands
+  when onquest 96798
+  when level<50.15
+  tip Clear the cave entrance before you start Danneth's escort. Stay out of the deeper chambers.
+  kill 6004 x15 @66.72,31.9 map 1419 era
+
+step Sergeant Danneth
+  when onquest 96798
+  tip Danneth hides just inside the Serpent's Coil caverns south of the keep.
+  tip Careful: Snickerfang Matriarchs (60) roam the ground between Kum'isha's hill and the caverns: watch for them on the ride and go round them, there and back.
+  tip Careful: Shadowsworn Cultists, Thugs and Adepts (51-52) guard the caves, and the deeper chambers hold Kirith the Damned (55, elite) and Archmage Allistarj (58, elite): stay near the mouth, pull one at a time, and lead Danneth straight out.
+  turnin 96798 @66.73,31.67 map 1419
+  accept 96811
+  tip Walk him out of the caves and north to Nethergarde Keep: Connar takes him there.
+
+step Nethergarde Keep
+  when onquest 96811
+  tip Take Danneth back to Connar, then speak with Danneth again.
+  turnin 96811
+  accept 96799
+  turnin 96799
+  accept 96812
+
+step Deflective Surface
+  turnin 87295
+
+step Petty Squabbles
+  when level>=50
+  tip Take the message to the Fallen Hero just beyond the bloodmages.
+  accept 2783 @67.6,19.3 map 1419
+
+step The bloodmages
+  tip Ride west out of the keep to the bloodmages' camp beside the road into the Blasted Lands.
+  turnin 2601
+  turnin 2603
+  turnin 2581
+  turnin 2583
+  turnin 2585
+  note The bloodmages' second tier pays for the same parts with a buff item and no experience: skip it.
+
+step Fallen Hero of the Horde
+  when onquest 2783
+  zone Swamp of Sorrows
+  tip Cross the pass and stop by the road before Stonard. Listen to the hero's story, then double back to the flight master.
+  turnin 2783 @34.3,66.1
+  accept 2801
+  talk 7572 quest 2801.1 @34.3,66.1
+  turnin 2801
+
 step Fly to Morgan's Vigil
   when taxi "Morgan's Vigil"
-  zone Hillsbrad Foothills
-  tip Return south to the Southshore flight master. Save Chillwind Camp for the Plaguelands loop.
-  goto 49.3,52.3 "Southshore flight master"
+  zone Blasted Lands
+  goto 65.5,24.4 "Nethergarde Keep flight master"
   fly "Morgan's Vigil"
-  zone Burning Steppes
 
 step Fly to Lakeshire
   when !taxi "Morgan's Vigil"
-  zone Hillsbrad Foothills
-  tip Return south to the Southshore flight master. Save Chillwind Camp for the Plaguelands loop.
-  goto 49.3,52.3 "Southshore flight master"
+  when taxi "Lakeshire"
+  zone Blasted Lands
+  goto 65.5,24.4 "Nethergarde Keep flight master"
   fly "Lakeshire"
-  zone Redridge Mountains
 
 step Morgan's Vigil flight master
   when !taxi "Morgan's Vigil"
   zone Burning Steppes
-  tip Ride east out of Lakeshire and up the pass into the Burning Steppes: Morgan's Vigil stands at the top.
+  tip Ride up the pass from Lakeshire to Morgan's Vigil and learn the flight path.
   getfp "Morgan's Vigil"
 
 step Morgan's Vigil
-  label entry50
   zone Burning Steppes
   tip Morgan's Vigil sits in the south-east of the Steppes, at the top of the pass up from Redridge.
   accept 3823
@@ -13682,17 +13824,15 @@ step Dreadmaul Rock
   tip Careful: Escaped Core Hounds (level 60) roam the Steppes, a few on the slopes west and south of Dreadmaul Rock: pull the ogres on the rock itself and look around before each pull.
   tip Careful: the Firegut chiefs Hahk'Zor and Gorgon'och (54) stand on the rock's east side among the Brutes: leave them be.
   kill 7034 quest 3823.1
+  kill 7033 quest 3823.2
+  kill 7035 quest 3823.3
 
 step Sweep • Firegut Ogre
   zone Burning Steppes
   when onquest 3823
   when level<50
-  tip Clear the remaining pack on your way out. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 7033 x20
-
-step Extinguish the Firegut
-  kill 7033 quest 3823.2
-  kill 7035 quest 3823.3
+  tip Take isolated ogres on the way down the rock. Leave when you can take Broodling Essence.
+  kill 7033 x20 @74.47,40.1 map 1428 era
 
 step Morgan's Vigil
   zone Burning Steppes
@@ -13750,157 +13890,17 @@ step Morgan's Vigil
   tip Ride back east along the road to the Vigil.
   vendor nearest
 
-step Fly to Nethergarde Keep
+step Hearth to Ironforge
+  when bound "Ironforge"
+  when has 6948
+  when !cooldown item 6948
+  hearth "Ironforge"
+
+step Fly to Ironforge
+  when !zone "Ironforge"
   zone Burning Steppes
   goto 84.4,68.3 "Morgan's Vigil flight master"
-  fly "Nethergarde Keep"
-  zone Blasted Lands
-
-step Ambassador Ardalan
-  tip Ardalan is inside Nethergarde Keep.
-  turnin 96797
-  accept 96798
-  turnin 2990
-  note Thadius' next task, Nekrum's Medallion, is a Zul'Farrak quest: skip it.
-  accept 2783 @67.6,19.3 map 1419
-  accept 87295
-
-step Swamp of Sorrows
-  zone Swamp of Sorrows
-  tip Ride north out of the Blasted Lands into the Swamp of Sorrows: the Fallen Hero stands by the road from the Blasted Lands. Keep clear of Stonard, the Horde town to the north-east.
-  goto 34.3,66.1 "Fallen Hero of the Horde"
-
-step Fallen Hero of the Horde
-  tip Listen to his tale, then ride back south to Kum'isha.
-  turnin 2783
-  accept 2801
-  talk 7572 quest 2801.1 @34.3,66.1
-  turnin 2801
-
-step Back to the Blasted Lands
-  zone Blasted Lands
-  accept 2581
-  accept 2583
-  accept 2585
-  accept 2601
-  accept 2603
-
-step Blasted Lands: kill these as you meet them
-  zone Blasted Lands
-  tip Ride back south into the Blasted Lands for the bloodmages' beasts: Starving Snickerfangs roam the dry hills south of the bloodmages' camp, Scorpok Stingers scuttle across the middle of the north and Black Slayer vultures circle over all of it. Ashmane Boars and Redstone Basilisks share the slopes south-west of the keep.
-  tip Careful: two elites roam here: Calefactus the Unleashed (50) in the middle of the zone around 44,34, and Vek'zol (55) on the ridge around 39,32. When you see one, hunt somewhere else.
-  tip Careful: Clack the Reaver (53, a rare scorpid) walks the north around 47,36, Akubar the Seer (54, rare) the middle around 45,48, and Snickerfang Matriarchs (60) roam the ground east of here, between Kum'isha's hill and the Serpent's Coil (about 54-62, 31-47): give them room.
-  tip Any mob here may drop a Flawless Draenethyst Sphere: keep it for Kum'isha.
-  collect 8244 optional
-  collect 8396 quest 2585
-
-step Sweep • Scorpok Stinger
-  zone Blasted Lands
-  when onquest 2585
-  when level<50.21
-  tip Clear the remaining pack on your way out. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 5988 x15
-
-step The Basilisk's Bite
-  collect 8396 quest 2601
-
-step Sweep • Shadowsworn Cultist
-  zone Blasted Lands
-  when onquest 2601
-  when level<50.28
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 6004 x15
-
-step Vulture's Vigor
-  collect 8396 quest 2603
-  collect 8392 quest 2581
-  collect 8392 quest 2583
-  collect 8392 quest 2585
-  collect 8394 quest 2601
-
-step Sweep • Scorpok Stinger
-  zone Blasted Lands
-  when onquest 2601
-  when level<50.38
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 5988 x15
-
-step A Boar's Vitality
-  collect 8394 quest 2583
-
-step Sweep • Shadowsworn Cultist
-  zone Blasted Lands
-  when onquest 2583
-  when level<50.41
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 6004 x15
-
-step Snickerfang Jowls
-  collect 8391 quest 2581
-  collect 8391 quest 2603
-  collect 8393 quest 2581
-  collect 8393 quest 2583
-  collect 8393 quest 2585
-
-step Sweep • Scorpok Stinger
-  zone Blasted Lands
-  when onquest 2585
-  when level<50.44
-  tip Clear the remaining pack on your way out. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 5988 x15
-
-step Deflective Surface
-  collect 280181 quest 87295.1
-
-step Sweep • Shadowsworn Cultist
-  zone Blasted Lands
-  when onquest 87295
-  when level<50.47
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 6004 x15
-
-step Blasted Lands
-  zone Blasted Lands
-  goto 52.0,35.7 "Rise of the Defiler"
-
-step Kum'isha the Collector
-  when has 10593
-  tip Kum'isha waits at the Rise of the Defiler, the hill south-west of the keep. The Blasted Lands mobs on the way drop the Imperfect Draenethyst Fragments; bring her what you have. Come at her hill straight from the keep, along the road, and leave by the same way.
-  tip Careful: Felcular, Razelikh the Defiler and Ilifar are all level 60 elites. Razelikh casts Mana Burn, Strong Cleave and Decimate, and as its health drops it adds Razelikh's Tear, Flames of Chaos and then Enrage at 15%.
-  tip Careful: Vek'zol, a level 55 elite, stands by Kum'isha's hill (about 50,35) and to the west (about 39,32), and the Dreadmaul and Shadowsworn camps around it are 53-55: take the fragments from the mobs on the way from the keep, not beside him.
-  accept 3501
-  collect 10593 quest 3501.1
-  turnin 3501
-
-step Sergeant Danneth
-  tip Ride east from Kum'isha's hill to the mouth of the Serpent's Coil caverns, due south of Nethergarde Keep: Danneth hides just inside.
-  tip Careful: Snickerfang Matriarchs (60) roam the ground between Kum'isha's hill and the caverns: watch for them on the ride and go round them, there and back.
-  tip Careful: Shadowsworn Cultists, Thugs and Adepts (51-52) guard the caves, and the deeper chambers hold Kirith the Damned (55, elite) and Archmage Allistarj (58, elite): stay near the mouth, pull one at a time, and lead Danneth straight out.
-  turnin 96798 @66.73,31.67 map 1419
-  accept 96811
-  tip Walk him out of the caves and north to Nethergarde Keep: Connar takes him there.
-
-step Nethergarde Keep
-  tip Back north into Nethergarde Keep: Connar, then Danneth again once he is home. Bernie Heisten takes his scales here too.
-  turnin 96811
-  accept 96799
-  turnin 96799
-  accept 96812
-  turnin 87295
-
-step The bloodmages
-  tip Ride west out of the keep to the bloodmages' camp beside the road into the Blasted Lands.
-  turnin 2601
-  turnin 2603
-  turnin 2581
-  turnin 2583
-  turnin 2585
-  note The bloodmages' second tier pays for the same parts with a buff item and no experience: skip it.
-
-step To Ironforge
-  zone Ironforge
-  tip Hearth back to Ironforge's inn.
-  goto 18.15,51.45 "Ironforge inn"
+  fly "Ironforge"
 
 step Fly to Thelsamar
   when group 3181
@@ -14218,12 +14218,12 @@ step Deadwood Village
   kill 7154 quest 8460.3
   kill 7155 quest 8460.2
 
-step Sweep • Jadefire Felsworn
+step Sweep • Deadwood Pathfinder
   zone Felwood
   when onquest 8460
   when level<51.48
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 7109 x15
+  tip Loot feathers from the last furbolgs on the way to Grazle.
+  kill 7155 x15 @48.3,89.46 map 1448 era
 
 step Grazle
   turnin 8460
@@ -14753,6 +14753,14 @@ step Marshal's Refuge
   tip Fly from Gadgetzan to Marshal's Refuge. Spraggle Frock's friend Ringo has gone missing; Linken stands at the back of the refuge, with J.D. Collie in the cave behind him; Karna Remtravel stands just outside, on the way out east.
   accept 4492
   accept 4501
+  accept 3882
+
+step Shizzle's Flyer
+  when !onquest 4503
+  when !turnedin 4503
+  accept 4503
+
+step Linken
   turnin 3914
   accept 3941
   turnin 3941
@@ -14763,6 +14771,7 @@ step Pterrordax above the refuge
   tip Careful: King Mosh (60), a rare devilsaur, roams the crater's west around 27,46: if you meet him, ride away.
   kill 9166 quest 4501
   kill 9167 quest 4501
+  collect 11831 quest 4503 optional
 
 step Sweep • Pterrordax
   zone Un'Goro Crater
@@ -14771,25 +14780,8 @@ step Sweep • Pterrordax
   tip Clear the remaining pack on your way out. Stop when the row clears or after ten minutes. Don’t wait for respawns.
   kill 9166 x15
 
-step Ironstone Plateau: kill these as you meet them
-  when onquest 4289
-  zone Un'Goro Crater
-  tip The gorillas live on Ironstone Plateau, just east of the pylon: take the pelts for Torwa Pathfinder now, while you are up here. Stay out of the deepest cave: U'cha is level 55.
-  tip Careful: Un'Goro Gorillas (level 50-51) call for help from allies within 20 yd once they drop to 25% health. There is a cave full of apes in the area, and fighting there brings many adds.
-  collect 11478 quest 4289
-  collect 11479 quest 4289
-  collect 11480 quest 4289
-
-step Sweep • Un'Goro Thunderer
-  zone Un'Goro Crater
-  when onquest 4289
-  when level<53.42
-  tip Clear the remaining pack on your way out. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 6516 x15
-
 step Marshal's Refuge
   turnin 4501
-  accept 3882
   accept 3883
   accept 3881
   accept 4287
@@ -14874,12 +14866,12 @@ step Eastern Pylon and the crate
   interact 164957 quest 4287.1
   collect 11113 quest 3881
 
-step Sweep • Tar Creeper
+step Sweep • Venomhide Ravasaur
   zone Un'Goro Crater
   when onquest 3881
   when level<53.71
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 6527 x15
+  tip Clear the east side as you ride south toward Torwa. Don't ride back to the tar pits.
+  kill 6508 x15 @69.71,53.29 map 1449 era
 
 step Torwa Pathfinder
   when onquest 4301,4292
@@ -14923,8 +14915,11 @@ step Sweep • Elder Diemetradon
   tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
   kill 9164 x15
 
-step Roll the Bones
+step Bones and scales
+  tip Loot the same diemetradons for bones and scales. Finish any missing wing scales on the pterrordax along the west rim.
   collect 11114 quest 3882
+  collect 11830 quest 4503 @40.94,35.69 map 1449 era
+  collect 11831 quest 4503 @42.4,36.4 map 1449 era
 
 step Sweep • Bloodpetal Trapper
   zone Un'Goro Crater
@@ -14972,6 +14967,7 @@ step Escort Ringo
 step Spraggle Frock
   turnin 4491
   turnin 3882
+  turnin 4503
   turnin 3883
   turnin 3881
   turnin 4287
@@ -15051,12 +15047,12 @@ step Arko'narin
   goto 35.4,59.1
   complete 5203
 
-step Sweep • Jadefire Hellcaller
+step Sweep • Jaedenar Darkweaver
   zone Felwood
   when onquest 5203
   when level<54.47
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 7111 x15
+  tip Pull nearby singles right outside Shadow Hold's mouth, where you surfaced with Arko'narin. Stop when the row clears or after ten minutes. Don’t wait for respawns.
+  kill 7118 x15 @36.1,56.5 map 1448 era
 
 step The Emerald Sanctuary
   turnin 5165
@@ -15571,12 +15567,12 @@ step The Writhing Haunt: kill these as you meet them
   collect 12841 x10
   kill 1817 quest 4984.1
 
-step Sweep • Rotting Cadaver
+step Sweep • Rotting Ghoul
   zone Western Plaguelands
   when onquest 4984
   when level<55.76
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 4474 x15
+  tip Take ghouls on the farm on your way back to Mulgris.
+  kill 1793 x15 @53.15,64.63 map 1422 era
 
 step Mulgris Deepriver
   turnin 4984
@@ -15750,8 +15746,25 @@ step Flint Shadowmore
   turnin 6184
   accept 6185
 
+step Gahrron's Withering
+  zone Western Plaguelands
+  tip Ride north from Chillwind Camp toward Gahrron's Withering, on the way up to Kirsta Deepshadow and Hearthglen. Cauldron Lord Soulwrath (58) guards the cauldron.
+  tip Careful: Soulwrath is level 58, a level over you here: clear the ghouls around the cauldron first and pull him alone.
+  collect 13196 quest 5225.1
+
+step Sweep • Wailing Death
+  zone Western Plaguelands
+  when onquest 5225
+  when level<56.2
+  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
+  kill 1804 x15
+
+step Scourge Cauldron
+  turnin 5225
+  accept 5226
+
 step Kirsta Deepshadow
-  tip Ride north up the road to the Northridge lumber mill; Kirsta hides at the camp's edge.
+  tip Continue north up the road to the Northridge lumber mill; Kirsta hides at the camp's edge.
   accept 6004
 
 step The Scarlet Crusade
@@ -15798,27 +15811,10 @@ step Tirion Fordring
   accept 5543
   accept 5544
 
-step Gahrron's Withering
-  zone Western Plaguelands
-  tip Ride south from Tirion's hut to Gahrron's Withering. Cauldron Lord Soulwrath (58) guards the cauldron.
-  tip Careful: Soulwrath is level 58, a level over you here: clear the ghouls around the cauldron first and pull him alone.
-  collect 13196 quest 5225.1
-
-step Sweep • Wailing Death
-  zone Western Plaguelands
-  when onquest 5225
-  when level<56.45
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 1804 x15
-
-step Scourge Cauldron
-  turnin 5225
-  accept 5226
-
 step The Marris Stead
   when onquest 6185
   zone Eastern Plaguelands
-  tip Ride east into the Eastern Plaguelands: the Marris Stead is the farm north of the southern road, north-west of Darrowshire. The three agents' remains are bone outlines on the ground: one by the road south of the farm, one on the hill east of the house, one on the mound in front of it.
+  tip Ride south-east from Tirion's hut: the Marris Stead is the farm north of the southern road, north-west of Darrowshire. The three agents' remains are bone outlines on the ground: one by the road south of the farm, one on the hill east of the house, one on the mound in front of it.
   tip Careful: Nathanos Blightcaller (level 62 elite) and his elite hounds stand in front of the house: take the remains on the mound from the side and do not pull him. You don't have to fight him.
   collect 16003 quest 6185.1
   collect 16002 quest 6185.3
@@ -15843,7 +15839,7 @@ step Light's Hope Chapel
   zone Eastern Plaguelands
   getfp "Light's Hope Chapel"
   turnin 5241
-  note Carlin's next task, at Corin's Crossing, is among Scourge of 57-60: skip it.
+  accept 5211
   turnin 5210
   accept 5181
   turnin 6030
@@ -15869,9 +15865,20 @@ step Sweep • Plaguehound
   tip Clear the remaining pack on your way out. Stop when the row clears or after ten minutes. Don’t wait for respawns.
   kill 8597 x15
 
+step Defenders of Darrowshire
+  when onquest 5211
+  zone Eastern Plaguelands
+  tip Free 15 spirits on the way back from Blackwood Lake. Kill a ghoul, then speak to the spirit at its corpse. Take the lower-level Cannibal Ghouls first. Avoid the streets of Corin's Crossing.
+  loop
+  goto 36.21,25.94 "Cannibal Ghouls" live
+  goto 56.29,31.52 "Darrowshire Spirits" live
+  goto 57.02,34.04 "Diseased Flayers" live
+  talk 11064 quest 5211.1
+
 step Light's Hope Chapel
   tip Back east to Carlin at the chapel.
   turnin 5181
+  turnin 5211
 
 step Aurora Skycaller
   when complete 5245
@@ -16506,24 +16513,23 @@ step Elderwild
 
 step Final Death
   only Alliance
-  when level>=57.6
-  tip Final Death's Scourge Reanimator is level 59-60: this guide burns its bone pile once you are 58, on one of its two passes through Mourning's Rest.
-  accept 92591
-
-step Final Death
-  only Alliance
-  when level<57.6
-  when group 92591
-  tip A group choice at your level: the Scourge Reanimator that answers Final Death's bone pile is level 59-60.
+  when level>=57
+  tip Take the torch now. Solo players can burn the pile on the second pass through Mourning's Rest, after the bones and Raveners.
   accept 92591
 
 step Moonveil Moss
-  tip The moss for Suma grows around Elderwild: by the outposts and on the slopes north of them.
+  tip Take Mirt's quest at the northern outpost. Catch six escaped sheep while picking moss for Suma.
+  accept 96674
+
+step Sheep and moss
+  tip Capture the sheep and bring them back to Mirt. Look for moss on the slopes north of the outposts.
   loop
   goto 16.0,51.9 live
   goto 14.4,46.4 live
   goto 13.3,54.8 live
   collect 262802 x12 quest 93825.1
+  complete 96674
+  turnin 96674
 
 step Eluneth
   tip South-east to Eluneth on the slope above Mourning's Rest.
@@ -16563,13 +16569,6 @@ step Final Death
   tip Burn the bone pile at the south-eastern end of Mourning's Rest with the Survivor's Torch: the Scourge Reanimator that answers carries the amulet.
   tip Careful: the Scourge Reanimator is level 59-60: burn the bone pile last, at full health, with the ruins around it cleared.
   collect 268573 quest 92591.1 @28.0,57.7 live
-
-step Sweep • Scourge Reanimator
-  zone Mount Hyjal
-  when onquest 92591
-  when level<58.1
-  tip Clear the remaining pack on your way out. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 260148 x15
 
 step Final Death
   only Alliance
@@ -16736,7 +16735,7 @@ step Sweep • Fleshflay Ravener
   kill 249228 x15
 
 step Final Death
-  when onquest 92591,92592
+  when onquest 92591
   when level>=58
   tip Burn the bone pile at the south-eastern end of Mourning's Rest with the Survivor's Torch: the Scourge Reanimator that answers carries the amulet. The hand-in waits for the ride back to Elderwild at the end of this guide.
   tip Careful: the Scourge Reanimator is level 59-60: burn the bone pile last, at full health, with the ruins around it cleared.
@@ -16871,7 +16870,6 @@ step Renalard
 
 step Dae'gun
   tip Work west back through Dae'gun: the Felguard Sentinels and Defiling Hounds are everywhere, the hounds carry the essence, and the Horde base's rubble (wire, scrap and dung) lies all over it. Light the two bonfires on your way, scout the Horde tower in the middle, take Azgalor's ashes west of the tower, and pick up the abandoned supplies, a few just north-west of Renalard and the rest in the western half: Renalard's tuft of fur, used on a demon, distracts it while you take them.
-  tip Horde: the demons here also drop the Scraps of Horde Heraldry for Kal'tinzan, the old Horde Flag stands in the camp north of the south bonfire, and the Troll Remains at the camp's eastern edge start Tribal Colors.
   tip Careful: Legion Hulks (60, rare elites) stomp through Dae'gun's camps: give them room. Jezerelle the Swaying (61, rare) walks the camp north of the south bonfire: keep away from her.
   tip Careful: Doomguards (elites, 58-59) stand among the demons, and Doomguard Xarkul (elite, 61) walks the camp: pull the hounds and sentinels to you, away from them.
   kill 249229 x12 quest 95793.1
@@ -16926,6 +16924,14 @@ step Maerion Thaelemaches
   tip Careful: Legion Hulks (60, rare elites) stomp through Dae'gun's camps, and Doomguard Xarkul, an elite (level 61), walks this corner: give them room.
   collect 276100 x12 quest 97009.1
   turnin 97009
+
+step Blind Vengeance
+  when turnedin 97009
+  tip Return to the Horde tower you scouted in Dae'gun. Throw the Explosive Runeshard from the top, then go back to Maerion.
+  accept 97010
+  use 276145 @53.74,33.55 map 2482 live
+  complete 97010 @53.74,33.55 map 2482 live
+  turnin 97010
 
 step Mazzogore
   when onquest 96003
@@ -17025,8 +17031,11 @@ step To the Summit of Eternity
   accept 91688
 
 step Up to the Summit of Eternity
-  tip Back up to the Summit of Eternity: Bluebell, at the ancients' outpost, flies there, and your Hearthstone is bound there.
-  fly "Summit of Eternity"
+  when bound "Summit of Eternity"
+  when has 6948
+  when !cooldown item 6948
+  when !subzone "Summit of Eternity"
+  hearth "Summit of Eternity"
 
 step Tiala Whitemane
   when onquest 90647
@@ -17154,10 +17163,16 @@ step Cenarion Hold
 step Silithus: kill these as you meet them
   zone Silithus
   tip Dredge Strikers dig in the dunes north-west of the hold; Stonelash Scorpids and Sand Skitterers roam all around.
-  tip Careful: Brood of Nozdormu (62, elite) guard the Caverns of Time's mouth in the south-west, around 21,82: stay out of there.
   kill 11740 quest 8280.1
   collect 20376 quest 8277.2
   collect 20373 quest 8277.1
+
+step Sweep • Dredge Striker
+  zone Silithus
+  when onquest 8280
+  when level<59.6
+  tip Clear the remaining pack on your way out. Stop when the row clears or after ten minutes. Don’t wait for respawns.
+  kill 11740 x15
 
 step Cenarion Hold
   zone Silithus
@@ -17228,12 +17243,12 @@ step The Hive'Ashi tower
   tip Ride back south-west to the Hive'Ashi tower in Southwind Village; climb it and kill the ambushers that rise for the encrusted object.
   collect 17346 quest 1126.1
 
-step Sweep • Dredge Crusher
+step Sweep • Tortured Sentinel
   zone Silithus
   when onquest 1126
-  when level<59.99
-  tip Pull nearby singles as you leave. Stop when the row clears or after ten minutes. Don’t wait for respawns.
-  kill 11741 x15
+  when level<59.69
+  tip Take the sentinels between the tower and the road back to Layo. Leave the hive alone.
+  kill 12179 x15
 
 step Layo Starstrike
   when complete 1126
@@ -17248,8 +17263,8 @@ step Hermit Ortell
 step Bronzebeard's Encampment
   tip Ride south-west to the dwarves' camp near the southern mountains and question Frankal Stonebridge and Rutgar Glyphshaper. Noggle's satchel lies in the sand south-east of the camp, where Deathclasp, an elite scorpid, patrols: grab it while he is away.
   collect 20379 quest 8282.1
-  talk 15171 quest 8304.1
-  talk 15170 quest 8304.2
+  talk 15171 quest 8304.1 @40.81,88.86 map 1451 era
+  talk 15170 quest 8304.2 @41.28,88.45 map 1451 era
 
 step Brann Bronzebeard's Lost Letter
   when has 20461
@@ -17295,6 +17310,25 @@ step Sweep • Twilight Stonecaller
   tip Take singles on the edge of this camp as you leave. Stop after ten minutes or when the row clears. Save room for the rewards at the hold.
   kill 11882 x15 @38.59,44.2 map 1451 era
 
+step True Believers • ten more texts
+  when onquest 8279
+  tip Check your bags before you leave Havunth's camp. Ortell takes ten texts after the three keepers. All three kinds of cultist here drop them.
+  collect 20404 x10 @38.79,40.8 map 1451 era
+
+step Sweep • Twilight Geolord
+  zone Silithus
+  when onquest 8279
+  when level<59.82
+  tip Clear the north edge of the camp on the way out. Stop after ten minutes even if the camp is busy.
+  kill 11881 x15 @38.79,40.8 map 1451 era
+
+step Sweep • Twilight Avenger
+  zone Silithus
+  when onquest 8279
+  when level<59.85
+  tip Pick off Avengers along the east edge as you head for Ortell. The last five hand-ins give about 34,000 XP.
+  kill 11880 x15 @39.72,40.81 map 1451 era
+
 step Hermit Ortell
   tip Ride back south-east to the hermit.
   turnin 8279
@@ -17309,3 +17343,23 @@ step Cenarion Hold
   turnin 8282
   turnin 8304
   turnin 8287
+
+step West of Cenarion Hold
+  zone Silithus
+  when level<60
+  tip If you missed earlier chains, take the road west from the hold. Pull Dredge Strikers and Crushers on the way to the Twilight camp. Skip contested packs.
+  kill 11740 x15 @41.96,39.32 map 1451 era
+  kill 11741 x15 @36.93,37.14 map 1451 era
+
+step Twilight camp circuit
+  zone Silithus
+  when level<60
+  tip Work clockwise around the tents. Take single pulls and skip the Flamereavers. Check /sqxp left 60 after each lap. If you need another lap, circle back by the dunes instead of waiting on respawns.
+  loop
+  goto 38.79,40.8 map 1451 era
+  goto 39.93,44.92 map 1451 era
+  goto 37.38,47.12 map 1451 era
+  goto 36.72,45.2 map 1451 era
+  kill 11881 x10
+  kill 11880 x10
+  kill 11882 x10

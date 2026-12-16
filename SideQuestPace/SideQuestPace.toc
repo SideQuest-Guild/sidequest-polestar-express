@@ -2,7 +2,7 @@
 ## Title: SideQuest Pace
 ## Notes: Compare outdoor and dungeon XP per elapsed minute with /sqxp.
 ## Author: SideQuest
-## Version: 1.2.0
+## Version: 1.2.1
 ## X-Website: https://sidequest-guild.com/addons/#sidequest-express
 ## X-License: GPL-3.0-only
 ## SavedVariablesPerCharacter: SideQuestPaceLog

@@ -4,11 +4,11 @@ Install [Polestar](https://www.curseforge.com/wow/addons/polestar) and its Forev
 
 ## Where to start
 
-Version 1.2 uses a new guide ID. Select the guide once after updating. The old step numbers no longer match. A fresh selection from level 15 jumps to a suitable stop. If you have already cleared that area, use **Go to…** and search for the next hub by name. Leveling up during a run does not restart the guide.
+If you’re upgrading from 1.1, select the guide once. Version 1.2 uses a new guide ID. A fresh selection at level 13 or 14 starts at the Jansen Stead in Westfall. From 15 onward the guide picks a hub based on your level. If you’ve already cleared it, use **Go to…** and search for the next hub by name. Leveling up during a run does not restart the guide.
 
-- **Skyborne:** Follow the High Order story while on Zephras Isle. Take Hanaa Nightwind’s job before leaving Thendal Grove and clear the Al’Aketh camp on the way south. Finish the skycutter and portal quests before joining the mainland route.
+- **Skyborne:** Go south from the Ursera den to Hanaa Nightwind. Pick up Al’Aketh Thugs before entering the camp. Finish the skycutter and portal quests before joining the mainland route.
 - **Dwarf Shaman:** Take Teo’s quest in Anvilmar. Collect the pendants during the valley loop, return to Teo, then follow the Earth Sapta and spirit arrows. Take the quartz back to Teo.
-- **Riverglades:** A fresh start at 41–44 joins here. Enter through Blackrock Pass north of Lakeshire. Take Scout Bolain’s message to Southern Watch. Visit Turner’s Logging Camp **before** clearing the gnolls so you can collect saw blades during the kills. Work east through Farholde Keep to Powderfuse Port. Turn in the first Eastsea jobs before boarding the ships. Finish the Western Front and return to the keep.
+- **Riverglades:** A fresh start at 41–44 takes you through Blackrock Pass north of Lakeshire. Already in Riverglades at 38–44? Start with Scout Bolain. Take his message to Southern Watch, then visit Turner’s Logging Camp **before** clearing the gnolls so you can collect saw blades during the kills. Work east through Farholde Keep to Powderfuse Port. Turn in the first Eastsea jobs before boarding the ships. Finish the Western Front and return to the keep.
 - **Later starts:** At 47 start at Aerie Peak, at 48 at Thorium Point, at 49 with Torwa Pathfinder, and at 53 in Everlook. The Plaguelands route starts at Chillwind Camp. Mount Hyjal and Silithus finish the run. Stop on 60.
 
 ## What to skip
@@ -19,13 +19,15 @@ Skip the Hall of Thanes and other instances unless your group is ready. Donate c
 
 ## Check your pace
 
-`/sqxp left` reports XP to the next level. `/sqxp left 60` reports XP to cap. Use `/sqxp solo` for an outdoor sample of at least ten minutes, then `/sqxp stop`. Use `/sqxp run` before traveling to an instance and `/sqxp stop` after hand-ins. Include travel and waits. `/sqxp pace` shows the current sample, `/sqxp history` shows past samples and `/sqxp cancel` discards the current one.
+`/sqxp left` reports XP to the next level. `/sqxp left 60` reports XP to cap. Use `/sqxp solo` for an outdoor sample of at least ten minutes or `/sqxp run` before traveling to an instance. Include travel and waits. Use `/sqxp stop` before quest hand-ins for both samples. `/sqxp pace` shows the current sample, `/sqxp history` shows past samples and `/sqxp cancel` discards the current one.
 
 ## Route data
 
 `guides/express.guide` is the editable route. `QUESTS.tsv` indexes its steps, conditions and rewards. `COMPARISON.tsv` retains the quest selection and drop evidence. `CAMPS.tsv` is a reference for individual mobs, not an itinerary.
 
-`XP.tsv` projects full solo runs from level 1. It credits hand-ins once, discounts overleveled quests and estimates combat from objective counts and expected drops. It excludes dungeon rewards, optional donations, rested XP and exploration bonuses. The sweep columns are **part of** combat XP, not extra credit. The projection assumes the listed pulls are available and completed. Competition, drops, party XP, missed prerequisites and starting midway can change the result. It is not a timed playthrough.
+`XP.tsv` projects full solo runs from level 1. It credits hand-ins once, discounts overleveled quests and estimates combat from objective counts and expected drops. For Defenders of Darrowshire it counts one level-54 ghoul per spirit. It excludes dungeon rewards, optional donations, rested XP and exploration bonuses. The sweep columns are **part of** combat XP, not extra credit. The projection assumes the listed pulls are available and completed. Competition, drops, party XP, missed prerequisites and starting midway can change the result. It is not a timed playthrough.
+
+If you’re still short after the Cenarion Hold hand-ins, the guide points west to the dredgers and the Twilight camp. Those last two steps are outside the projection and disappear at 60.
 
 ## Build
 
