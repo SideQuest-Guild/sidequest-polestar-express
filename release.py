@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent
 GUIDE = "PolestarPack_SideQuestExpress"
 TIMER = "SideQuestPace"
 COMPILED = ROOT / "compiled" / "express.zip"
-INPUTS = ("pack.json", "guides/express.guide")
+INPUTS = ("pack.json", "guides/express.guide", "guides/dungeons.guide")
 PROJECT_HEADERS = (
     b"## X-Curse-Project-ID: 1873667\n"
     b"## X-Source: https://github.com/SideQuest-Guild/sidequest-polestar-express\n"
@@ -61,10 +61,13 @@ def package(source: ZipFile, bundle: Path, timer: Path) -> None:
         # Forge generates the guide TOC from scratch. Tag both folders as one CurseForge project here.
         for entry in source.infolist():
             data = source.read(entry)
-            if entry.filename.endswith(".toc"):
-                data = PROJECT_HEADERS + data
+            if entry.filename == f"{GUIDE}/{GUIDE}.toc":
+                data = PROJECT_HEADERS + data.rstrip() + b"\nShopping.lua\n"
             out.writestr(entry, data)
-        # Ship the editable route alongside the compiled guide.
+        entry = ZipInfo(f"{GUIDE}/Shopping.lua")
+        entry.external_attr = 0o100644 << 16
+        out.writestr(entry, (ROOT / "Shopping.lua").read_bytes(), compress_type=ZIP_DEFLATED)
+        # Ship the editable routes alongside the compiled guides.
         for rel in ("LICENSE", *INPUTS, "release.py"):
             entry = ZipInfo(f"{GUIDE}/Source/{rel}")
             entry.external_attr = 0o100644 << 16

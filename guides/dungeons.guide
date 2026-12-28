@@ -1,0 +1,3237 @@
+# SideQuest Express, Copyright 2026 SideQuest. GPL-3.0-only.
+guide sidequest-express/dungeons
+title Dungeon Only: 13–60
+faction Alliance
+levels 13-60
+zone Ironforge
+
+step Before the first dungeon
+  skipto finish when level>=60
+  skipto d59 when level>=59
+  skipto d58 when level>=58
+  skipto d57 when level>=57
+  skipto d56 when level>=56
+  skipto d55 when level>=55
+  skipto d52 when level>=52
+  skipto d50 when level>=50
+  skipto d48 when level>=48
+  skipto d46 when level>=46
+  skipto d44 when level>=44
+  skipto d42 when level>=42
+  skipto d40 when level>=40
+  skipto d39 when level>=39
+  skipto d38 when level>=38
+  skipto d37 when level>=37
+  skipto d35 when level>=35
+  skipto d32 when level>=32
+  skipto d30 when level>=30
+  skipto d28 when level>=28
+  skipto d26 when level>=26
+  skipto d24 when level>=24
+  skipto d22 when level>=22
+  skipto d20 when level>=20
+  skipto d18 when level>=18
+  skipto d16 when level>=16
+  skipto d13 when level>=13
+  tip Use Alliance Express to reach 13. Bring food, water and free quest slots. Mark each run done after the last objective. Repeat until the level goal clears.
+  task "Reach level 13 in Alliance Express"
+
+step 13 • The Hall of Thanes • Ironforge
+  label d13
+  when level<60
+  zone Ironforge
+  tip From the High Seat take the web-covered corridor down into Old Ironforge. Speak to Afadra Dunwall and Thom Filch before entering.
+  accept 96394
+  accept 96403
+
+step Ironband’s Compound • optional map
+  when level<60
+  when available 96391
+  zone Dun Morogh
+  tip Skip this stop if your party is ready. Otherwise kill Dark Iron Spies and Captain Beld in the compound east of Helm’s Bed Lake for a Dark Iron Map.
+  collect 274268 @77.8,62.2
+
+step Underground Map
+  when level<60
+  when has 274268
+  when available 96391
+  zone Dun Morogh
+  tip Use the quest item in your bags.
+  accept 96391 item 274268
+
+step Earthseer Farsen
+  when level<60
+  when onquest 96391
+  zone Dun Morogh
+  turnin 96391
+
+step Earthseer Farsen
+  when level<60
+  when available 96393
+  zone Dun Morogh
+  accept 96393
+
+step Run • The Hall of Thanes
+  when level<60
+  zone Ironforge
+  tip Kill 15 Enraged Apparitions and 10 Tormented Souls. Loot eight heirlooms. Check for An Ancient Grudge inside.
+  tip Loot Durgen Dirgehammer’s head and check the vault for the tablet that starts The Treaty of Understanding. Use it before visiting Magni.
+  task "Clear The Hall of Thanes" @43.5,52.0
+
+step Afadra Dunwall
+  when level<60
+  when complete 96394
+  zone Ironforge
+  turnin 96394
+
+step Thom Filch
+  when level<60
+  when complete 96403
+  zone Ironforge
+  turnin 96403
+
+step King Magni Bronzebeard
+  when level<60
+  when complete 96393
+  zone Ironforge
+  turnin 96393
+
+step The Treaty of Understanding
+  when level<60
+  when has 281030
+  when available 98423
+  zone Ironforge
+  tip Use the quest item in your bags.
+  accept 98423 item 281030
+
+step King Magni Bronzebeard
+  when level<60
+  when onquest 98423
+  zone Ironforge
+  turnin 98423
+
+step Repeat • The Hall of Thanes
+  when level<60
+  tip Finish missing heirlooms and kills. Reset with the group until level 16.
+  level 16
+
+step 16 • Ruins of Lordaeron
+  label d16
+  when level<60
+  zone Tirisfal Glades
+  tip Arrange a summon or ride north from Silverpine. On the left at the Undercity gate take the stairs UP into the ruins, not down to the Horde city. Talk to Captain Truman inside for Abominable Creatures.
+  tip Loot ten insignias and the Baron’s head. Check towers, crypts and the last graveyard for a crest. Pick up the letter after Rath’mael. Use each quest starter and return the head to Truman before leaving.
+  task "Clear the Ruins of Lordaeron" @63.4,67.4
+
+step General Marcus Jonathan
+  when level<60
+  when complete 95195
+  zone Stormwind City
+  turnin 95195
+
+step Orphan Matron Nightingale
+  when level<60
+  when onquest 92415
+  zone Stormwind City
+  turnin 92415
+
+step Lady Dena Kennedy
+  when level<60
+  when onquest 95189
+  zone Stormwind City
+  turnin 95189
+
+step Repeat • Ruins of Lordaeron
+  when level<60
+  tip Reset the ruins or stay in Ironforge and repeat the Hall of Thanes if the journey north is too long.
+  level 18
+
+step 18 • The Deadmines • Tinker Town
+  label d18
+  when level<60
+  when available 2041
+  zone Ironforge
+  tip Take the tram to Stormwind. If already there, check Shoni directly for Underground Assault.
+  accept 2041
+
+step Shoni the Shilent
+  when level<60
+  when onquest 2041
+  zone Stormwind City
+  turnin 2041
+
+step Shoni the Shilent
+  when level<60
+  when available 2040
+  zone Stormwind City
+  accept 2040
+
+step Wilder Thistlenettle
+  when level<60
+  when available 168
+  zone Stormwind City
+  accept 168
+
+step Wilder Thistlenettle
+  when level<60
+  when available 167
+  zone Stormwind City
+  accept 167
+
+step Sentinel Hill • The Defias Brotherhood
+  when level<60
+  when available 65
+  zone Westfall
+  tip Start with Gryan. Keep the letter for Wiley in Lakeshire. If your party is ready, skip this chain and meet in Moonbrook.
+  accept 65
+
+step Alba • Foundry unlock
+  when level<60
+  when available 92742
+  zone Westfall
+  tip Optional: skip Alba’s chain for a fast run. You will need ten Rough Dynamite in Stormwind.
+  accept 92742
+
+step Alba Fairmoon
+  when level<60
+  when onquest 92742
+  when available 92744
+  zone Westfall
+  accept 92744
+
+step Jansen Stead and Molsen Farm
+  when level<60
+  when onquest 92742
+  when !complete 92742
+  zone Westfall
+  tip Use Alba’s sampling kit at both wells.
+  collect 254546 quest 92742.1 @56.6,18.6
+  collect 254547 quest 92742.2 @46.1,38.2
+
+step Longshore murlocs
+  when level<60
+  when onquest 92744
+  when !complete 92744
+  zone Westfall
+  tip Collect seven gills on the north coast.
+  collect 254548 quest 92744.1 @36,21
+
+step Alba Fairmoon
+  when level<60
+  when complete 92742
+  zone Westfall
+  turnin 92742
+
+step Alba Fairmoon
+  when level<60
+  when complete 92744
+  zone Westfall
+  turnin 92744
+
+step Alba Fairmoon
+  when level<60
+  when available 92745
+  zone Westfall
+  accept 92745
+
+step Jangolode Mine and Gold Coast Quarry
+  when level<60
+  when onquest 92745
+  when !complete 92745
+  zone Westfall
+  tip Kill four diggers in the mine and six miners in the quarry.
+  kill 1236 quest 92745.1 @44.6,20.0
+  kill 1426 quest 92745.2 @28.9,48.7
+
+step Alba Fairmoon
+  when level<60
+  when complete 92745
+  zone Westfall
+  turnin 92745
+
+step Alba Fairmoon
+  when level<60
+  when available 92747
+  zone Westfall
+  accept 92747
+
+step Moonbrook supplies
+  when level<60
+  when onquest 92747
+  when !complete 92747
+  zone Westfall
+  tip Look around the buildings for eight supplies.
+  collect 254676 quest 92747.1 @43,70
+
+step Alba Fairmoon
+  when level<60
+  when complete 92747
+  zone Westfall
+  turnin 92747
+
+step Alba Fairmoon
+  when level<60
+  when available 92748
+  zone Westfall
+  accept 92748
+
+step Wiley the Black
+  when level<60
+  when onquest 65
+  zone Redridge Mountains
+  turnin 65
+
+step Wiley the Black
+  when level<60
+  when available 132
+  zone Redridge Mountains
+  accept 132
+
+step Gryan Stoutmantle
+  when level<60
+  when onquest 132
+  zone Westfall
+  turnin 132
+
+step Gryan Stoutmantle
+  when level<60
+  when available 135
+  zone Westfall
+  accept 135
+
+step Sprite Jumpsprocket
+  when level<60
+  when onquest 92748
+  zone Stormwind City
+  turnin 92748
+
+step Sprite Jumpsprocket
+  when level<60
+  when available 92749
+  zone Stormwind City
+  accept 92749
+
+step Sprite Jumpsprocket
+  when level<60
+  when available 92750
+  zone Stormwind City
+  accept 92750
+
+step Master Mathias Shaw
+  when level<60
+  when onquest 135
+  zone Stormwind City
+  turnin 135
+
+step Master Mathias Shaw
+  when level<60
+  when available 141
+  zone Stormwind City
+  accept 141
+
+step Jasper Fel
+  when level<60
+  when onquest 92750
+  zone Stormwind City
+  turnin 92750
+
+step Jasper Fel
+  when level<60
+  when available 92751
+  zone Stormwind City
+  accept 92751
+
+step Sprite Jumpsprocket
+  when level<60
+  when onquest 92751
+  zone Stormwind City
+  turnin 92751
+
+step Rough Dynamite
+  when level<60
+  when onquest 92749
+  when !complete 92749
+  zone Stormwind City
+  tip Craft, trade or buy ten at the auction house.
+  collect 4358 x10 quest 92749.1
+
+step Sprite Jumpsprocket
+  when level<60
+  when complete 92749
+  zone Stormwind City
+  turnin 92749
+
+step Sprite Jumpsprocket
+  when level<60
+  when available 92752
+  zone Stormwind City
+  accept 92752
+
+step Alba Fairmoon
+  when level<60
+  when onquest 92752
+  zone Westfall
+  turnin 92752
+
+step Alba Fairmoon
+  when level<60
+  when available 92753
+  zone Westfall
+  accept 92753
+
+step Gryan Stoutmantle
+  when level<60
+  when onquest 141
+  zone Westfall
+  turnin 141
+
+step Gryan Stoutmantle
+  when level<60
+  when available 142
+  zone Westfall
+  accept 142
+
+step Defias Messenger
+  when level<60
+  when onquest 142
+  when !complete 142
+  zone Westfall
+  tip Patrol the road from Moonbrook towards Jangolode Mine.
+  collect 1381 quest 142.1 @45.1,69.3
+
+step Gryan Stoutmantle
+  when level<60
+  when complete 142
+  zone Westfall
+  turnin 142
+
+step The Defias Traitor
+  when level<60
+  when available 155
+  zone Westfall
+  accept 155
+
+step Escort the traitor
+  when level<60
+  when onquest 155
+  when !complete 155
+  zone Westfall
+  tip Stay with the traitor all the way to Moonbrook.
+  complete 155 @42.55,71.53
+
+step Gryan Stoutmantle
+  when level<60
+  when complete 155
+  zone Westfall
+  turnin 155
+
+step Gryan Stoutmantle
+  when level<60
+  when available 166
+  zone Westfall
+  accept 166
+
+step Scout Riell
+  when level<60
+  when available 214
+  zone Westfall
+  accept 214
+
+step Run • The Deadmines
+  when level<60
+  zone Westfall
+  tip Enter the barn in Moonbrook. BEFORE the portal go down the undead side tunnel for miners’ cards and Foreman Thistlenettle’s badge.
+  tip Loot red silk bandanas and the goblin transponder from Sneed’s Shredder. Plant explosives at the Foundry for Alba. Loot VanCleef’s head and use The Unsent Letter before going back to Stormwind.
+  task "Clear The Deadmines" @42.5,71.7
+
+step Alba Fairmoon
+  when level<60
+  when complete 92753
+  zone Westfall
+  turnin 92753
+
+step Scout Riell
+  when level<60
+  when complete 214
+  zone Westfall
+  turnin 214
+
+step Gryan Stoutmantle
+  when level<60
+  when complete 166
+  zone Westfall
+  turnin 166
+
+step Wilder Thistlenettle
+  when level<60
+  when complete 168
+  zone Stormwind City
+  turnin 168
+
+step Wilder Thistlenettle
+  when level<60
+  when complete 167
+  zone Stormwind City
+  turnin 167
+
+step Shoni the Shilent
+  when level<60
+  when complete 2040
+  zone Stormwind City
+  turnin 2040
+
+step The Unsent Letter
+  when level<60
+  when has 2874
+  when available 373
+  zone Stormwind City
+  tip Use the quest item in your bags.
+  accept 373 item 2874
+
+step Baros Alexston
+  when level<60
+  when onquest 373
+  zone Stormwind City
+  turnin 373
+
+step Baros Alexston
+  when level<60
+  when available 389
+  zone Stormwind City
+  accept 389
+
+step Repeat • The Deadmines
+  when level<60
+  tip Repeat the full run. Save Bazil Thredd for the Stockade in Stormwind.
+  level 20
+
+step 20 • Shadowfang Keep
+  label d20
+  when level<60
+  zone Silverpine Forest
+  tip No shared Alliance chain. Paladins can grab Jordan’s hammer in the stables and warlocks can look for the large Soran’ruk fragment. If no group is heading to Silverpine, run The Deadmines instead.
+  task "Clear Shadowfang Keep or repeat The Deadmines" @44.8,67.8
+
+step Repeat • Shadowfang Keep or The Deadmines
+  when level<60
+  tip Stay with the faster group. Save a trip to the other continent until Blackfathom Deeps.
+  level 22
+
+step 22 • Blackfathom Deeps • Ironforge
+  label d22
+  when level<60
+  when available 971
+  zone Ironforge
+  tip Visit Gerrig for the Lorgalis Manuscript before leaving the Eastern Kingdoms.
+  accept 971
+
+step Argos Nightwhisper
+  when level<60
+  when available 3765
+  zone Stormwind City
+  accept 3765
+
+step Gershala Nightwhisper
+  when level<60
+  when onquest 3765
+  zone Darkshore
+  turnin 3765
+
+step Gershala Nightwhisper
+  when level<60
+  when available 1275
+  zone Darkshore
+  accept 1275
+
+step Dawnwatcher Shaedlass
+  when level<60
+  when available 1198
+  zone Darnassus
+  accept 1198
+
+step Argent Guard Manados
+  when level<60
+  when available 1199
+  zone Darnassus
+  accept 1199
+
+step Mathiel • Gnomeregan breadcrumb
+  when level<60
+  when available 2925
+  zone Darnassus
+  tip Save this for Klockmort on your next Ironforge stop.
+  accept 2925
+
+step Run • Blackfathom Deeps
+  when level<60
+  zone Ashenvale
+  tip Swim into the ruins at Zoram Strand. Loot the manuscript chest and corrupted brain stems. Find Thaelrid in the flooded grotto and take Blackfathom Villainy before Kelris.
+  tip Collect ten Twilight Pendants and Kelris’s head. Light the shrine fires one at a time before Aku’mai.
+  task "Clear Blackfathom Deeps" @14.5,14.2
+
+step Dawnwatcher Selgorm
+  when level<60
+  when complete 1200
+  zone Darnassus
+  turnin 1200
+
+step Argent Guard Manados
+  when level<60
+  when complete 1199
+  zone Darnassus
+  turnin 1199
+
+step Gershala Nightwhisper
+  when level<60
+  when complete 1275
+  zone Darkshore
+  turnin 1275
+
+step Gerrig Bonegrip
+  when level<60
+  when complete 971
+  zone Ironforge
+  turnin 971
+
+step Repeat • Blackfathom Deeps
+  when level<60
+  tip Repeat until 24, finishing any missing pendants or brain stems. Return to the Eastern Kingdoms for the Stockade.
+  level 24
+
+step 24 • The Stockade • Dun Modr
+  label d24
+  when level<60
+  when available 303
+  zone Wetlands
+  tip Optional detour for The Fury Runs Deep. Skip this pickup if you already have a group in Stormwind.
+  accept 303
+
+step Dun Modr • Dark Iron War
+  when level<60
+  when onquest 303
+  when !complete 303
+  zone Wetlands
+  tip Clear the four dwarf types inside Dun Modr.
+  complete 303 @48.0,16.0
+
+step Motley Garmason
+  when level<60
+  when complete 303
+  zone Wetlands
+  turnin 303
+
+step Motley Garmason
+  when level<60
+  when available 378
+  zone Wetlands
+  accept 378
+
+step Guard Berton
+  when level<60
+  when available 386
+  zone Redridge Mountains
+  accept 386
+
+step Dorin • Wetlands breadcrumb
+  when level<60
+  when available 95772
+  zone Redridge Mountains
+  tip Save Songblade Search for Excavation Site at 26.
+  accept 95772
+
+step Councilman Millstipe
+  when level<60
+  when available 377
+  zone Duskwood
+  accept 377
+
+step Nikova Raskol
+  when level<60
+  when available 388
+  zone Stormwind City
+  accept 388
+
+step Warden Thelwater
+  when level<60
+  when onquest 389
+  zone Stormwind City
+  turnin 389
+
+step Warden Thelwater
+  when level<60
+  when available 391
+  zone Stormwind City
+  accept 391
+
+step Warden Thelwater
+  when level<60
+  when available 387
+  zone Stormwind City
+  accept 387
+
+step Run • The Stockade
+  when level<60
+  zone Stormwind City
+  tip Check cells on both sides for bandanas and all three prisoner types. Kill Targorr, Kam Deepfury, Dextren Ward and Bazil Thredd for their drops. Turn in at the door before resetting.
+  task "Clear The Stockade" @52.4,70.0
+
+step Warden Thelwater
+  when level<60
+  when complete 387
+  zone Stormwind City
+  turnin 387
+
+step Warden Thelwater
+  when level<60
+  when complete 391
+  zone Stormwind City
+  turnin 391
+
+step Nikova Raskol
+  when level<60
+  when complete 388
+  zone Stormwind City
+  turnin 388
+
+step Councilman Millstipe
+  when level<60
+  when complete 377
+  zone Duskwood
+  turnin 377
+
+step Guard Berton
+  when level<60
+  when complete 386
+  zone Redridge Mountains
+  turnin 386
+
+step Motley Garmason
+  when level<60
+  when complete 378
+  zone Wetlands
+  turnin 378
+
+step Repeat • The Stockade
+  when level<60
+  tip The tight corridors make this a quick reset. Recheck the bandana count before heading north.
+  level 26
+
+step 26 • Excavation Site: Wetlands • Lakeshire
+  label d26
+  when level<60
+  when available 95772
+  zone Redridge Mountains
+  tip If you missed Songblade Search on the Stockade trip, pick it up now.
+  accept 95772
+
+step Caitlin Grassman
+  when level<60
+  when available 95647
+  zone Wetlands
+  accept 95647
+
+step James Halloran
+  when level<60
+  when available 484
+  zone Wetlands
+  accept 484
+
+step Young crocolisks
+  when level<60
+  when onquest 484
+  when !complete 484
+  zone Wetlands
+  tip Collect four skins in the marsh east of Menethil for the raptor hide follow-up.
+  collect 3397 quest 484.1 @14.0,52.0
+
+step James Halloran
+  when level<60
+  when complete 484
+  zone Wetlands
+  turnin 484
+
+step James Halloran
+  when level<60
+  when available 98815
+  zone Wetlands
+  accept 98815
+
+step Greenwarden • Horrors in the Highland
+  when level<60
+  when available 95646
+  zone Wetlands
+  tip Only if you already finished Blisters on the Land.
+  accept 95646
+
+step Run • Excavation Site: Wetlands
+  when level<60
+  zone Wetlands
+  tip Climb the trail from the stone south of Thelgen Rock. Meet Daewyn and Ardin inside and accept Fallen in the Fen and Heartwoven. Loot raptor hides. Use the Titan Relic for Lost Relic Carry.
+  task "Clear Excavation Site: Wetlands" @47.7,56.2
+
+step Prospector Whelgar
+  when level<60
+  when complete 95810
+  zone Wetlands
+  turnin 95810 npc 1077 @38.81,52.39 map 1437
+
+step Prospector Whelgar
+  when level<60
+  when available 98824
+  zone Wetlands
+  accept 98824
+
+step Rethiel the Greenwarden
+  when level<60
+  when complete 95646
+  zone Wetlands
+  turnin 95646
+
+step Caitlin Grassman
+  when level<60
+  when onquest 95809
+  zone Wetlands
+  turnin 95809
+
+step James Halloran
+  when level<60
+  when complete 98815
+  zone Wetlands
+  turnin 98815
+
+step High Explorer Magellas
+  when level<60
+  when complete 98824
+  zone Ironforge
+  turnin 98824
+
+step Dorin Songblade
+  when level<60
+  when onquest 95795
+  zone Redridge Mountains
+  turnin 95795
+
+step Repeat • Excavation Site: Wetlands
+  when level<60
+  tip Finish any missed bosses, or use the Stockade to finish level 27.
+  level 28
+
+step 28 • Gnomeregan • Stormwind Cathedral
+  label d28
+  when level<60
+  when available 2923
+  zone Stormwind City
+  tip Pick up Brother Sarno’s introduction before visiting Shoni. Set aside room for punch cards and machine parts.
+  accept 2923
+
+step Shoni the Shilent
+  when level<60
+  when available 2928
+  zone Stormwind City
+  accept 2928
+
+step Tinkmaster Overspark
+  when level<60
+  when onquest 2923
+  zone Ironforge
+  turnin 2923
+
+step Tinkmaster Overspark
+  when level<60
+  when available 2922
+  zone Ironforge
+  accept 2922
+
+step Klockmort Spannerspan
+  when level<60
+  when onquest 2925
+  zone Ironforge
+  turnin 2925
+
+step Klockmort • Essential Artificials
+  when level<60
+  when available 2924
+  zone Ironforge
+  tip Ask directly if you skipped Mathiel in Darnassus.
+  accept 2924
+
+step Master Mechanic Castpipe
+  when level<60
+  when onquest 2931
+  zone Ironforge
+  turnin 2931
+
+step Castpipe • Data Rescue
+  when level<60
+  when available 2930
+  zone Ironforge
+  tip Ask Castpipe directly for Data Rescue if you skipped his Stonetalon introduction.
+  accept 2930
+
+step High Tinker Mekkatorque
+  when level<60
+  when available 2929
+  zone Ironforge
+  accept 2929
+
+step Gnoarn
+  when level<60
+  when available 2927
+  zone Ironforge
+  accept 2927
+
+step Ozzie Togglevolt
+  when level<60
+  when onquest 2927
+  zone Dun Morogh
+  turnin 2927
+
+step Ozzie Togglevolt
+  when level<60
+  when available 2926
+  zone Dun Morogh
+  accept 2926
+
+step Gnomeregan • before the portal
+  when level<60
+  when onquest 2926
+  when !complete 2926
+  zone Dun Morogh
+  tip Fill the phial on irradiated invaders or pillagers in the tunnels. Kill Techbot and use punchograph A before going back to Ozzie.
+  collect 9284 quest 2926.1 @24.4,39.7
+
+step Ozzie Togglevolt
+  when level<60
+  when complete 2926
+  zone Dun Morogh
+  turnin 2926
+
+step Ozzie Togglevolt
+  when level<60
+  when available 2962
+  zone Dun Morogh
+  accept 2962
+
+step Run • Gnomeregan
+  when level<60
+  zone Dun Morogh
+  tip Before zoning, kill Techbot and use a white card at machine A. Inside, upgrade at B, C and D. Fill the high-potency phial. Gather twelve artificials and 24 mechanical guts.
+  tip Check the dormitory for Kernobee and escort him. Take the Workshop Key from Electrocutioner 6000, then kill Thermaplugg.
+  task "Clear Gnomeregan" @24.3,39.8
+
+step Ozzie Togglevolt
+  when level<60
+  when complete 2962
+  zone Dun Morogh
+  turnin 2962
+
+step Tinkmaster Overspark
+  when level<60
+  when complete 2922
+  zone Ironforge
+  turnin 2922
+
+step Klockmort Spannerspan
+  when level<60
+  when complete 2924
+  zone Ironforge
+  turnin 2924
+
+step Master Mechanic Castpipe
+  when level<60
+  when complete 2930
+  zone Ironforge
+  turnin 2930
+
+step High Tinker Mekkatorque
+  when level<60
+  when complete 2929
+  zone Ironforge
+  turnin 2929
+
+step Shoni the Shilent
+  when level<60
+  when complete 2928
+  zone Stormwind City
+  turnin 2928
+
+step Repeat • Gnomeregan
+  when level<60
+  tip Use the main door for missed quests or the Workshop Key shortcut for the last bosses. Keep the Kernobee hand-in for Booty Bay.
+  level 30
+
+step 30 • City of Dalaran • Stormwind
+  label d30
+  when level<60
+  when available 92489
+  zone Stormwind City
+  tip Take Power Overwhelming in the Mage Quarter, then head for Southshore.
+  accept 92489
+
+step Emissary Jacques
+  when level<60
+  when available 92432
+  zone Hillsbrad Foothills
+  accept 92432
+
+step Image of Archmage Modera
+  when level<60
+  when onquest 92432
+  zone Silverpine Forest
+  turnin 92432
+
+step Image of Archmage Modera
+  when level<60
+  when available 92458
+  zone Silverpine Forest
+  accept 92458
+
+step Run • City of Dalaran
+  when level<60
+  zone Alterac Mountains
+  tip Look for the sewer grate next to the Image of Archmage Modera. Kill the Mana Elemental and collect the Arcane Mote. Return to the image before heading into the city.
+  task "Clear City of Dalaran" @8.5,59.3
+
+step Image of Archmage Modera
+  when level<60
+  when complete 92458
+  zone Silverpine Forest
+  turnin 92458
+
+step Image of Archmage Modera
+  when level<60
+  when available 92459
+  zone Silverpine Forest
+  accept 92459
+
+step Archmage Celindra
+  when level<60
+  when onquest 92459
+  zone Alterac Mountains
+  turnin 92459
+
+step Magus Olvek • Past Due
+  when level<60
+  when available 96800
+  zone Alterac Mountains
+  tip Keep this Library quest through Razorfen Kraul.
+  accept 96800
+
+step High Sorcerer Andromath
+  when level<60
+  when complete 92489
+  zone Stormwind City
+  turnin 92489
+
+step Razorfen Kraul • Ratchet
+  when level<60
+  when available 1221
+  zone The Barrens
+  tip Check for the crate, manual and command stick. Keep the snufflenose gopher alive while digging.
+  accept 1221
+
+step The Great Lift • Lonebrow’s Journal
+  when level<60
+  when available 1100
+  zone Thousand Needles
+  tip Check the body at the bottom of the Great Lift. Skip the detour to Thalanaar if your group is ready.
+  collect 5791 @31.29,28.05
+
+step Lonebrow's Journal
+  when level<60
+  when has 5791
+  when available 1100
+  zone Thousand Needles
+  tip Use the quest item in your bags.
+  accept 1100 item 5791
+
+step Falfindel Waywarder
+  when level<60
+  when onquest 1100
+  zone Thousand Needles
+  turnin 1100 npc 4048 @8.1,19 map 1441
+
+step Falfindel Waywarder
+  when level<60
+  when available 1101
+  zone Thousand Needles
+  accept 1101 npc 4048 @8.1,19 map 1441
+
+step Run • Razorfen Kraul
+  when level<60
+  zone The Barrens
+  tip Use Mebok’s gopher and command stick over tuber patches. Ask Heralath for Mortality Wanes and loot the pendant. Kill Charlga Razorflank for the medallion. Escort Willix out last and turn in to him immediately.
+  task "Clear Razorfen Kraul" @42.9,90.2
+
+step Falfindel Waywarder
+  when level<60
+  when complete 1101
+  zone Thousand Needles
+  turnin 1101 npc 4048 @8.1,19 map 1441
+
+step Mebok Mizzyrix
+  when level<60
+  when complete 1221
+  zone The Barrens
+  turnin 1221
+
+step Darnassus • Mortality Wanes
+  when level<60
+  when complete 1142
+  zone Darnassus
+  tip Skip this trip if you want to save the pendant for your next visit.
+  turnin 1142
+
+step Repeat • Razorfen Kraul or City of Dalaran
+  when level<60
+  tip Choose the shorter reset for your group. The next two wings share a meeting stone in Tirisfal.
+  level 32
+
+step 32 • Scarlet Monastery • Ironforge
+  label d32
+  when level<60
+  when available 1050
+  zone Ironforge
+  tip Get Mythology of the Titans from Mae in the Hall of Explorers. Keep room for two Library books.
+  accept 1050
+
+step Magus Olvek • Library book
+  when level<60
+  when available 96800
+  zone Alterac Mountains
+  tip Pick up Past Due if you missed the Dalaran stop.
+  accept 96800
+
+step Run • Scarlet Monastery • Graveyard
+  when level<60
+  zone Tirisfal Glades
+  tip Enter the left wing. Kill Vishas, check for a rare spawn in the graveyard and finish with Thalnos. Use Library next.
+  task "Clear Scarlet Monastery • Graveyard" @82.6,33.8
+
+step Run • Scarlet Monastery • Library
+  when level<60
+  zone Tirisfal Glades
+  tip Kill Houndmaster Loksey. Look for Mythology of the Titans and The Lost Magic of the Runemasters on the shelves. Open the strongbox behind Doan for the Scarlet Key before leaving.
+  task "Clear Scarlet Monastery • Library" @82.6,33.8
+
+step Magus Olvek
+  when level<60
+  when complete 96800
+  zone Alterac Mountains
+  turnin 96800
+
+step Librarian Mae Paledust
+  when level<60
+  when complete 1050
+  zone Ironforge
+  turnin 1050
+
+step Repeat • Scarlet Monastery • Library
+  when level<60
+  tip At 34 the Scarlet Path unlocks. Save one Library run for Loksey after taking In the Name of the Light. Keep the Scarlet Key.
+  level 35
+
+step 35 • Scarlet Monastery • Armory unlocks
+  label d35
+  when level<60
+  when available 6141
+  zone Stormwind City
+  tip The Desolace trip unlocks a quest spanning three wings. Skip the introduction if your group only wants XP. Bring a Scarlet Key from Library.
+  accept 6141
+
+step Brother Anton
+  when level<60
+  when onquest 6141
+  zone Desolace
+  turnin 6141 npc 1182 @66.52,7.91 map 1443
+
+step Brother Anton
+  when level<60
+  when available 261
+  zone Desolace
+  accept 261 npc 1182 @66.52,7.91 map 1443
+
+step Valley of Bones
+  when level<60
+  when onquest 261
+  when !complete 261
+  zone Desolace
+  tip Kill 30 undead ravagers in southern Desolace for Brother Anton.
+  kill 11561 quest 261.1 @58.34,90.19
+
+step Brother Anton
+  when level<60
+  when complete 261
+  zone Desolace
+  turnin 261 npc 1182 @66.52,7.91 map 1443
+
+step Brother Anton
+  when level<60
+  when available 1052
+  zone Desolace
+  accept 1052 npc 1182 @66.52,7.91 map 1443
+
+step Raleigh the Devout
+  when level<60
+  when onquest 1052
+  zone Hillsbrad Foothills
+  turnin 1052
+
+step Raleigh the Devout
+  when level<60
+  when available 1053
+  zone Hillsbrad Foothills
+  accept 1053
+
+step Run • Scarlet Monastery • Armory
+  when level<60
+  zone Tirisfal Glades
+  tip If you took In the Name of the Light, kill Loksey in Library again for credit. Use the Scarlet Key for Armory. Kill Herod and keep the quest until Cathedral.
+  task "Clear Scarlet Monastery • Armory" @82.6,33.8
+
+step Repeat • Scarlet Monastery • Armory
+  when level<60
+  tip Rotate Armory and Library. Skip the Desolace trip if you are just doing fast resets.
+  level 37
+
+step 37 • The Drowned City • Rebel Camp
+  label d37
+  when level<60
+  when available 207
+  zone Stranglethorn Vale
+  tip Optional tablet chain for two extra dungeon quests. Skip the first pickup for a shorter trip with Krazek’s jobs.
+  accept 207
+
+step Kurzen’s Mystery • four tablets
+  when level<60
+  when onquest 207
+  when !complete 207
+  zone Stranglethorn Vale
+  tip Read the tablets in the ruins and along the coast.
+  collect 2008 quest 207.4 @24.7,8.93
+  collect 2007 quest 207.3 @22.95,12.02
+  collect 2005 quest 207.1 @29.48,19.14
+  collect 2006 quest 207.2 @24.82,23.03
+
+step Brother Nimetz
+  when level<60
+  when complete 207
+  zone Stranglethorn Vale
+  turnin 207
+
+step Brother Nimetz
+  when level<60
+  when available 205
+  zone Stranglethorn Vale
+  accept 205
+
+step Skullsplitter fetishes
+  when level<60
+  when onquest 205
+  when !complete 205
+  zone Stranglethorn Vale
+  tip Kill witch doctors and mystics for four fetishes.
+  collect 2466 quest 205.1 @44.3,41.7
+
+step Brother Nimetz
+  when level<60
+  when complete 205
+  zone Stranglethorn Vale
+  turnin 205
+
+step Brother Nimetz
+  when level<60
+  when available 95786
+  zone Stranglethorn Vale
+  accept 95786
+
+step Loremaster Dibbs
+  when level<60
+  when onquest 95786
+  zone Hillsbrad Foothills
+  turnin 95786
+
+step Loremaster Dibbs
+  when level<60
+  when available 95787
+  zone Hillsbrad Foothills
+  accept 95787
+
+step Loremaster Dibbs
+  when level<60
+  when available 95788
+  zone Hillsbrad Foothills
+  accept 95788
+
+step Archmage Timear
+  when level<60
+  when available 97130
+  zone Alterac Mountains
+  accept 97130
+
+step Scooty
+  when level<60
+  when complete 2904
+  zone Stranglethorn Vale
+  turnin 2904
+
+step Krazek
+  when level<60
+  when available 95789
+  zone Stranglethorn Vale
+  accept 95789
+
+step Krazek
+  when level<60
+  when available 95791
+  zone Stranglethorn Vale
+  accept 95791
+
+step Run • The Drowned City
+  when level<60
+  zone Stranglethorn Vale
+  tip Swim down west of the Vile Reef to the cavern by the tablet. Gather ten artifacts, loot the idol and kill three coroners and Captain Dreadrise. Use the charcoal on four tablets and loot five fetishes for Dibbs.
+  task "Clear The Drowned City" @21.4,27.9
+
+step Krazek
+  when level<60
+  when complete 95789
+  zone Stranglethorn Vale
+  turnin 95789
+
+step Krazek
+  when level<60
+  when complete 95791
+  zone Stranglethorn Vale
+  turnin 95791
+
+step Loremaster Dibbs
+  when level<60
+  when complete 95787
+  zone Hillsbrad Foothills
+  turnin 95787
+
+step Loremaster Dibbs
+  when level<60
+  when complete 95788
+  zone Hillsbrad Foothills
+  turnin 95788
+
+step Loremaster Dibbs
+  when level<60
+  when available 95798
+  zone Hillsbrad Foothills
+  accept 95798
+
+step Loremaster Dibbs
+  when level<60
+  when available 95799
+  zone Hillsbrad Foothills
+  accept 95799
+
+step Abra Cadabra
+  when level<60
+  when onquest 95798
+  zone Alterac Mountains
+  turnin 95798
+
+step Archmage Timear
+  when level<60
+  when complete 97130
+  zone Alterac Mountains
+  turnin 97130
+
+step Historian Karnik
+  when level<60
+  when onquest 95799
+  zone Ironforge
+  turnin 95799
+
+step Repeat • The Drowned City
+  when level<60
+  tip Finish outstanding artifacts and rubbings here or go back to Armory for the rest of the level.
+  level 38
+
+step 38 • Scarlet Monastery • Cathedral
+  label d38
+  when level<60
+  when available 1053
+  zone Hillsbrad Foothills
+  tip If you already did Brother Anton’s chain, pick up In the Name of the Light in Southshore.
+  accept 1053
+
+step Run • Scarlet Monastery • Cathedral
+  when level<60
+  zone Tirisfal Glades
+  tip Bring the Scarlet Key from Library. Check Loksey and Herod credit, then open Cathedral. Clear the nave before engaging Mograine and Whitemane.
+  task "Clear Scarlet Monastery • Cathedral" @82.6,33.8
+
+step Raleigh the Devout
+  when level<60
+  when complete 1053
+  zone Hillsbrad Foothills
+  turnin 1053
+
+step Cathedral • unlock Bring the Light
+  when level<60
+  tip Stay for Cathedral resets to 39, then pick up the Razorfen Downs quest in Stormwind.
+  level 39
+
+step 39 • Razorfen Downs • Stormwind
+  label d39
+  when level<60
+  when available 3636
+  zone Stormwind City
+  accept 3636
+
+step Myriam Moonsinger
+  when level<60
+  when available 6626
+  zone The Barrens
+  accept 6626 npc 12866 @49.01,94.94 map 1413
+
+step Run • Razorfen Downs
+  when level<60
+  zone The Barrens
+  tip Clear all three types for Myriam. Speak to Belnistrasz inside for Scourge of the Downs and Extinguishing the Idol. Escort him and use the brazier after the event. Kill Amnennar for Bring the Light.
+  task "Clear Razorfen Downs" @50.0,92.0
+
+step Myriam Moonsinger
+  when level<60
+  when complete 6626
+  zone The Barrens
+  turnin 6626 npc 12866 @49.01,94.94 map 1413
+
+step Archbishop Benedictus
+  when level<60
+  when complete 3636
+  zone Stormwind City
+  turnin 3636
+
+step Repeat • Razorfen Downs or Cathedral
+  when level<60
+  tip Repeat at 39 instead of moving to an outdoor quest zone. Check your XP after cashing in the monastery chain.
+  level 40
+
+step 40 • Uldaman • Hall of Explorers
+  label d40
+  when level<60
+  when available 2398
+  zone Ironforge
+  tip Find Prospector Stormpike and Krom Stoutarm. Leave space for quest items, the necklace and power stones.
+  accept 2398
+
+step Krom Stoutarm
+  when level<60
+  when available 1360
+  zone Ironforge
+  accept 1360
+
+step Advisor Belgrum
+  when level<60
+  when available 1139
+  zone Ironforge
+  accept 1139
+
+step Klockmort • Brassbolts introduction
+  when level<60
+  when available 2769
+  zone Ironforge
+  tip Save for Gahz’rilla at 44.
+  accept 2769
+
+step Bink • Tabetha’s introduction
+  when level<60
+  when available 2861
+  zone Ironforge
+  tip Keep for the tiara in Zul’Farrak.
+  accept 2861 npc 5144 @27.25,8.3 map 1455
+
+step Prospector Ironband
+  when level<60
+  when available 704
+  zone Loch Modan
+  accept 704
+
+step Ghak Healtouch
+  when level<60
+  when available 17
+  zone Loch Modan
+  accept 17
+
+step Theldurin the Lost
+  when level<60
+  when available 709
+  zone Badlands
+  accept 709
+
+step Rigglefuzz
+  when level<60
+  when available 2418
+  zone Badlands
+  accept 2418
+
+step Run • Uldaman
+  when level<60
+  zone Badlands
+  tip Clear the outer dig first for the tablet of Ryun’eh, urns, power stones and Krom’s chest. Check your bags for a Shattered Necklace.
+  tip Meet Baelog, take The Hidden Chamber, combine the shaft and medallion and use the staff in the map room. After Archaedas, interact with the discs, listen to the keeper and take the Ironforge follow-up.
+  task "Clear Uldaman" @44.3,12.0
+
+step Rigglefuzz
+  when level<60
+  when complete 2418
+  zone Badlands
+  turnin 2418
+
+step Theldurin the Lost
+  when level<60
+  when complete 709
+  zone Badlands
+  turnin 709
+
+step Prospector Ironband
+  when level<60
+  when complete 704
+  zone Loch Modan
+  turnin 704
+
+step Ghak Healtouch
+  when level<60
+  when complete 17
+  zone Loch Modan
+  turnin 17
+
+step Krom Stoutarm
+  when level<60
+  when complete 1360
+  zone Ironforge
+  turnin 1360
+
+step Advisor Belgrum
+  when level<60
+  when complete 1139
+  zone Ironforge
+  turnin 1139
+
+step Prospector Stormpike
+  when level<60
+  when complete 2240
+  zone Ironforge
+  turnin 2240
+
+step High Explorer Magellas
+  when level<60
+  when onquest 2279
+  zone Ironforge
+  turnin 2279
+
+step Repeat • Uldaman
+  when level<60
+  tip Stay for the last bosses if possible. If the party struggles with Archaedas, reset the front half or repeat Cathedral.
+  level 42
+
+step 42 • Krol’dok Stronghold • Dalaran
+  label d42
+  when level<60
+  when available 96771
+  zone Alterac Mountains
+  tip See Ranath Nightstride in the inn before traveling to Farholde Keep in Riverglades.
+  accept 96771
+
+step Ashe Amberhall
+  when level<60
+  when available 94879
+  zone Riverglades
+  accept 94879
+
+step Ashe Amberhall
+  when level<60
+  when available 94881
+  zone Riverglades
+  accept 94881
+
+step Twilight pages
+  when level<60
+  when onquest 94879
+  when !complete 94879
+  zone Riverglades
+  tip Gather pages from the cultists while hunting charms.
+  collect 266424 x5 quest 94879.1 @47.1,48.7 live
+
+step Twilight charms
+  when level<60
+  when onquest 94881
+  when !complete 94881
+  zone Riverglades
+  tip Finish the charm count before returning to Farholde.
+  collect 266425 x25 quest 94881.1 @47.1,48.7 live
+
+step Ashe Amberhall
+  when level<60
+  when complete 94879
+  zone Riverglades
+  turnin 94879
+
+step Ashe Amberhall
+  when level<60
+  when complete 94881
+  zone Riverglades
+  turnin 94881
+
+step Ashe Amberhall
+  when level<60
+  when available 94907
+  zone Riverglades
+  accept 94907 npc 257591 @66.75,81.1 map 2548
+
+step Twilight’s Shroud • conduit
+  when level<60
+  when onquest 94907
+  when !complete 94907
+  zone Riverglades
+  tip Summon a thrall at the conduit and use Amberhall’s Soulstone to capture it.
+  complete 94907 @26.6,47.8 live
+
+step Ashe Amberhall
+  when level<60
+  when complete 94907
+  zone Riverglades
+  turnin 94907
+
+step Ashe Amberhall
+  when level<60
+  when available 94984
+  zone Riverglades
+  accept 94984 npc 257591 @66.75,81.1 map 2548
+
+step Demar Brant
+  when level<60
+  when available 94982
+  zone Riverglades
+  accept 94982 npc 257558 @66.67,81.01 map 2548
+
+step Sergeant Riftan
+  when level<60
+  when available 94983
+  zone Riverglades
+  accept 94983
+
+step Run • Krol’dok Stronghold
+  when level<60
+  zone Riverglades
+  tip Kill Zarmok to open the gate. Detour to Tunk for the Krol’dok Moulding. Kill Zalfan Moonshadow and Nar’gurk, collect bangles and loot Mugg’s eye if you have the orders. Use the moulding to start the key chain.
+  task "Clear Krol’dok Stronghold" @37.5,37.3
+
+step Sergeant Riftan
+  when level<60
+  when complete 94983
+  zone Riverglades
+  turnin 94983
+
+step Sergeant Riftan
+  when level<60
+  when available 94997
+  zone Riverglades
+  accept 94997
+
+step Ashe Amberhall
+  when level<60
+  when onquest 94997
+  zone Riverglades
+  turnin 94997
+
+step Ashe Amberhall
+  when level<60
+  when available 94998
+  zone Riverglades
+  accept 94998
+
+step Melanie Sable
+  when level<60
+  when onquest 94998
+  zone Riverglades
+  turnin 94998
+
+step Ashe Amberhall
+  when level<60
+  when complete 94984
+  zone Riverglades
+  turnin 94984
+
+step Demar Brant
+  when level<60
+  when complete 94982
+  zone Riverglades
+  turnin 94982
+
+step Krol'dok Moulding
+  when level<60
+  when has 267138
+  when available 94980
+  zone Riverglades
+  tip Use the quest item in your bags.
+  accept 94980 item 267138
+
+step Alphonse Dumas
+  when level<60
+  when onquest 94980
+  zone Riverglades
+  turnin 94980
+
+step Dumas • shortcut key
+  when level<60
+  when available 94981
+  zone Riverglades
+  tip Only take this if you want the shortcut. Bring four Thick Leather and twelve Iron Bars.
+  accept 94981
+
+step Alphonse Dumas
+  when level<60
+  when complete 94981
+  zone Riverglades
+  turnin 94981
+
+step Ranath Nightstride
+  when level<60
+  when complete 96771
+  zone Alterac Mountains
+  turnin 96771
+
+step Repeat • Krol’dok Stronghold
+  when level<60
+  tip Use the compound key for a shorter return to Mugg or repeat Uldaman with your party.
+  level 44
+
+step 44 • Zul’Farrak • Aerie Peak
+  label d44
+  when level<60
+  when available 2988
+  zone The Hinterlands
+  tip Optional Nekrum chain. Skip this first pickup for a shorter trip. Prioritize Screecher Spirits for the Sunken Temple follow-up.
+  accept 2988 npc 5636 @9.75,44.47 map 1425
+
+step Witherbark cages
+  when level<60
+  when onquest 2988
+  when !complete 2988
+  zone The Hinterlands
+  tip Check the two cages together, then the third in the next village.
+  interact 144066 quest 2988.1 @23.28,58.81
+  interact 144067 quest 2988.2 @23.13,58.82
+  interact 144068 quest 2988.3 @31.99,57.31
+
+step Gryphon Master Talonaxe
+  when level<60
+  when complete 2988
+  zone The Hinterlands
+  turnin 2988 npc 5636 @9.75,44.47 map 1425
+
+step Gryphon Master Talonaxe
+  when level<60
+  when available 2989
+  zone The Hinterlands
+  accept 2989 npc 5636 @9.75,44.47 map 1425
+
+step Altar of Zul
+  when level<60
+  when onquest 2989
+  when !complete 2989
+  zone The Hinterlands
+  tip Climb to the top. For Gahz’rilla, loot the Sacred Mallet from Qiaga and charge it at the altar in Jintha’Alor, or bring a group member with the mallet.
+  complete 2989 @48.98,68.66
+
+step Gryphon Master Talonaxe
+  when level<60
+  when complete 2989
+  zone The Hinterlands
+  turnin 2989 npc 5636 @9.75,44.47 map 1425
+
+step Gryphon Master Talonaxe
+  when level<60
+  when available 2990
+  zone The Hinterlands
+  accept 2990 npc 5636 @9.75,44.47 map 1425
+
+step Thadius Grimshade
+  when level<60
+  when onquest 2990
+  zone Blasted Lands
+  turnin 2990
+
+step Thadius Grimshade
+  when level<60
+  when available 2991
+  zone Blasted Lands
+  accept 2991
+
+step Krazek
+  when level<60
+  when available 2864
+  zone Stranglethorn Vale
+  accept 2864
+
+step Tabetha
+  when level<60
+  when onquest 2861
+  zone Dustwallow Marsh
+  turnin 2861
+
+step Tabetha
+  when level<60
+  when available 2846
+  zone Dustwallow Marsh
+  accept 2846
+
+step Wizzle Brassbolts
+  when level<60
+  when onquest 2769
+  zone Thousand Needles
+  turnin 2769
+
+step Wizzle Brassbolts
+  when level<60
+  when available 2770
+  zone Thousand Needles
+  accept 2770
+
+step Steamwheedle • Screecher Spirits
+  when level<60
+  when available 3520
+  zone Tanaris
+  tip This unlocks both troll tablets, then the Ancient Egg for Sunken Temple.
+  accept 3520
+
+step Feralas • screecher spirits
+  when level<60
+  when onquest 3520
+  when !complete 3520
+  zone Feralas
+  tip Kill screechers on the coast, use Yeh’kinya’s Bramble on each corpse and speak to the spirit.
+  complete 3520 @45.5,49.5
+
+step Yeh'kinya
+  when level<60
+  when complete 3520
+  zone Tanaris
+  turnin 3520
+
+step Yeh'kinya
+  when level<60
+  when available 3527
+  zone Tanaris
+  accept 3527
+
+step Tran'rek
+  when level<60
+  when onquest 2864
+  zone Tanaris
+  turnin 2864
+
+step Tran'rek
+  when level<60
+  when available 2865
+  zone Tanaris
+  accept 2865
+
+step Trenton Lighthammer
+  when level<60
+  when available 3042
+  zone Tanaris
+  accept 3042
+
+step Chief Engineer Bilgewhizzle
+  when level<60
+  when available 2768
+  zone Tanaris
+  accept 2768
+
+step Run • Zul’Farrak
+  when level<60
+  zone Tanaris
+  tip Collect temper and scarab shells. Take the tablets from Theka and Velratha, plus the tiara. Use the mallet on the gong for Gahz’rilla.
+  tip Start the stairs event with the cage key. Loot Nekrum’s medallion and ask Sergeant Bly about the rod after the event. Finish Chief Ukorz.
+  task "Clear Zul’Farrak" @38.7,20.0
+
+step Chief Engineer Bilgewhizzle
+  when level<60
+  when complete 2768
+  zone Tanaris
+  turnin 2768
+
+step Trenton Lighthammer
+  when level<60
+  when complete 3042
+  zone Tanaris
+  turnin 3042
+
+step Tran'rek
+  when level<60
+  when complete 2865
+  zone Tanaris
+  turnin 2865
+
+step Yeh'kinya
+  when level<60
+  when complete 3527
+  zone Tanaris
+  turnin 3527
+
+step Wizzle Brassbolts
+  when level<60
+  when complete 2770
+  zone Thousand Needles
+  turnin 2770
+
+step Tabetha
+  when level<60
+  when complete 2846
+  zone Dustwallow Marsh
+  turnin 2846
+
+step Thadius Grimshade
+  when level<60
+  when complete 2991
+  zone Blasted Lands
+  turnin 2991
+
+step Repeat • Zul’Farrak
+  when level<60
+  tip Run the stairs again or finish the Sacred Pool. Check that you turned in both tablets to Yeh’kinya before leaving Tanaris.
+  level 46
+
+step 46 • Maraudon • Theramore
+  label d46
+  when level<60
+  when available 7070
+  zone Dustwallow Marsh
+  tip Start at Archmage Tervosh. Plan both wings to make the Scepter of Celebras.
+  accept 7070
+
+step Talendria
+  when level<60
+  when available 7041
+  zone Desolace
+  accept 7041 npc 11715 @68.5,8.88 map 1443
+
+step Keeper Marandis
+  when level<60
+  when available 7065
+  zone Desolace
+  accept 7065 npc 13698 @63.83,10.67 map 1443
+
+step Willow
+  when level<60
+  when available 7028
+  zone Desolace
+  accept 7028
+
+step Centaur Pariah
+  when level<60
+  when available 7067
+  zone Desolace
+  accept 7067
+
+step Cavindra
+  when level<60
+  when available 7044
+  zone Desolace
+  accept 7044
+
+step Run • Maraudon • orange and purple
+  when level<60
+  zone Desolace
+  tip Gather shadowshards in the outer tunnels. Defeat the five khans for the Pariah’s amulet. Fill the vial at the orange pool and use it on vines. Collect carvings along the way.
+  tip Loot the rod from Noxxion and the diamond from Vyletongue. After defeating Celebras, speak to his spirit and complete his ritual for the scepter.
+  task "Finish both wings and the scepter ritual" @29.1,62.5
+
+step Run • Maraudon • Earth Song Falls
+  when level<60
+  zone Desolace
+  tip Continue past Celebras or use the scepter at the central portal. Kill Princess Theradras, then check Zaetar’s Spirit for Seed of Life.
+  task "Clear Maraudon • Earth Song Falls" @29.1,62.5
+
+step Centaur Pariah
+  when level<60
+  when complete 7067
+  zone Desolace
+  turnin 7067
+
+step Willow
+  when level<60
+  when complete 7028
+  zone Desolace
+  turnin 7028
+
+step Talendria
+  when level<60
+  when complete 7041
+  zone Desolace
+  turnin 7041 npc 11715 @68.5,8.88 map 1443
+
+step Keeper Marandis
+  when level<60
+  when complete 7065
+  zone Desolace
+  turnin 7065 npc 13698 @63.83,10.67 map 1443
+
+step Keeper Remulos
+  when level<60
+  when onquest 7066
+  zone Moonglade
+  turnin 7066
+
+step Archmage Tervosh
+  when level<60
+  when complete 7070
+  zone Dustwallow Marsh
+  turnin 7070
+
+step Repeat • Maraudon
+  when level<60
+  tip Use the scepter for Princess runs, or repeat one outer wing if you missed a piece.
+  level 48
+
+step 48 • Alcaz Prison • Stormwind
+  label d48
+  when level<60
+  when available 95194
+  zone Stormwind City
+  tip Visit Mathias Shaw at SI:7 before sailing to Theramore.
+  accept 95194
+
+step Sully McCleary
+  when level<60
+  when complete 95194
+  zone Dustwallow Marsh
+  turnin 95194
+
+step Sully McCleary
+  when level<60
+  when available 95196
+  zone Dustwallow Marsh
+  accept 95196
+
+step Sully McCleary
+  when level<60
+  when onquest 95196
+  zone Dustwallow Marsh
+  turnin 95196
+
+step Sully McCleary
+  when level<60
+  when available 95198
+  zone Dustwallow Marsh
+  accept 95198
+
+step Theramore • mage tower
+  when level<60
+  when onquest 95198
+  when !complete 95198
+  zone Dustwallow Marsh
+  tip Use the SI:7 Disguise Kit to relieve the guard by Archmage Tervosh. Stay back from Jaina. Exit the vehicle after the scene.
+  task "Eavesdrop on Jaina in disguise" @66.4,49.3
+
+step Sully McCleary
+  when level<60
+  when onquest 95198
+  zone Dustwallow Marsh
+  turnin 95198
+
+step Sully McCleary
+  when level<60
+  when available 95262
+  zone Dustwallow Marsh
+  accept 95262
+
+step Sully McCleary
+  when level<60
+  when available 96381
+  zone Dustwallow Marsh
+  accept 96381
+
+step Run • Alcaz Prison
+  when level<60
+  zone Dustwallow Marsh
+  tip Loot Ca’zass’s head. Kill 15 soldiers and eight enchantresses. Open all three cells for Wrex. Look for evidence of the king and take Somber News before leaving.
+  tip Leave the Questioner alive until Zarla is dead. Check Mason Connery for his quest, then kill the Questioner for the key. Use Zarla’s journal if it drops.
+  task "Clear Alcaz Prison" @75.3,14.1
+
+step Sully McCleary
+  when level<60
+  when onquest 95263
+  zone Dustwallow Marsh
+  turnin 95263
+
+step Sully McCleary
+  when level<60
+  when complete 96381
+  zone Dustwallow Marsh
+  turnin 96381
+
+step Moonbrook • Connery’s trunk
+  when level<60
+  when onquest 96337
+  zone Westfall
+  tip Use the note from Mason Connery. Save this detour for the next Stormwind visit if your group is resetting.
+  turnin 96337 @43.42,67.88
+
+step Repeat • Alcaz Prison
+  when level<60
+  tip Finish missed objectives or go back to Maraudon for Princess runs. Stop at level 50 to pick up the temple chains.
+  level 50
+
+step 50 • Sunken Temple • Stormwind
+  label d50
+  when level<60
+  when available 1448
+  zone Stormwind City
+  tip Brohann’s tablets take a long unlock. If your group is ready, skip this pickup and take the shorter chains. Check your class trainer for a level 50 temple quest.
+  accept 1448
+
+step Pool of Tears
+  when level<60
+  when onquest 1448
+  when !complete 1448
+  zone Swamp of Sorrows
+  tip Scout the sunken ruins until the exploration objective ticks. This is not the run yet.
+  complete 1448 @70.2,45.2
+
+step Brohann Caskbelly
+  when level<60
+  when complete 1448
+  zone Stormwind City
+  turnin 1448
+
+step Brohann Caskbelly
+  when level<60
+  when available 1449
+  zone Stormwind City
+  accept 1449
+
+step Falstad Wildhammer
+  when level<60
+  when onquest 1449
+  zone The Hinterlands
+  turnin 1449 npc 5635 @11.81,46.76 map 1425
+
+step Falstad Wildhammer
+  when level<60
+  when available 1450
+  zone The Hinterlands
+  accept 1450 npc 5635 @11.81,46.76 map 1425
+
+step Gryphon Master Talonaxe
+  when level<60
+  when onquest 1450
+  zone The Hinterlands
+  turnin 1450 npc 5636 @9.75,44.47 map 1425
+
+step Gryphon Master Talonaxe
+  when level<60
+  when available 1451
+  zone The Hinterlands
+  accept 1451 npc 5636 @9.75,44.47 map 1425
+
+step Rhapsody Shindigger
+  when level<60
+  when onquest 1451
+  zone The Hinterlands
+  turnin 1451
+
+step Rhapsody Shindigger
+  when level<60
+  when available 1452
+  zone The Hinterlands
+  accept 1452
+
+step Shadra’Alor • Atal’ai Exile
+  when level<60
+  when available 1446
+  zone The Hinterlands
+  tip Ask for Jammal’an the Prophet. Keep the head for your return trip.
+  accept 1446
+
+step Marshal’s Refuge • Muigin
+  when level<60
+  when available 4141
+  zone Un'Goro Crater
+  tip This opens Haze of Evil. Skip this branch if you have already arranged a summon to the temple.
+  accept 4141
+
+step Bloodpetals
+  when level<60
+  when onquest 4141
+  when !complete 4141
+  zone Un'Goro Crater
+  tip Collect the petals north of the volcano.
+  collect 11316 quest 4141.1 @56.6,35.0
+
+step Muigin
+  when level<60
+  when complete 4141
+  zone Un'Goro Crater
+  turnin 4141
+
+step Muigin
+  when level<60
+  when available 4142
+  zone Un'Goro Crater
+  accept 4142
+
+step Feralas • livers
+  when level<60
+  when onquest 1452
+  when !complete 1452
+  zone Feralas
+  tip Hunt both species south of the road. The rocs are in Tanaris.
+  collect 6258 x3 quest 1452.2 @54.7,52.8
+  collect 6259 x3 quest 1452.3 @56.3,54.9
+
+step Gregan Brewspewer
+  when level<60
+  when onquest 4142
+  zone Feralas
+  turnin 4142
+
+step Gregan Brewspewer
+  when level<60
+  when available 4143
+  zone Feralas
+  accept 4143
+
+step Feathermoon • Angelas Moonbreeze
+  when level<60
+  when available 3445
+  zone Feralas
+  tip Take the introduction for Marvon’s pair of statue quests.
+  accept 3445
+
+step Tanaris • gizzards
+  when level<60
+  when onquest 1452
+  when !complete 1452
+  zone Tanaris
+  tip Take rocs or fire rocs on the west side of the desert.
+  collect 6257 x3 quest 1452.1 @35.3,29.0
+
+step Marvon Rivetseeker
+  when level<60
+  when onquest 3445
+  zone Tanaris
+  turnin 3445
+
+step Marvon Rivetseeker
+  when level<60
+  when available 3444
+  zone Tanaris
+  accept 3444
+
+step Ratchet • Marvon’s workshop
+  when level<60
+  when onquest 3444
+  when !complete 3444
+  zone The Barrens
+  tip Open the chest in the workshop.
+  collect 10556 quest 3444.1 @62.5,38.5
+
+step Marvon Rivetseeker
+  when level<60
+  when complete 3444
+  zone Tanaris
+  turnin 3444
+
+step Marvon Rivetseeker
+  when level<60
+  when available 3446
+  zone Tanaris
+  accept 3446
+
+step Marvon Rivetseeker
+  when level<60
+  when available 3447
+  zone Tanaris
+  accept 3447
+
+step Steamwheedle • The Ancient Egg
+  when level<60
+  when available 4787
+  zone Tanaris
+  tip Follows the two tablets from Zul’Farrak. Bring help for the cave above Jintha’Alor.
+  accept 4787
+
+step Jintha’Alor • Ancient Egg
+  when level<60
+  when onquest 4787
+  when !complete 4787
+  zone The Hinterlands
+  tip Climb the terraces and take the egg from the cave at the summit.
+  collect 12402 quest 4787.1 @57.5,86.7
+
+step Rhapsody Shindigger
+  when level<60
+  when complete 1452
+  zone The Hinterlands
+  turnin 1452
+
+step Rhapsody Shindigger
+  when level<60
+  when available 1469
+  zone The Hinterlands
+  accept 1469
+
+step Brohann Caskbelly
+  when level<60
+  when onquest 1469
+  zone Stormwind City
+  turnin 1469
+
+step Brohann Caskbelly
+  when level<60
+  when available 1475
+  zone Stormwind City
+  accept 1475
+
+step Yeh'kinya
+  when level<60
+  when complete 4787
+  zone Tanaris
+  turnin 4787
+
+step Yeh'kinya
+  when level<60
+  when available 3528
+  zone Tanaris
+  accept 3528
+
+step Run • Sunken Temple
+  when level<60
+  zone Swamp of Sorrows
+  tip Agree on a full run before zoning. Collect tablets and haze. Use the altar, then activate the statues S, N, SW, SE, NW, NE. Turn both circle quests in downstairs.
+  tip Loot Jammal’an. Use the egg at the Sanctum, finish the Avatar event and fill it. Check class objectives before Eranikus; use his essence and visit the font in his lair.
+  task "Clear Sunken Temple" @69.5,53.5
+
+step Brohann Caskbelly
+  when level<60
+  when complete 1475
+  zone Stormwind City
+  turnin 1475
+
+step Atal'ai Exile
+  when level<60
+  when complete 1446
+  zone The Hinterlands
+  turnin 1446
+
+step Muigin
+  when level<60
+  when complete 4143
+  zone Un'Goro Crater
+  turnin 4143
+
+step Yeh'kinya
+  when level<60
+  when complete 3528
+  zone Tanaris
+  turnin 3528
+
+step Repeat • Sunken Temple or Maraudon
+  when level<60
+  tip Finish missed temple wings and class objectives first. If no full group forms, repeat Maraudon from the purple or orange entrance through Princess. Stop at 52.
+  level 52
+
+step 52 • Blackrock Depths • Ironforge
+  label d52
+  when level<60
+  when available 3702
+  zone Ironforge
+  tip Plan two passes: prison and key first, then the city. Listen to Archesonus to unlock the relic hunt. Skip the historian branch if you only want a short arena run.
+  accept 3702
+
+step High Seat • Thaurissan’s history
+  when level<60
+  when onquest 3702
+  when !complete 3702
+  zone Ironforge
+  tip Ask the historian to finish the story.
+  talk 8879 quest 3702.1
+
+step Royal Historian Archesonus
+  when level<60
+  when complete 3702
+  zone Ironforge
+  turnin 3702
+
+step Royal Historian Archesonus
+  when level<60
+  when available 3701
+  zone Ironforge
+  accept 3701
+
+step Nethergarde • Enohar Thunderbrew
+  when level<60
+  when available 4128
+  zone Blasted Lands
+  tip Opens Hurley’s recipe in the Grim Guzzler. Skip this detour if the group is not visiting the bar.
+  accept 4128
+
+step Steamwheedle • Yorba Screwspigot
+  when level<60
+  when available 4324
+  zone Tanaris
+  tip This letter leads to the bounty on Ribbly. Skip if you can already take it from Yuka.
+  accept 4324
+
+step Morgan’s Vigil • Dragonkin Menace
+  when level<60
+  when available 4182
+  zone Burning Steppes
+  tip The True Masters unlocks Marshal Windsor. Skip this branch if you are not doing a prison rescue.
+  accept 4182
+
+step Burning Steppes • dragonkin
+  when level<60
+  when onquest 4182
+  when !complete 4182
+  zone Burning Steppes
+  tip Work in a group. Check the northeast for broodlings and drakes, then the south slopes for dragonspawn and wyrmkin.
+  complete 4182 @81.0,28.2
+
+step Helendis Riverhorn
+  when level<60
+  when complete 4182
+  zone Burning Steppes
+  turnin 4182
+
+step Helendis Riverhorn
+  when level<60
+  when available 4183
+  zone Burning Steppes
+  accept 4183
+
+step Magistrate Solomon
+  when level<60
+  when onquest 4183
+  zone Redridge Mountains
+  turnin 4183
+
+step Magistrate Solomon
+  when level<60
+  when available 4184
+  zone Redridge Mountains
+  accept 4184
+
+step Highlord Bolvar Fordragon
+  when level<60
+  when onquest 4184
+  zone Stormwind City
+  turnin 4184
+
+step Highlord Bolvar Fordragon
+  when level<60
+  when available 4185
+  zone Stormwind City
+  accept 4185
+
+step Stormwind Keep • Lady Prestor
+  when level<60
+  when onquest 4185
+  when !complete 4185
+  zone Stormwind City
+  tip Talk to Katrana beside Bolvar.
+  talk 1749 quest 4185.1
+
+step Highlord Bolvar Fordragon
+  when level<60
+  when complete 4185
+  zone Stormwind City
+  turnin 4185
+
+step Highlord Bolvar Fordragon
+  when level<60
+  when available 4186
+  zone Stormwind City
+  accept 4186
+
+step Magistrate Solomon
+  when level<60
+  when onquest 4186
+  zone Redridge Mountains
+  turnin 4186
+
+step Magistrate Solomon
+  when level<60
+  when available 4223
+  zone Redridge Mountains
+  accept 4223
+
+step Marshal Maxwell
+  when level<60
+  when onquest 4223
+  zone Burning Steppes
+  turnin 4223
+
+step Marshal Maxwell
+  when level<60
+  when available 4224
+  zone Burning Steppes
+  accept 4224
+
+step Morgan’s Vigil • Overmaster Pyron
+  when level<60
+  when available 4262
+  zone Burning Steppes
+  accept 4262
+
+step Morgan’s Vigil • The Good Stuff
+  when level<60
+  when available 4286
+  zone Burning Steppes
+  accept 4286
+
+step Cyrus • Black Dragonflight Molt
+  when level<60
+  when has 10575
+  when available 4022
+  zone Burning Steppes
+  tip Show Cyrus the molt you already have.
+  accept 4022
+
+step Cyrus • show the molt
+  when level<60
+  when onquest 4022
+  when !complete 4022
+  zone Burning Steppes
+  talk 9459 quest 4022.2
+
+step Cyrus Therepentous
+  when level<60
+  when complete 4022
+  zone Burning Steppes
+  turnin 4022
+
+step Cyrus • earn the molt
+  when level<60
+  when available 4023
+  zone Burning Steppes
+  tip Without a molt, ask Cyrus for a trial. Kill the drake he summons and bring the molt back.
+  accept 4023
+
+step Cyrus’s trial
+  when level<60
+  when onquest 4023
+  when !complete 4023
+  zone Burning Steppes
+  tip Stay by the cave and loot the summoned drake.
+  complete 4023 @95.1,31.6
+
+step Cyrus Therepentous
+  when level<60
+  when complete 4023
+  zone Burning Steppes
+  turnin 4023
+
+step Cyrus • A Taste of Flame
+  when level<60
+  when available 4024
+  zone Burning Steppes
+  accept 4024
+
+step Yuka Screwspigot
+  when level<60
+  when onquest 4324
+  zone Burning Steppes
+  turnin 4324 npc 9544 @66.06,21.95 map 1428
+
+step Flame Crest • Ribbly Screwspigot
+  when level<60
+  when available 4136
+  zone Burning Steppes
+  accept 4136 npc 9544 @66.06,21.95 map 1428
+
+step Flame Crest • The Heart of the Mountain
+  when level<60
+  when available 4123
+  zone Burning Steppes
+  accept 4123
+
+step Flame Crest • Ragged John
+  when level<60
+  when onquest 4224
+  when !complete 4224
+  zone Burning Steppes
+  tip Ask John what happened to Windsor.
+  talk 9563 quest 4224.1
+
+step Ruins of Thaurissan
+  when level<60
+  when onquest 3701
+  when !complete 3701
+  zone Burning Steppes
+  tip Touch twelve relics in the ruins. Stay with your group around the elites.
+  complete 3701 @52.5,39.1
+
+step Blackrock Mountain • Pyron
+  when level<60
+  when onquest 4262
+  when !complete 4262
+  zone Searing Gorge
+  tip Take the chain down and cross the quarry. Kill the fire elemental outside the portal before returning to Morgan’s Vigil.
+  kill 9026 quest 4262.1 @25.4,80.1
+
+step Jalinda Sprig
+  when level<60
+  when complete 4262
+  zone Burning Steppes
+  turnin 4262
+
+step Jalinda Sprig
+  when level<60
+  when available 4263
+  zone Burning Steppes
+  accept 4263
+
+step Marshal Maxwell
+  when level<60
+  when complete 4224
+  zone Burning Steppes
+  turnin 4224
+
+step Marshal Maxwell
+  when level<60
+  when available 4241
+  zone Burning Steppes
+  accept 4241
+
+step Royal Historian Archesonus
+  when level<60
+  when complete 3701
+  zone Ironforge
+  turnin 3701
+
+step King Magni • Kharan Mighthammer
+  when level<60
+  when available 4341
+  zone Ironforge
+  accept 4341
+
+step Ragnar Thunderbrew
+  when level<60
+  when onquest 4128
+  zone Dun Morogh
+  turnin 4128
+
+step Ragnar Thunderbrew
+  when level<60
+  when available 4126
+  zone Dun Morogh
+  accept 4126
+
+step Run • BRD • prison and key
+  when level<60
+  zone Searing Gorge
+  tip Take the chain down to the quarry. As a ghost, talk to Franclorn twice en route. Inside, kill Fineous and use his hammer at the monument for the Shadowforge Key.
+  tip Loot the prison key from Gerstahn. Speak to Windsor for Abandoned Hope and hear Kharan’s story for The Bearer of Bad News. Take both messages out. Collect fanny packs as you go.
+  task "Clear the prison and check both cells" @34.8,84.0
+
+step Marshal Maxwell • Abandoned Hope
+  when level<60
+  when onquest 4242
+  zone Burning Steppes
+  turnin 4242
+
+step King Magni • The Bearer of Bad News
+  when level<60
+  when onquest 4361
+  zone Ironforge
+  turnin 4361
+
+step King Magni Bronzebeard
+  when level<60
+  when available 4362
+  zone Ironforge
+  accept 4362
+
+step Run • BRD • city and throne
+  when level<60
+  zone Searing Gorge
+  tip Use the molt on Bael’Gar, kill Incendius, then open the vault with twelve Relic Coffer Keys. At the bar, smash the kegs for Hurley and take Ribbly’s head.
+  tip For Windsor, loot A Crumpled Up Note after Abandoned Hope. Take it to his cell, get the documents from Angerforge and Argelmach, then escort him. At the throne, spare Moira and speak to her after Dagran dies.
+  task "Finish the upper city and throne room" @34.8,84.0
+
+step Marshal Maxwell • Jail Break!
+  when level<60
+  when complete 4322
+  zone Burning Steppes
+  turnin 4322
+
+step Oralius
+  when level<60
+  when complete 4286
+  zone Burning Steppes
+  turnin 4286
+
+step Jalinda Sprig
+  when level<60
+  when complete 4263
+  zone Burning Steppes
+  turnin 4263
+
+step Cyrus Therepentous
+  when level<60
+  when complete 4024
+  zone Burning Steppes
+  turnin 4024
+
+step Maxwort Uberglint
+  when level<60
+  when complete 4123
+  zone Burning Steppes
+  turnin 4123
+
+step Yuka Screwspigot
+  when level<60
+  when complete 4136
+  zone Burning Steppes
+  turnin 4136 npc 9544 @66.06,21.95 map 1428
+
+step Ragnar Thunderbrew
+  when level<60
+  when complete 4126
+  zone Dun Morogh
+  turnin 4126
+
+step Repeat • Blackrock Depths
+  when level<60
+  tip Short on XP? Reset prison and arena with the group or finish the vault, bar and Windsor objectives. For a late full run at 55, take Attunement to the Core from Lothos before entering and loot the fragment by the raid portal.
+  level 55
+
+step 55 • Dire Maul East • Ironforge
+  label d55
+  when level<60
+  when available 7494
+  zone Ironforge
+  tip Ask Courier Hammerfall for the Feathermoon introduction. A herald in Stormwind or Darnassus can also send you.
+  accept 7494 npc 10877 @55.92,81.39 map 1455
+
+step Latronicus Moonspear
+  when level<60
+  when onquest 7494
+  zone Feralas
+  turnin 7494
+
+step Feathermoon • Lethtendris’s Web
+  when level<60
+  when available 7488
+  zone Feralas
+  accept 7488
+
+step Camp Mojache road • Azj’Tordin
+  when level<60
+  when available 7441
+  zone Feralas
+  tip The elder stands east of the Horde camp. Stay off the road through the guards.
+  accept 7441
+
+step Run • Dire Maul East
+  when level<60
+  zone Feralas
+  tip Take the east portal. Speak to Pusillin at each stop until he fights. Loot the book and Crescent Key for North. Kill Lethtendris for the web.
+  tip Kill Zevrim, then ask Old Ironbark to break the door. Finish Alzzin and check for a felvine shard if you have the reliquary.
+  task "Clear Dire Maul East" @59.0,45.0
+
+step Azj'Tordin
+  when level<60
+  when complete 7441
+  zone Feralas
+  turnin 7441
+
+step Latronicus Moonspear
+  when level<60
+  when complete 7488
+  zone Feralas
+  turnin 7488
+
+step Repeat • Dire Maul East
+  when level<60
+  tip Follow the imp if anyone still needs the key. Otherwise use the shorter route to Alzzin or complete missed BRD bosses.
+  level 56
+
+step 56 • Blackmaw Hold • Dalaran
+  label d56
+  when level<60
+  when available 97173
+  zone Alterac Mountains
+  tip Find Archmage Timear before crossing to Kalimdor. Take Blackmaw Magic for the ritual totem.
+  accept 97173
+
+step Talrendis Point • Beneath Nordrassil
+  when level<60
+  when available 92345
+  zone Azshara
+  tip Commander Truesong sends you to Darnassus. Do this before joining the group at the tunnel.
+  accept 92345
+
+step Mathrengyl Bearwalker
+  when level<60
+  when onquest 92345
+  zone Darnassus
+  turnin 92345
+
+step Cenarion Enclave • Root caps
+  when level<60
+  when available 92344
+  zone Darnassus
+  accept 92344
+
+step Ogtinc • bear and boar
+  when level<60
+  when available 92069
+  zone Azshara
+  tip Check the cliffs north of the Ruins of Eldarath. Ask your party to share the quest if Ogtinc has no offer.
+  accept 92069
+
+step Run • Blackmaw Hold
+  when level<60
+  zone Azshara
+  tip Ride through the bear gate and follow the tunnel. Ask for both paths: Withermaw for claws and Bonesnout for tusks. Loot ten root caps, then take the ritual totem from Bloodmane. Check satyrs for the Feathered Charm Necklace.
+  task "Clear Blackmaw Hold" @38.6,33.2
+
+step Unele • A Lost Memento
+  when level<60
+  when onquest 92070
+  zone Azshara
+  tip Use the Feathered Charm Necklace in your bags to start this quest. Check your Timbermaw standing before approaching.
+  turnin 92070 "A Lost Memento" npc 249855 @43.2,18.1 live
+
+step Ogtinc
+  when level<60
+  when complete 92069
+  zone Azshara
+  turnin 92069
+
+step Mathrengyl Bearwalker
+  when level<60
+  when complete 92344
+  zone Darnassus
+  turnin 92344
+
+step Archmage Timear
+  when level<60
+  when complete 97173
+  zone Alterac Mountains
+  turnin 97173
+
+step Repeat • Blackmaw Hold
+  when level<60
+  tip Take the other branch if the first group skipped a boss. Dire Maul East and full BRD are alternatives.
+  level 57
+
+step 57 • Scholomance • Chillwind Camp
+  label d57
+  when level<60
+  when available 5343
+  zone Western Plaguelands
+  tip Check for a Skeleton Key or a lockpicker before the trip. If nobody can open the gate, start with Commander Ashlam at Chillwind: Clear the Way, All Along the Watchtowers, then Scholomance.
+  accept 5343
+
+step Light’s Hope • Plagued Hatchlings
+  when level<60
+  when available 5529
+  zone Eastern Plaguelands
+  tip Take Betina’s quest before crossing back to Caer Darrow.
+  accept 5529
+
+step Caer Darrow • Eva Sarkhoff
+  when level<60
+  when available 5382
+  zone Western Plaguelands
+  tip Listen to Eva’s story outside the school. Leave space for her follow-ups.
+  accept 5382
+
+step Run • Scholomance
+  when level<60
+  zone Western Plaguelands
+  tip Pick up the four Barov deeds. Clear the hatchling room before leaving it. Kill Krastinov and burn both sets of remains. Return to Eva before resetting if you can still reach Jandice.
+  task "Clear Scholomance" @69.7,73.2
+
+step Eva Sarkhoff
+  when level<60
+  when complete 5382
+  zone Western Plaguelands
+  turnin 5382
+
+step Eva • Bag of Horrors
+  when level<60
+  when available 5515
+  zone Western Plaguelands
+  accept 5515
+
+step Run • Scholomance • Jandice
+  when level<60
+  when onquest 5515
+  when !complete 5515
+  zone Western Plaguelands
+  tip Take the Jandice detour for the bag. If she is already dead, reset with your party and use the next run.
+  task "Loot the Bag of Horrors" @69.7,73.2
+
+step Eva Sarkhoff
+  when level<60
+  when complete 5515
+  zone Western Plaguelands
+  turnin 5515
+
+step Eva • Kirtonos the Herald
+  when level<60
+  when available 5384
+  zone Western Plaguelands
+  accept 5384
+
+step Run • Scholomance • Kirtonos
+  when level<60
+  when onquest 5384
+  when !complete 5384
+  zone Western Plaguelands
+  tip Place the Blood of Innocents in the porch brazier. Keep your back to the wall.
+  task "Summon and defeat Kirtonos" @69.7,73.2
+
+step Eva Sarkhoff
+  when level<60
+  when complete 5384
+  zone Western Plaguelands
+  turnin 5384
+
+step Weldon Barov
+  when level<60
+  when complete 5343
+  zone Western Plaguelands
+  turnin 5343
+
+step Betina Bigglezink
+  when level<60
+  when complete 5529
+  zone Eastern Plaguelands
+  turnin 5529
+
+step Repeat • Scholomance
+  when level<60
+  tip Finish Eva’s chain, missing deeds or the hatchling count. Alternatively, repeat Blackmaw Hold with both branches.
+  level 58
+
+step 58 • Dire Maul North • Feathermoon
+  label d58
+  when level<60
+  when available 7482
+  zone Feralas
+  tip Bring the Crescent Key from Pusillin in East or arrange a lockpicker. The library is a side trip from North.
+  accept 7482
+
+step Run • Dire Maul North
+  when level<60
+  zone Feralas
+  tip Use the north gate. Visit the library for the remains of Telmius Dreamseeker. Agree on tribute or a boss clear before pulling. Check the ogres for a Gordok Shackle Key and speak to Knot before freeing him.
+  task "Clear Dire Maul North" @59.0,45.0
+
+step Scholar Runethorn
+  when level<60
+  when complete 7482
+  zone Feralas
+  turnin 7482
+
+step Light’s Hope • The Archivist
+  when level<60
+  when available 5251
+  zone Eastern Plaguelands
+  tip Start with the living side. Hold the undead run until after the return trip to the chapel.
+  accept 5251
+
+step Betina • Plagued flesh
+  when level<60
+  when available 5212
+  zone Eastern Plaguelands
+  accept 5212
+
+step Leonid • Holy water
+  when level<60
+  when available 5243
+  zone Eastern Plaguelands
+  accept 5243
+
+step Smokey • Tobacco
+  when level<60
+  when available 5214
+  zone Eastern Plaguelands
+  accept 5214
+
+step Caretaker Alen • The Restless Souls
+  when level<60
+  when available 5281
+  zone Eastern Plaguelands
+  accept 5281
+
+step Egan
+  when level<60
+  when onquest 5281
+  zone Eastern Plaguelands
+  turnin 5281
+
+step Egan • The Restless Souls
+  when level<60
+  when available 5282
+  zone Eastern Plaguelands
+  accept 5282
+
+step Run • Stratholme • Living
+  when level<60
+  zone Eastern Plaguelands
+  tip Use the main gate. Blast spectral citizens, then the freed souls. Open supply crates for holy water, collect flesh samples and visit the smoke shop.
+  tip Burn the archive after Galford. Take Balnazzar’s head and keep it until The Archivist is turned in. Take the medallion from the chapel for Aurius.
+  task "Clear the Scarlet Bastion" @30.0,15.0
+
+step Egan
+  when level<60
+  when complete 5282
+  zone Eastern Plaguelands
+  turnin 5282
+
+step Smokey LaRue
+  when level<60
+  when complete 5214
+  zone Eastern Plaguelands
+  turnin 5214
+
+step Duke Nicholas Zverenhoff
+  when level<60
+  when complete 5251
+  zone Eastern Plaguelands
+  turnin 5251
+
+step Balnazzar’s head
+  when level<60
+  when turnedin 5251
+  when has 13250
+  zone Eastern Plaguelands
+  tip Use the head in your bags to start The Truth Comes Crashing Down.
+  accept 5262 @71.6,50.1
+
+step Duke Nicholas Zverenhoff
+  when level<60
+  when onquest 5262
+  zone Eastern Plaguelands
+  turnin 5262
+
+step Duke Nicholas • Above and Beyond
+  when level<60
+  when available 5263
+  zone Eastern Plaguelands
+  accept 5263
+
+step Betina Bigglezink
+  when level<60
+  when complete 5212
+  zone Eastern Plaguelands
+  turnin 5212
+
+step Betina • The Active Agent
+  when level<60
+  when available 5213
+  zone Eastern Plaguelands
+  accept 5213
+
+step Run • Stratholme • Undead
+  when level<60
+  zone Eastern Plaguelands
+  tip Use the service gate with the Key to the City or enter through main and kill Magistrate Barthilas for it. Clear all three ziggurats and loot the Scourge Data. Finish flesh and holy water, then loot Baron Rivendare’s head.
+  task "Clear the ziggurats and defeat Rivendare" @44.0,19.0
+
+step Duke Nicholas Zverenhoff
+  when level<60
+  when complete 5263
+  zone Eastern Plaguelands
+  turnin 5263
+
+step Betina Bigglezink
+  when level<60
+  when complete 5213
+  zone Eastern Plaguelands
+  turnin 5213
+
+step Leonid Barthalomew the Revered
+  when level<60
+  when complete 5243
+  zone Eastern Plaguelands
+  turnin 5243
+
+step Repeat • Stratholme
+  when level<60
+  tip Run the living side again for the head if needed. Finish remaining crates and souls or repeat the undead side for Baron loot.
+  level 59
+
+step 59 • Shaper’s Terrace • Ironforge
+  label d59
+  when level<60
+  when available 95924
+  zone Ironforge
+  tip Curator Thorius is in the Hall of Explorers. Take both jobs before heading to Un’Goro.
+  accept 95924
+
+step Curator Thorius • Cartographer’s Kit
+  when level<60
+  when available 95925
+  zone Ironforge
+  accept 95925
+
+step Run • Shaper’s Terrace
+  when level<60
+  zone Un'Goro Crater
+  tip Ride up the northern rim. Search the pond just inside for the Partially Digested Journal. Collect fifteen pages, kill both ravasaur types and Venomridge.
+  tip Use the kit at the Pillar of Assimilation, Achromatic Crystal, Western Gates, Regrowth Vestibule and Unearthed Stone Watcher. Check the log for hand-ins before leaving.
+  task "Clear Shaper’s Terrace" @48.1,6.1
+
+step Curator Thorius • Panic at the Digsite
+  when level<60
+  when complete 95924
+  zone Ironforge
+  turnin 95924 npc 8256 @71.5,15.74
+
+step Curator Thorius • Mapping the Way Forward
+  when level<60
+  when complete 95925
+  zone Ironforge
+  turnin 95925 npc 8256 @71.5,15.74
+
+step Curator Thorius • Digestible Research
+  when level<60
+  when complete 95790
+  zone Ironforge
+  turnin 95790 npc 8256 @71.5,15.74
+
+step Blackrock Spire • Stormwind Keep
+  when level<60
+  when available 4766
+  zone Stormwind City
+  tip Still below 60? Line up a Lower Spire run before Upper. Count Ridgewell sends you to Morgan’s Vigil.
+  accept 4766
+
+step Mayara Brightwing
+  when level<60
+  when onquest 4766
+  zone Burning Steppes
+  turnin 4766
+
+step Mayara Brightwing
+  when level<60
+  when available 4764
+  zone Burning Steppes
+  accept 4764
+
+step Helendis Riverhorn
+  when level<60
+  when available 4701
+  zone Burning Steppes
+  accept 4701
+
+step Marshal Maxwell • kill orders
+  when level<60
+  when available 5081
+  zone Burning Steppes
+  tip Only offered after Bijou’s message. On your first run, meet Bijou inside instead.
+  accept 5081
+
+step Kibler • Worg pup
+  when level<60
+  when available 4729
+  zone Burning Steppes
+  accept 4729 npc 10260 @65.89,21.92 map 1428
+
+step Kibler • Spider eggs
+  when level<60
+  when available 4862
+  zone Burning Steppes
+  accept 4862 npc 10260 @65.89,21.92 map 1428
+
+step Ragged John • Mother’s Milk
+  when level<60
+  when available 4866
+  zone Burning Steppes
+  tip Skip this one if you cannot return with the poison intact.
+  accept 4866
+
+step Run • Lower Blackrock Spire
+  when level<60
+  zone Searing Gorge
+  tip Take the upper passage in Blackrock Mountain, then the lower path inside the Spire. Find Bijou and retrieve her belongings before taking her message to Maxwell. Ask Vaelan about the Seal of Ascension.
+  tip Cage a pup by Halycon, gather spider eggs and keep Mother Smolderweb’s poison for John. Loot Wyrmthalak’s command and use it to start the quest.
+  task "Clear Lower Blackrock Spire" @34.8,84.0
+
+step Ragged John
+  when level<60
+  when complete 4866
+  zone Burning Steppes
+  turnin 4866
+
+step Kibler
+  when level<60
+  when complete 4862
+  zone Burning Steppes
+  turnin 4862 npc 10260 @65.89,21.92 map 1428
+
+step Kibler
+  when level<60
+  when complete 4729
+  zone Burning Steppes
+  turnin 4729 npc 10260 @65.89,21.92 map 1428
+
+step Helendis Riverhorn
+  when level<60
+  when complete 4701
+  zone Burning Steppes
+  turnin 4701
+
+step Marshal Maxwell
+  when level<60
+  when complete 5081
+  zone Burning Steppes
+  turnin 5081
+
+step Marshal Maxwell
+  when level<60
+  when onquest 5002
+  zone Burning Steppes
+  turnin 5002
+
+step Marshal Maxwell
+  when level<60
+  when onquest 5089
+  zone Burning Steppes
+  turnin 5089
+
+step Marshal Maxwell
+  when level<60
+  when available 5102
+  zone Burning Steppes
+  accept 5102
+
+step Run • Upper Blackrock Spire
+  when level<60
+  zone Searing Gorge
+  tip Find a group with the Seal of Ascension. Take the upper door, look for Doomrigger’s Clasp in the rookery and kill General Drakkisath. If no Upper group forms, skip this run and repeat Lower or Stratholme.
+  task "Clear Upper Blackrock Spire" @34.8,84.0
+
+step Mayara Brightwing
+  when level<60
+  when complete 4764
+  zone Burning Steppes
+  turnin 4764
+
+step Marshal Maxwell
+  when level<60
+  when complete 5102
+  zone Burning Steppes
+  turnin 5102
+
+step Repeat • Finish at 60
+  label finish
+  when level<60
+  tip Repeat the quickest available clear: Shaper’s Terrace, Scholomance, Stratholme or Blackrock Spire. Check /sqxp left 60 between runs. Stop at 60.
+  level 60

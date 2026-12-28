@@ -1,26 +1,24 @@
 # SideQuest Express
 
-Level an Alliance character from 1 to 60 in **WoW Forever**. Choose Human, Dwarf, Gnome, Night Elf or Skyborne. You’ll need [Polestar](https://www.curseforge.com/wow/addons/polestar) and its Forever data. You don’t need to join the guild.
+Level your Alliance character in **WoW Forever** by questing solo or running dungeons with a group. Start at your current level and switch routes without losing your place.
 
-## Quest stops
+## Alliance Express: 1–60
 
-On Zephras Isle, the arrow takes you south from the Ursera den to Hanaa Nightwind so you can pick up Al’Aketh Thugs before entering the camp. Dwarf Shamans collect both pendants on the troll cave trip, follow the arrows to the Spirit Stone and bring the quartz back to Teo in Anvilmar.
+Follow the arrow from one quest to the next. You can reach 60 without running a dungeon or donating cloth. If you need more XP along the way, the guide tells you which nearby enemies to kill and when to move on.
 
-In Riverglades, you pick up the saw blade quest before clearing the gnoll camps. In the Blasted Lands, the guide adds up the parts for all five bloodmage quests so you don’t run out halfway through the hand-ins. Mount Hyjal and Silithus round out the route.
+Use `/polestar ah` before you leave town to see which items you can buy for upcoming quests.
 
-You can level solo. Save dungeon quests for a ready group and skip cloth donations if your bags are empty. If you fall behind, **Sweep** steps name nearby mobs and give a kill count. Stop when the step clears, you hit the count or ten minutes pass. Check off any remaining row and move on.
+## Dungeon Only: 13–60
 
-## Get started
+Follow the quest chains that unlock dungeon quests before your group heads inside. The guide also points out quests that start inside the dungeon or drop from bosses.
 
-1. Install Polestar and SideQuest Express. For a manual install, extract `PolestarPack_SideQuestExpress` and `SideQuestPace` into `_forever_/Interface/AddOns/` while logged out.
-2. Enable both addons. Type `/polestar guides` and choose **Community guides → SideQuest Express → Alliance Express: 1–60**.
-3. Already leveling? A fresh selection at 13–14 starts in Westfall. At 41–44 it heads to Riverglades. If you’re already there at 38–44, it starts with Scout Bolain. Use **Go to…** to find a specific quest hub.
+Check off each run and turn in your quests. Repeat the dungeon if you need more XP. Your level decides when to move on, so there's no fixed number of runs.
 
-Upgrading from 1.1? Select the guide again. The old step numbers no longer match.
+## Compare XP per minute
 
-## Compare outdoor and dungeon XP
+SideQuest Pace lets you compare a dungeon run with solo questing. Start the timer while you look for a group to see how much the wait costs you.
 
-SideQuest Pace measures XP per minute. Start with `/sqxp solo` outdoors or `/sqxp run` before traveling to a dungeon. Include the wait for your group. Use `/sqxp stop` **before** turning in quests, then `/sqxp history` to compare runs.
+Requires [Polestar](https://www.curseforge.com/wow/addons/polestar) and its Forever data.
 
 [Report a route problem](https://github.com/SideQuest-Guild/sidequest-polestar-express/issues) with your race, level, zone and step title.
 
